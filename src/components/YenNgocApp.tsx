@@ -7,7 +7,8 @@ import DashboardView from "@/components/DashboardView";
 import StudyWorkspace from "@/components/StudyWorkspace";
 import MockExamView from "@/components/MockExamView";
 import ExamReviewView from "@/components/ExamReviewView";
-import { ALL_QUESTIONS, ALL_QUESTIONS_BY_SUBJECT } from "@/data/subjects";
+import WrongReviewView from "@/components/WrongReviewView";
+import { ALL_QUESTIONS } from "@/data/subjects";
 import { computeStats, useQuizProgress } from "@/lib/storage";
 import type { AppView, ExamRecord, FilterStatus, SubjectId } from "@/types/quiz";
 
@@ -58,15 +59,8 @@ export default function YenNgocApp() {
   };
 
   const handleReviewAllWrong = () => {
-    const gpslWrong = computeStats(ALL_QUESTIONS_BY_SUBJECT.gpsl, store.questions).wrong;
-    const gdqpWrong = computeStats(ALL_QUESTIONS_BY_SUBJECT.gdqp, store.questions).wrong;
-    const target: SubjectId =
-      activeSubject === "gdqp" && gdqpWrong > 0
-        ? "gdqp"
-        : gpslWrong > 0
-        ? "gpsl"
-        : "gdqp";
-    handleOpenStudy(target, { status: "wrong", chapter: "ALL" });
+    setActiveView("wrong-review");
+    window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   if (!hydrated) {
@@ -142,6 +136,15 @@ export default function YenNgocApp() {
             onBack={() => setActiveView("dashboard")}
             onRetakeExam={(subj) => handleOpenExam(subj)}
             onReviewWrong={(subj) => handleOpenStudy(subj, { status: "wrong" })}
+          />
+        )}
+
+        {activeView === "wrong-review" && (
+          <WrongReviewView
+            store={store}
+            onRecordAnswer={recordAnswer}
+            onToggleBookmark={toggleBookmark}
+            onBackDashboard={() => setActiveView("dashboard")}
           />
         )}
       </main>

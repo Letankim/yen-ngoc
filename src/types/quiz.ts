@@ -59,4 +59,4 @@ export interface ProgressStore {
 
 export type FilterStatus = "all" | "unlearned" | "learned" | "wrong" | "bookmarked";
 
-export type AppView = "dashboard" | "study" | "exam" | "exam-review";
+export type AppView = "dashboard" | "study" | "exam" | "exam-review" | "wrong-review";

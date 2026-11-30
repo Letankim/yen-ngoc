@@ -35,6 +35,8 @@ export default function AppHeader({
   const selectedKey =
     activeView === "dashboard"
       ? "dashboard"
+      : activeView === "wrong-review"
+      ? "wrong-review"
       : activeView === "exam"
       ? `exam-${activeSubject}`
       : `study-${activeSubject}`;
@@ -148,13 +150,9 @@ export default function AppHeader({
       <Drawer
         title={
           <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-            <div
-              className="yn-brand-mark"
-              style={{ width: 28, height: 28, fontSize: 15 }}
-              aria-hidden="true"
-            >
+            <span className="yn-brand-mark" style={{ fontSize: 20 }} aria-hidden="true">
               🐝
-            </div>
+            </span>
             <span style={{ fontWeight: 700, fontSize: 15, color: "#0F172A" }}>Ong dò dẽ</span>
           </div>
         }

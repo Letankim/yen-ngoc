@@ -102,9 +102,9 @@ export default function StudyWorkspace({
     let list = allQuestions.filter((q) => {
       if (chapterFilter !== "ALL" && q.chapter !== chapterFilter) return false;
       const p = store.questions[q.id];
-      if (statusFilter === "unlearned" && p && p.attempts > 0) return false;
+      if (statusFilter === "unlearned" && p && p.attempts > 0 && !sessionSelected[q.id]) return false;
       if (statusFilter === "learned" && (!p || p.attempts === 0)) return false;
-      if (statusFilter === "wrong" && (!p || p.lastIsCorrect !== false)) return false;
+      if (statusFilter === "wrong" && (!p || p.lastIsCorrect !== false) && !sessionSelected[q.id]) return false;
       if (statusFilter === "bookmarked" && (!p || !p.bookmarked)) return false;
 
       if (query) {
@@ -125,7 +125,7 @@ export default function StudyWorkspace({
       );
     }
     return list;
-  }, [allQuestions, chapterFilter, statusFilter, searchText, store.questions, shuffledOrder]);
+  }, [allQuestions, chapterFilter, statusFilter, searchText, store.questions, shuffledOrder, sessionSelected]);
 
   const safeIndex =
     filteredQuestions.length === 0
