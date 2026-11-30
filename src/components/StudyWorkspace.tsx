@@ -657,39 +657,14 @@ export default function StudyWorkspace({
               )}
 
               {/* Bottom Navigation */}
-              <div
-                style={{
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "space-between",
-                  gap: 8,
-                  marginTop: 18,
-                  paddingTop: 14,
-                  borderTop: "1px solid #E7ECF2",
-                }}
-              >
-                <div style={{ display: "flex", gap: 6 }}>
+              <div className="yn-question-footer">
+                <div className="yn-footer-primary">
                   <Button
                     icon={<LeftOutlined />}
                     disabled={safeIndex === 0}
                     onClick={() => setCurrentIndex((i) => Math.max(0, i - 1))}
                   >
-                    <span className="yn-hide-xs">Câu trước</span>
-                  </Button>
-                  {activeSelected && (
-                    <Button icon={<RedoOutlined />} onClick={handleRetryCurrent}>
-                      Làm lại
-                    </Button>
-                  )}
-                </div>
-
-                <div style={{ display: "flex", gap: 6 }}>
-                  <Button
-                    className="yn-mobile-grid-btn"
-                    icon={<AppstoreOutlined />}
-                    onClick={() => setMobileGridOpen(true)}
-                  >
-                    Bảng câu
+                    Câu trước
                   </Button>
                   <Button
                     type="primary"
@@ -702,6 +677,25 @@ export default function StudyWorkspace({
                   >
                     Tiếp theo
                   </Button>
+                </div>
+
+                <div
+                  className={`yn-footer-secondary ${
+                    !activeSelected ? "yn-footer-secondary-mobile-only" : ""
+                  }`}
+                >
+                  <Button
+                    className="yn-mobile-grid-btn"
+                    icon={<AppstoreOutlined />}
+                    onClick={() => setMobileGridOpen(true)}
+                  >
+                    Bảng câu ({filteredQuestions.length})
+                  </Button>
+                  {activeSelected && (
+                    <Button icon={<RedoOutlined />} onClick={handleRetryCurrent}>
+                      Làm lại câu này
+                    </Button>
+                  )}
                 </div>
               </div>
 
@@ -736,11 +730,25 @@ export default function StudyWorkspace({
       </Row>
 
       <Drawer
-        title={`Bảng câu hỏi (${filteredQuestions.length})`}
+        title={
+          <span style={{ fontWeight: 700, fontSize: 15, color: "#0F172A" }}>
+            Bảng câu hỏi ({filteredQuestions.length})
+          </span>
+        }
         placement="bottom"
         height="72vh"
         open={mobileGridOpen}
         onClose={() => setMobileGridOpen(false)}
+        styles={{
+          header: {
+            background: "#FFFFFF",
+            borderBottom: "1px solid #E7ECF2",
+          },
+          body: {
+            background: "#FFFFFF",
+            padding: 16,
+          },
+        }}
       >
         {navigatorContent}
       </Drawer>

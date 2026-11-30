@@ -92,6 +92,19 @@ export default function RootLayout({
                   colorErrorBg: "#FEF2F2",
                   colorErrorBorder: "#FECACA",
                 },
+                Menu: {
+                  itemBg: "#FFFFFF",
+                  itemColor: "#0F172A",
+                  itemHoverBg: "#F1F5F9",
+                  itemHoverColor: "#0F172A",
+                  itemSelectedBg: "#EBF2F8",
+                  itemSelectedColor: "#143D60",
+                  itemActiveBg: "#EBF2F8",
+                  itemBorderRadius: 4,
+                },
+                Drawer: {
+                  colorBgElevated: "#FFFFFF",
+                },
                 Segmented: {
                   borderRadius: 4,
                   borderRadiusSM: 3,

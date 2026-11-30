@@ -198,6 +198,7 @@ export default function MockExamView({
                 onChange={(e) => setQuestionCount(e.target.value)}
                 optionType="button"
                 buttonStyle="solid"
+                className="yn-radio-wrap"
               >
                 <Radio.Button value={20}>20 câu</Radio.Button>
                 <Radio.Button value={40}>40 câu</Radio.Button>
@@ -215,6 +216,7 @@ export default function MockExamView({
                 onChange={(e) => setTimeMinutes(e.target.value)}
                 optionType="button"
                 buttonStyle="solid"
+                className="yn-radio-wrap"
               >
                 <Radio.Button value={15}>15 phút</Radio.Button>
                 <Radio.Button value={30}>30 phút</Radio.Button>

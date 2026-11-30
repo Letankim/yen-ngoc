@@ -1,8 +1,9 @@
 "use client";
 
 import React, { useState } from "react";
-import { Button, Drawer, Menu } from "antd";
+import { Button, Drawer } from "antd";
 import {
+  CloseOutlined,
   DashboardOutlined,
   ExclamationCircleOutlined,
   FileDoneOutlined,
@@ -151,22 +152,70 @@ export default function AppHeader({
             <span style={{ fontWeight: 700, fontSize: 15, color: "#0F172A" }}>Yến Ngọc</span>
           </div>
         }
+        closeIcon={<CloseOutlined style={{ color: "#334155", fontSize: 15 }} />}
         placement="right"
         onClose={() => setDrawerOpen(false)}
         open={drawerOpen}
-        width={260}
+        width={270}
+        styles={{
+          header: {
+            background: "#FFFFFF",
+            borderBottom: "1px solid #E7ECF2",
+            padding: "14px 16px",
+          },
+          body: {
+            background: "#FFFFFF",
+            padding: "12px",
+          },
+        }}
       >
-        <Menu
-          mode="inline"
-          selectedKeys={[selectedKey]}
-          style={{ borderInlineEnd: "none" }}
-          items={navItems.map((it) => ({
-            key: it.key,
-            icon: it.icon,
-            label: it.label,
-            onClick: it.onClick,
-          }))}
-        />
+        <div className="yn-drawer-nav">
+          {navItems.map((it) => {
+            const isActive = selectedKey === it.key;
+            return (
+              <button
+                key={it.key}
+                type="button"
+                className={`yn-drawer-nav-item ${isActive ? "is-active" : ""}`}
+                onClick={it.onClick}
+              >
+                <span className="yn-drawer-nav-icon">{it.icon}</span>
+                <span>{it.label}</span>
+              </button>
+            );
+          })}
+        </div>
+
+        {totalWrong > 0 && (
+          <div style={{ marginTop: 14, paddingTop: 14, borderTop: "1px solid #E7ECF2" }}>
+            <button
+              type="button"
+              onClick={() => {
+                onReviewAllWrong();
+                setDrawerOpen(false);
+              }}
+              style={{
+                width: "100%",
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+                gap: 8,
+                height: 38,
+                borderRadius: 4,
+                border: "1px solid #FECACA",
+                background: "#FEF2F2",
+                color: "#991B1B",
+                fontSize: 13.5,
+                fontWeight: 600,
+                cursor: "pointer",
+                fontFamily: "inherit",
+              }}
+            >
+              <ExclamationCircleOutlined />
+              <span>Ôn ngay câu sai ({totalWrong})</span>
+            </button>
+          </div>
+        )}
       </Drawer>
     </header>
   );
