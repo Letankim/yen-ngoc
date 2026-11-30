@@ -15,17 +15,21 @@ import {
 import {
   AppstoreOutlined,
   ArrowLeftOutlined,
+  BookOutlined,
   CheckCircleFilled,
   ClockCircleOutlined,
   CloseCircleFilled,
+  EditOutlined,
   ExclamationCircleOutlined,
   FileDoneOutlined,
   FlagFilled,
   FlagOutlined,
   LeftOutlined,
+  LogoutOutlined,
   PlayCircleOutlined,
   RedoOutlined,
   RightOutlined,
+  UnorderedListOutlined,
 } from "@ant-design/icons";
 import { ALL_QUESTIONS_BY_SUBJECT, SUBJECT_MAP } from "@/data/subjects";
 import type { ExamRecord, OptionKey, Question, SubjectId } from "@/types/quiz";
@@ -131,6 +135,8 @@ export default function MockExamView({
       score10,
       durationSeconds: elapsed,
       completedAt: Date.now(),
+      questionIds: questionsList.map((q) => q.id),
+      answers: { ...answerMap },
     };
 
     onSaveExamResult(record, payload);
@@ -570,7 +576,9 @@ export default function MockExamView({
               <ClockCircleOutlined />
               {formatTimer(secondsLeft)}
             </span>
-            <Button onClick={() => setExitModalOpen(true)}>Thoát</Button>
+            <Button icon={<LogoutOutlined />} onClick={() => setExitModalOpen(true)}>
+              Thoát
+            </Button>
             <Button
               type="primary"
               icon={<FileDoneOutlined />}
@@ -752,9 +760,13 @@ export default function MockExamView({
           footer={
             <div style={{ display: "flex", justifyContent: "flex-end", gap: 8, flexWrap: "wrap" }}>
               {unansweredCount > 0 && (
-                <Button onClick={jumpToFirstUnanswered}>Về câu chưa làm</Button>
+                <Button icon={<ExclamationCircleOutlined />} onClick={jumpToFirstUnanswered}>
+                  Về câu chưa làm
+                </Button>
               )}
-              <Button onClick={() => setSubmitModalOpen(false)}>Tiếp tục làm</Button>
+              <Button icon={<EditOutlined />} onClick={() => setSubmitModalOpen(false)}>
+                Tiếp tục làm
+              </Button>
               <Button type="primary" icon={<FileDoneOutlined />} onClick={executeSubmit}>
                 Xác nhận nộp bài
               </Button>
@@ -837,10 +849,13 @@ export default function MockExamView({
           title={<span style={{ color: "#0F172A" }}>Thoát bài thi thử?</span>}
           footer={
             <div style={{ display: "flex", justifyContent: "flex-end", gap: 8 }}>
-              <Button onClick={() => setExitModalOpen(false)}>Ở lại làm tiếp</Button>
+              <Button icon={<ArrowLeftOutlined />} onClick={() => setExitModalOpen(false)}>
+                Ở lại làm tiếp
+              </Button>
               <Button
                 danger
                 type="primary"
+                icon={<LogoutOutlined />}
                 onClick={() => {
                   setExitModalOpen(false);
                   setPhase("setup");
@@ -893,7 +908,9 @@ export default function MockExamView({
                   Ôn ngay câu sai ({resultStats?.wrong})
                 </Button>
               )}
-              <Button onClick={onBackToStudy}>Quay lại luyện tập</Button>
+              <Button icon={<BookOutlined />} onClick={onBackToStudy}>
+                Quay lại luyện tập
+              </Button>
             </div>
           </Col>
 
@@ -1005,14 +1022,16 @@ export default function MockExamView({
             className={`yn-filter-tab ${reviewFilter === "all" ? "is-active" : ""}`}
             onClick={() => setReviewFilter("all")}
           >
-            Tất cả ({examQuestions.length})
+            <UnorderedListOutlined />
+            <span>Tất cả ({examQuestions.length})</span>
           </button>
           <button
             type="button"
             className={`yn-filter-tab ${reviewFilter === "wrong" ? "is-active" : ""}`}
             onClick={() => setReviewFilter("wrong")}
           >
-            Sai / Trống ({wrongAndSkipped})
+            <ExclamationCircleOutlined />
+            <span>Sai / Trống ({wrongAndSkipped})</span>
           </button>
         </div>
       </div>

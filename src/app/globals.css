@@ -571,6 +571,25 @@ body {
   display: none !important;
 }
 
+/* Clickable Exam History Row */
+.yn-history-item {
+  padding: 10px 12px;
+  border-radius: 3px;
+  border: 1px solid #e7ecf2;
+  background: #f8fafc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: border-color 0.12s ease, background-color 0.12s ease;
+}
+
+.yn-history-item:hover {
+  border-color: #94a3b8;
+  background: #f1f5f9;
+}
+
 /* Tablet & Below */
 @media (max-width: 991px) {
   .yn-mobile-grid-btn {

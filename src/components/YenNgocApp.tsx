@@ -6,9 +6,10 @@ import AppHeader from "@/components/AppHeader";
 import DashboardView from "@/components/DashboardView";
 import StudyWorkspace from "@/components/StudyWorkspace";
 import MockExamView from "@/components/MockExamView";
+import ExamReviewView from "@/components/ExamReviewView";
 import { ALL_QUESTIONS, ALL_QUESTIONS_BY_SUBJECT } from "@/data/subjects";
 import { computeStats, useQuizProgress } from "@/lib/storage";
-import type { AppView, FilterStatus, SubjectId } from "@/types/quiz";
+import type { AppView, ExamRecord, FilterStatus, SubjectId } from "@/types/quiz";
 
 export default function YenNgocApp() {
   const {
@@ -25,6 +26,7 @@ export default function YenNgocApp() {
   const [activeSubject, setActiveSubject] = useState<SubjectId>("gpsl");
   const [studyStatus, setStudyStatus] = useState<FilterStatus>("all");
   const [studyChapter, setStudyChapter] = useState<string>("ALL");
+  const [selectedExamRecord, setSelectedExamRecord] = useState<ExamRecord | null>(null);
 
   const totalWrong = useMemo(
     () => computeStats(ALL_QUESTIONS, store.questions).wrong,
@@ -45,6 +47,13 @@ export default function YenNgocApp() {
   const handleOpenExam = (subjectId: SubjectId) => {
     setActiveSubject(subjectId);
     setActiveView("exam");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  const handleOpenExamReview = (record: ExamRecord) => {
+    setSelectedExamRecord(record);
+    setActiveSubject(record.subjectId);
+    setActiveView("exam-review");
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
@@ -79,7 +88,7 @@ export default function YenNgocApp() {
   return (
     <div style={{ minHeight: "100vh", display: "flex", flexDirection: "column" }}>
       <AppHeader
-        activeView={activeView}
+        activeView={activeView === "exam-review" ? "dashboard" : activeView}
         activeSubject={activeSubject}
         totalWrong={totalWrong}
         onNavigateDashboard={() => setActiveView("dashboard")}
@@ -99,6 +108,7 @@ export default function YenNgocApp() {
             store={store}
             onOpenStudy={handleOpenStudy}
             onOpenExam={handleOpenExam}
+            onOpenExamReview={handleOpenExamReview}
           />
         )}
 
@@ -123,6 +133,15 @@ export default function YenNgocApp() {
             onSaveExamResult={saveExamResult}
             onBackToStudy={() => handleOpenStudy(activeSubject, { status: "all" })}
             onReviewWrong={() => handleOpenStudy(activeSubject, { status: "wrong" })}
+          />
+        )}
+
+        {activeView === "exam-review" && selectedExamRecord && (
+          <ExamReviewView
+            record={selectedExamRecord}
+            onBack={() => setActiveView("dashboard")}
+            onRetakeExam={(subj) => handleOpenExam(subj)}
+            onReviewWrong={(subj) => handleOpenStudy(subj, { status: "wrong" })}
           />
         )}
       </main>

@@ -8,8 +8,10 @@ import {
   CheckCircleOutlined,
   ClockCircleOutlined,
   ExclamationCircleOutlined,
+  EyeOutlined,
   FileDoneOutlined,
   MedicineBoxOutlined,
+  ReadOutlined,
   SafetyCertificateOutlined,
   StarOutlined,
   TrophyOutlined,
@@ -27,12 +29,14 @@ interface DashboardViewProps {
     options?: { status?: FilterStatus; chapter?: string }
   ) => void;
   onOpenExam: (subjectId: SubjectId) => void;
+  onOpenExamReview: (record: ExamRecord) => void;
 }
 
 export default function DashboardView({
   store,
   onOpenStudy,
   onOpenExam,
+  onOpenExamReview,
 }: DashboardViewProps) {
   const [chapterTab, setChapterTab] = useState<SubjectId>("gpsl");
 
@@ -432,14 +436,16 @@ export default function DashboardView({
                   className={`yn-filter-tab ${chapterTab === "gpsl" ? "is-active" : ""}`}
                   onClick={() => setChapterTab("gpsl")}
                 >
-                  Giải phẫu – SL
+                  <MedicineBoxOutlined />
+                  <span>Giải phẫu – SL</span>
                 </button>
                 <button
                   type="button"
                   className={`yn-filter-tab ${chapterTab === "gdqp" ? "is-active" : ""}`}
                   onClick={() => setChapterTab("gdqp")}
                 >
-                  GDQP – An ninh
+                  <SafetyCertificateOutlined />
+                  <span>GDQP – An ninh</span>
                 </button>
               </div>
             </div>
@@ -448,7 +454,7 @@ export default function DashboardView({
               dataSource={chapterRows}
               pagination={false}
               size="small"
-              scroll={{ x: 500 }}
+              scroll={{ x: 520 }}
               columns={[
                 {
                   title: "Chương / Bài học",
@@ -500,16 +506,22 @@ export default function DashboardView({
                 {
                   title: "",
                   key: "action",
-                  width: 74,
+                  width: 106,
                   align: "right",
                   render: (_, r) => (
                     <Button
-                      type="link"
                       size="small"
-                      style={{ padding: "0 4px" }}
+                      type="default"
+                      icon={<ReadOutlined />}
                       onClick={() =>
                         onOpenStudy(chapterTab, { chapter: r.chapter, status: "all" })
                       }
+                      style={{
+                        fontSize: 12.5,
+                        height: 28,
+                        borderColor: chapterTab === "gpsl" ? "#0E745E" : "#143D60",
+                        color: chapterTab === "gpsl" ? "#0E745E" : "#143D60",
+                      }}
                     >
                       Ôn bài
                     </Button>
@@ -528,13 +540,19 @@ export default function DashboardView({
                 borderBottom: "1px solid #E7ECF2",
                 display: "flex",
                 alignItems: "center",
+                justifyContent: "space-between",
                 gap: 8,
               }}
             >
-              <TrophyOutlined style={{ color: "#143D60" }} />
-              <span style={{ fontWeight: 700, fontSize: 14.5, color: "#0F172A" }}>
-                Lịch sử thi thử
-              </span>
+              <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+                <TrophyOutlined style={{ color: "#143D60" }} />
+                <span style={{ fontWeight: 700, fontSize: 14.5, color: "#0F172A" }}>
+                  Lịch sử thi thử
+                </span>
+              </div>
+              {store.examHistory.length > 0 && (
+                <span style={{ fontSize: 12, color: "#64748B" }}>Bấm để xem lại</span>
+              )}
             </div>
 
             <div style={{ padding: store.examHistory.length ? 14 : "28px 16px" }}>
@@ -547,29 +565,34 @@ export default function DashboardView({
                     </span>
                   }
                 >
-                  <Button type="primary" size="small" onClick={() => onOpenExam("gpsl")}>
+                  <Button
+                    type="primary"
+                    size="small"
+                    icon={<FileDoneOutlined />}
+                    onClick={() => onOpenExam("gpsl")}
+                  >
                     Làm đề thi thử
                   </Button>
                 </Empty>
               ) : (
                 <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
-                  {store.examHistory.slice(0, 6).map((rec: ExamRecord) => {
+                  {store.examHistory.slice(0, 8).map((rec: ExamRecord) => {
                     const passed = rec.score10 >= 5;
                     return (
                       <div
                         key={rec.id}
-                        style={{
-                          padding: "10px 12px",
-                          borderRadius: 3,
-                          border: "1px solid #E7ECF2",
-                          background: "#F8FAFC",
-                          display: "flex",
-                          justifyContent: "space-between",
-                          alignItems: "center",
-                          gap: 10,
+                        role="button"
+                        tabIndex={0}
+                        onClick={() => onOpenExamReview(rec)}
+                        onKeyDown={(e) => {
+                          if (e.key === "Enter" || e.key === " ") {
+                            e.preventDefault();
+                            onOpenExamReview(rec);
+                          }
                         }}
+                        className="yn-history-item"
                       >
-                        <div style={{ minWidth: 0 }}>
+                        <div style={{ minWidth: 0, flex: 1 }}>
                           <div
                             style={{
                               fontWeight: 600,
@@ -600,18 +623,31 @@ export default function DashboardView({
                             </span>
                           </div>
                         </div>
-                        <Tag
-                          color={passed ? "success" : "error"}
-                          style={{
-                            margin: 0,
-                            fontSize: 13,
-                            fontWeight: 700,
-                            padding: "2px 8px",
-                          }}
-                          className="tabular-nums"
-                        >
-                          {rec.score10.toFixed(1)} đ
-                        </Tag>
+                        <div style={{ display: "flex", alignItems: "center", gap: 6, flexShrink: 0 }}>
+                          <Tag
+                            color={passed ? "success" : "error"}
+                            style={{
+                              margin: 0,
+                              fontSize: 12.5,
+                              fontWeight: 700,
+                              padding: "1px 7px",
+                            }}
+                            className="tabular-nums"
+                          >
+                            {rec.score10.toFixed(1)} đ
+                          </Tag>
+                          <Button
+                            size="small"
+                            icon={<EyeOutlined />}
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              onOpenExamReview(rec);
+                            }}
+                            style={{ height: 26, fontSize: 12 }}
+                          >
+                            Xem lại
+                          </Button>
+                        </div>
                       </div>
                     );
                   })}

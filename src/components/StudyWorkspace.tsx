@@ -19,16 +19,21 @@ import {
 import {
   AppstoreOutlined,
   CheckCircleFilled,
+  CheckCircleOutlined,
+  ClockCircleOutlined,
   CloseCircleFilled,
   DeleteOutlined,
+  ExclamationCircleOutlined,
   FileDoneOutlined,
   LeftOutlined,
   RedoOutlined,
+  ReloadOutlined,
   RightOutlined,
   SearchOutlined,
   StarFilled,
   StarOutlined,
   SwapOutlined,
+  UnorderedListOutlined,
 } from "@ant-design/icons";
 import { ALL_QUESTIONS_BY_SUBJECT, SUBJECT_MAP } from "@/data/subjects";
 import { computeStats } from "@/lib/storage";
@@ -213,12 +218,17 @@ export default function StudyWorkspace({
     ? (["A", "B", "C", "D"] as OptionKey[]).filter((k) => Boolean(currentQuestion.options[k]))
     : [];
 
-  const statusTabs: Array<{ value: FilterStatus; label: string; count: number }> = [
-    { value: "all", label: "Tất cả", count: subjectStats.total },
-    { value: "unlearned", label: "Chưa học", count: subjectStats.unlearned },
-    { value: "learned", label: "Đã học", count: subjectStats.learned },
-    { value: "wrong", label: "Câu sai", count: subjectStats.wrong },
-    { value: "bookmarked", label: "Đánh dấu", count: subjectStats.bookmarked },
+  const statusTabs: Array<{
+    value: FilterStatus;
+    label: string;
+    count: number;
+    icon: React.ReactNode;
+  }> = [
+    { value: "all", label: "Tất cả", count: subjectStats.total, icon: <UnorderedListOutlined /> },
+    { value: "unlearned", label: "Chưa học", count: subjectStats.unlearned, icon: <ClockCircleOutlined /> },
+    { value: "learned", label: "Đã học", count: subjectStats.learned, icon: <CheckCircleOutlined /> },
+    { value: "wrong", label: "Câu sai", count: subjectStats.wrong, icon: <ExclamationCircleOutlined /> },
+    { value: "bookmarked", label: "Đánh dấu", count: subjectStats.bookmarked, icon: <StarOutlined /> },
   ];
 
   const navigatorContent = (
@@ -423,6 +433,7 @@ export default function StudyWorkspace({
                     setCurrentIndex(0);
                   }}
                 >
+                  {tab.icon}
                   <span>{tab.label}</span>
                   <span className="yn-tab-count tabular-nums">({tab.count})</span>
                 </button>
@@ -489,6 +500,7 @@ export default function StudyWorkspace({
               >
                 <Button
                   type="primary"
+                  icon={<ReloadOutlined />}
                   onClick={() => {
                     setStatusFilter("all");
                     setChapterFilter("ALL");

@@ -47,6 +47,8 @@ export interface ExamRecord {
   score10: number;
   durationSeconds: number;
   completedAt: number;
+  questionIds?: string[];
+  answers?: Record<string, OptionKey>;
 }
 
 export interface ProgressStore {
@@ -57,4 +59,4 @@ export interface ProgressStore {
 
 export type FilterStatus = "all" | "unlearned" | "learned" | "wrong" | "bookmarked";
 
-export type AppView = "dashboard" | "study" | "exam";
+export type AppView = "dashboard" | "study" | "exam" | "exam-review";
