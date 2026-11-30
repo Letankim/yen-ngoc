@@ -68,7 +68,7 @@ export default function YenNgocApp() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          background: "#F4F6F9",
+          background: "#F3F5F8",
         }}
       >
         <Spin size="large" />
@@ -128,16 +128,15 @@ export default function YenNgocApp() {
 
       <footer
         style={{
-          borderTop: "1px solid #E3E8EF",
+          borderTop: "1px solid #D8E0EA",
           background: "#FFFFFF",
-          padding: "16px 20px",
+          padding: "14px 16px",
           textAlign: "center",
           fontSize: 12.5,
-          color: "#627D98",
+          color: "#64748B",
         }}
       >
-        <strong>Yến Ngọc</strong> — Hệ thống Ôn thi Trắc nghiệm • Giải phẫu – Sinh lý (250 câu) &
-        Giáo dục Quốc phòng – An ninh (120 câu)
+        <strong>Yến Ngọc</strong> · Hệ thống Ôn thi Trắc nghiệm
       </footer>
     </div>
   );

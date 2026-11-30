@@ -1,9 +1,8 @@
 "use client";
 
 import React, { useState } from "react";
-import { Badge, Button, Drawer, Menu, Space, Tag } from "antd";
+import { Button, Drawer, Menu } from "antd";
 import {
-  BookOutlined,
   DashboardOutlined,
   ExclamationCircleOutlined,
   FileDoneOutlined,
@@ -79,188 +78,83 @@ export default function AppHeader({
   ];
 
   return (
-    <header
-      style={{
-        position: "sticky",
-        top: 0,
-        zIndex: 100,
-        background: "#FFFFFF",
-        borderBottom: "1px solid #E3E8EF",
-      }}
-    >
-      <div
-        style={{
-          maxWidth: 1280,
-          margin: "0 auto",
-          padding: "0 20px",
-          height: 62,
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "space-between",
-          gap: 16,
-        }}
-      >
-        {/* Brand */}
-        <button
-          type="button"
-          onClick={onNavigateDashboard}
-          style={{
-            display: "flex",
-            alignItems: "center",
-            gap: 10,
-            background: "transparent",
-            border: "none",
-            padding: 0,
-            cursor: "pointer",
-            textAlign: "left",
-          }}
-        >
-          <div
-            style={{
-              width: 36,
-              height: 36,
-              borderRadius: 9,
-              background: "#0F3D5E",
-              color: "#FFFFFF",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              fontWeight: 700,
-              fontSize: 15,
-              letterSpacing: "-0.02em",
-              flexShrink: 0,
-            }}
-          >
-            YN
-          </div>
-          <div style={{ lineHeight: 1.2 }}>
-            <div
-              style={{
-                fontWeight: 700,
-                fontSize: 16,
-                color: "#102A43",
-                letterSpacing: "-0.01em",
-              }}
-            >
-              Yến Ngọc
-            </div>
-            <div style={{ fontSize: 11.5, color: "#627D98", fontWeight: 500 }}>
-              Hệ thống Ôn thi Trắc nghiệm
-            </div>
+    <header className="yn-header">
+      <div className="yn-header-inner">
+        <button type="button" className="yn-brand" onClick={onNavigateDashboard}>
+          <div className="yn-brand-mark">YN</div>
+          <div>
+            <div className="yn-brand-title">Yến Ngọc</div>
+            <div className="yn-brand-sub">Ôn thi Trắc nghiệm</div>
           </div>
         </button>
 
-        {/* Desktop Nav */}
-        <nav
-          className="yn-desktop-nav"
-          style={{
-            display: "flex",
-            alignItems: "center",
-            gap: 4,
-            flex: 1,
-            justifyContent: "center",
-          }}
-        >
+        <nav className="yn-desktop-nav" aria-label="Điều hướng chính">
           {navItems.map((item) => {
             const isActive = selectedKey === item.key;
             return (
-              <Button
+              <button
                 key={item.key}
-                type={isActive ? "primary" : "text"}
-                ghost={isActive}
-                icon={item.icon}
+                type="button"
+                className={`yn-nav-btn ${isActive ? "is-active" : ""}`}
                 onClick={item.onClick}
-                style={{
-                  borderRadius: 8,
-                  fontWeight: isActive ? 600 : 500,
-                  background: isActive ? "#EFF6FF" : undefined,
-                  borderColor: isActive ? "#BFDBFE" : "transparent",
-                  color: isActive ? "#0F3D5E" : "#334E68",
-                }}
               >
-                {item.label}
-              </Button>
+                {item.icon}
+                <span>{item.label}</span>
+              </button>
             );
           })}
         </nav>
 
-        {/* Right Actions */}
-        <Space size={10}>
+        <div style={{ display: "flex", alignItems: "center", gap: 8, flexShrink: 0 }}>
           {totalWrong > 0 && (
-            <Button
-              size="middle"
-              danger
-              type="default"
-              icon={<ExclamationCircleOutlined />}
+            <button
+              type="button"
               onClick={onReviewAllWrong}
-              className="yn-wrong-pill"
               style={{
-                borderRadius: 8,
+                display: "inline-flex",
+                alignItems: "center",
+                gap: 6,
+                height: 32,
+                padding: "0 10px",
+                borderRadius: 3,
+                border: "1px solid #FECACA",
                 background: "#FEF2F2",
-                borderColor: "#FECACA",
-                color: "#B91C1C",
+                color: "#991B1B",
+                fontSize: 12.5,
                 fontWeight: 600,
+                cursor: "pointer",
+                whiteSpace: "nowrap",
+                fontFamily: "inherit",
               }}
             >
-              <span className="yn-hide-xs">Ôn câu sai</span>
-              <Badge
-                count={totalWrong}
-                color="#DC2626"
-                style={{ marginLeft: 6, boxShadow: "none" }}
-              />
-            </Button>
+              <ExclamationCircleOutlined />
+              <span>Sai ({totalWrong})</span>
+            </button>
           )}
-          <Tag
-            icon={<BookOutlined />}
-            style={{
-              margin: 0,
-              padding: "4px 10px",
-              borderRadius: 8,
-              background: "#F8FAFC",
-              borderColor: "#E3E8EF",
-              color: "#334E68",
-              fontWeight: 600,
-            }}
-            className="yn-hide-sm"
-          >
-            370 câu
-          </Tag>
           <Button
             type="text"
-            icon={<MenuOutlined style={{ fontSize: 18 }} />}
+            icon={<MenuOutlined style={{ fontSize: 17, color: "#0F172A" }} />}
             onClick={() => setDrawerOpen(true)}
             className="yn-mobile-menu-btn"
-            aria-label="Mở menu điều hướng"
+            aria-label="Mở menu"
+            style={{ width: 34, height: 34, padding: 0 }}
           />
-        </Space>
+        </div>
       </div>
 
       <Drawer
         title={
-          <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-            <div
-              style={{
-                width: 30,
-                height: 30,
-                borderRadius: 7,
-                background: "#0F3D5E",
-                color: "#fff",
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
-                fontWeight: 700,
-                fontSize: 12,
-              }}
-            >
+          <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+            <div className="yn-brand-mark" style={{ width: 26, height: 26, fontSize: 11 }}>
               YN
             </div>
-            <span style={{ fontWeight: 700, color: "#102A43" }}>Yến Ngọc</span>
+            <span style={{ fontWeight: 700, fontSize: 15, color: "#0F172A" }}>Yến Ngọc</span>
           </div>
         }
         placement="right"
         onClose={() => setDrawerOpen(false)}
         open={drawerOpen}
-        width={280}
+        width={260}
       >
         <Menu
           mode="inline"
@@ -274,28 +168,6 @@ export default function AppHeader({
           }))}
         />
       </Drawer>
-
-      <style jsx global>{`
-        .yn-mobile-menu-btn {
-          display: none !important;
-        }
-        @media (max-width: 900px) {
-          .yn-desktop-nav {
-            display: none !important;
-          }
-          .yn-mobile-menu-btn {
-            display: inline-flex !important;
-          }
-          .yn-hide-sm {
-            display: none !important;
-          }
-        }
-        @media (max-width: 480px) {
-          .yn-hide-xs {
-            display: none !important;
-          }
-        }
-      `}</style>
     </header>
   );
 }

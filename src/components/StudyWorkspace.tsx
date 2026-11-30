@@ -2,9 +2,8 @@
 
 import React, { useCallback, useEffect, useMemo, useState } from "react";
 import {
-  Alert,
+  App as AntdApp,
   Button,
-  Card,
   Col,
   Drawer,
   Empty,
@@ -12,14 +11,10 @@ import {
   Popconfirm,
   Progress,
   Row,
-  Segmented,
   Select,
-  Space,
   Switch,
   Tag,
   Tooltip,
-  Typography,
-  message,
 } from "antd";
 import {
   AppstoreOutlined,
@@ -45,8 +40,6 @@ import type {
   SubjectId,
 } from "@/types/quiz";
 
-const { Title, Text } = Typography;
-
 interface StudyWorkspaceProps {
   subjectId: SubjectId;
   store: ProgressStore;
@@ -70,6 +63,7 @@ export default function StudyWorkspace({
   onResetSubject,
   onSwitchToExam,
 }: StudyWorkspaceProps) {
+  const { message } = AntdApp.useApp();
   const subject = SUBJECT_MAP[subjectId];
   const allQuestions = ALL_QUESTIONS_BY_SUBJECT[subjectId];
 
@@ -80,10 +74,10 @@ export default function StudyWorkspace({
   const [autoNext, setAutoNext] = useState(false);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [mobileGridOpen, setMobileGridOpen] = useState(false);
-  // Track local selection for the currently active question (allowing instant retry without losing stats)
-  const [sessionSelected, setSessionSelected] = useState<Record<string, OptionKey | undefined>>({});
+  const [sessionSelected, setSessionSelected] = useState<
+    Record<string, OptionKey | undefined>
+  >({});
 
-  // Sync incoming initial filters when subject or props change
   useEffect(() => {
     setStatusFilter(initialStatus);
     setChapterFilter(initialChapter);
@@ -128,7 +122,6 @@ export default function StudyWorkspace({
     return list;
   }, [allQuestions, chapterFilter, statusFilter, searchText, store.questions, shuffledOrder]);
 
-  // Clamp index if filter shrinks list
   const safeIndex =
     filteredQuestions.length === 0
       ? 0
@@ -137,9 +130,6 @@ export default function StudyWorkspace({
   const currentQuestion = filteredQuestions[safeIndex] ?? null;
   const currentProgress = currentQuestion ? store.questions[currentQuestion.id] : undefined;
 
-  // Determine whether we currently display feedback for currentQuestion
-  // If user clicked "Làm lại câu này", sessionSelected[id] is explicitly undefined while in retry state;
-  // otherwise use sessionSelected[id] or stored lastSelected.
   const hasSessionOverride = currentQuestion
     ? Object.prototype.hasOwnProperty.call(sessionSelected, currentQuestion.id)
     : false;
@@ -157,7 +147,7 @@ export default function StudyWorkspace({
       if (autoNext && opt === currentQuestion.answer && safeIndex < filteredQuestions.length - 1) {
         window.setTimeout(() => {
           setCurrentIndex((i) => Math.min(i + 1, filteredQuestions.length - 1));
-        }, 750);
+        }, 700);
       }
     },
     [currentQuestion, activeSelected, onRecordAnswer, autoNext, safeIndex, filteredQuestions.length]
@@ -173,7 +163,7 @@ export default function StudyWorkspace({
     if (shuffledOrder) {
       setShuffledOrder(null);
       setCurrentIndex(0);
-      message.info("Đã khôi phục thứ tự câu hỏi gốc.");
+      message.info("Đã về thứ tự câu hỏi ban đầu");
       return;
     }
     const ids = allQuestions.map((q) => q.id);
@@ -183,10 +173,9 @@ export default function StudyWorkspace({
     }
     setShuffledOrder(ids);
     setCurrentIndex(0);
-    message.success("Đã xáo trộn thứ tự câu hỏi.");
+    message.success("Đã xáo trộn thứ tự câu hỏi");
   };
 
-  // Keyboard shortcuts (A/B/C/D or 1/2/3/4, Left/Right arrows)
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       const tag = (e.target as HTMLElement | null)?.tagName;
@@ -224,6 +213,14 @@ export default function StudyWorkspace({
     ? (["A", "B", "C", "D"] as OptionKey[]).filter((k) => Boolean(currentQuestion.options[k]))
     : [];
 
+  const statusTabs: Array<{ value: FilterStatus; label: string; count: number }> = [
+    { value: "all", label: "Tất cả", count: subjectStats.total },
+    { value: "unlearned", label: "Chưa học", count: subjectStats.unlearned },
+    { value: "learned", label: "Đã học", count: subjectStats.learned },
+    { value: "wrong", label: "Câu sai", count: subjectStats.wrong },
+    { value: "bookmarked", label: "Đánh dấu", count: subjectStats.bookmarked },
+  ];
+
   const navigatorContent = (
     <div>
       <div style={{ marginBottom: 14 }}>
@@ -231,22 +228,22 @@ export default function StudyWorkspace({
           style={{
             display: "flex",
             justifyContent: "space-between",
-            fontSize: 13,
+            fontSize: 12.5,
             marginBottom: 6,
           }}
         >
-          <Text strong style={{ color: "#102A43" }}>
-            Tiến độ môn học
-          </Text>
-          <Text className="tabular-nums" style={{ color: "#486581", fontWeight: 600 }}>
+          <span style={{ fontWeight: 600, color: "#0F172A" }}>Tiến độ môn học</span>
+          <span className="tabular-nums" style={{ color: "#475569", fontWeight: 600 }}>
             {subjectStats.learned}/{subjectStats.total} ({subjectStats.completion}%)
-          </Text>
+          </span>
         </div>
         <Progress
           percent={subjectStats.completion}
           size="small"
           strokeColor={subject.accentColor}
+          trailColor="#E2E8F0"
           showInfo={false}
+          style={{ margin: 0 }}
         />
         <div
           style={{
@@ -255,17 +252,17 @@ export default function StudyWorkspace({
             flexWrap: "wrap",
             marginTop: 8,
             fontSize: 12,
-            color: "#486581",
+            color: "#475569",
           }}
         >
           <span>
             <span
               style={{
                 display: "inline-block",
-                width: 9,
-                height: 9,
-                borderRadius: 2,
-                background: "#16A34A",
+                width: 8,
+                height: 8,
+                borderRadius: 1,
+                background: "#15803D",
                 marginRight: 4,
               }}
             />
@@ -275,10 +272,10 @@ export default function StudyWorkspace({
             <span
               style={{
                 display: "inline-block",
-                width: 9,
-                height: 9,
-                borderRadius: 2,
-                background: "#DC2626",
+                width: 8,
+                height: 8,
+                borderRadius: 1,
+                background: "#B91C1C",
                 marginRight: 4,
               }}
             />
@@ -288,9 +285,9 @@ export default function StudyWorkspace({
             <span
               style={{
                 display: "inline-block",
-                width: 9,
-                height: 9,
-                borderRadius: 99,
+                width: 8,
+                height: 8,
+                borderRadius: 1,
                 background: "#D97706",
                 marginRight: 4,
               }}
@@ -336,49 +333,32 @@ export default function StudyWorkspace({
 
   return (
     <div className="yn-container">
-      {/* Subject Header Strip */}
-      <div
-        className="yn-card"
-        style={{
-          padding: "16px 20px",
-          marginBottom: 16,
-          display: "flex",
-          flexWrap: "wrap",
-          alignItems: "center",
-          justifyContent: "space-between",
-          gap: 12,
-        }}
-      >
-        <div>
-          <Space size={8} style={{ marginBottom: 4 }}>
-            <Tag
-              style={{
-                margin: 0,
-                background: subject.badgeBg,
-                color: subject.accentColor,
-                border: "none",
-                fontWeight: 700,
-              }}
-            >
-              {subject.code}
-            </Tag>
-            <Text type="secondary" style={{ fontSize: 12.5 }}>
-              {subject.sourceNote}
-            </Text>
-          </Space>
-          <Title level={4} style={{ margin: 0, color: "#102A43" }}>
-            {subject.name}
-          </Title>
+      {/* Compact Subject Bar */}
+      <div className="yn-panel yn-study-header">
+        <div className="yn-study-title-row">
+          <Tag
+            style={{
+              margin: 0,
+              background: subject.badgeBg,
+              color: subject.accentColor,
+              border: "none",
+              fontWeight: 700,
+              flexShrink: 0,
+            }}
+          >
+            {subject.code}
+          </Tag>
+          <h1 className="yn-study-title">{subject.name}</h1>
         </div>
 
-        <Space wrap size={8}>
+        <div className="yn-study-actions" style={{ display: "flex", gap: 8, flexShrink: 0 }}>
           <Button
             icon={<FileDoneOutlined />}
             type="primary"
             style={{ background: subject.accentColor, borderColor: subject.accentColor }}
             onClick={onSwitchToExam}
           >
-            Thi thử môn này
+            Thi thử
           </Button>
           <Button
             icon={<SwapOutlined />}
@@ -386,37 +366,37 @@ export default function StudyWorkspace({
             ghost={Boolean(shuffledOrder)}
             onClick={handleShuffle}
           >
-            {shuffledOrder ? "Đang xáo trộn" : "Xáo trộn"}
+            {shuffledOrder ? "Bỏ trộn" : "Trộn đề"}
           </Button>
           <Popconfirm
-            title="Xóa toàn bộ tiến độ môn này?"
-            description="Lịch sử làm đúng/sai và đánh dấu của môn này sẽ được đặt lại về ban đầu."
-            okText="Xác nhận xóa"
+            title="Đặt lại tiến độ môn này?"
+            description="Toàn bộ kết quả làm bài và đánh dấu của môn này sẽ được xóa."
+            okText="Xác nhận"
             cancelText="Hủy"
             okButtonProps={{ danger: true }}
             onConfirm={() => {
               onResetSubject(subjectId);
               setSessionSelected({});
               setCurrentIndex(0);
-              message.success("Đã đặt lại tiến độ học môn " + subject.shortName);
+              message.success("Đã đặt lại tiến độ môn " + subject.shortName);
             }}
           >
-            <Button icon={<DeleteOutlined />} danger type="text">
+            <Button icon={<DeleteOutlined />} danger>
               Đặt lại
             </Button>
           </Popconfirm>
-        </Space>
+        </div>
       </div>
 
-      {/* Filter Toolbar */}
+      {/* Filter Bar */}
       <div
-        className="yn-card"
+        className="yn-panel"
         style={{
-          padding: "14px 16px",
-          marginBottom: 18,
+          padding: "12px 14px",
+          marginBottom: 16,
           display: "flex",
           flexDirection: "column",
-          gap: 12,
+          gap: 10,
         }}
       >
         <div
@@ -428,27 +408,41 @@ export default function StudyWorkspace({
             justifyContent: "space-between",
           }}
         >
-          <div style={{ overflowX: "auto", maxWidth: "100%" }}>
-            <Segmented
-              value={statusFilter}
-              onChange={(val) => {
-                setStatusFilter(val as FilterStatus);
-                setCurrentIndex(0);
-              }}
-              options={[
-                { label: `Tất cả (${subjectStats.total})`, value: "all" },
-                { label: `Chưa học (${subjectStats.unlearned})`, value: "unlearned" },
-                { label: `Đã học (${subjectStats.learned})`, value: "learned" },
-                { label: `Câu sai (${subjectStats.wrong})`, value: "wrong" },
-                { label: `Đánh dấu (${subjectStats.bookmarked})`, value: "bookmarked" },
-              ]}
-            />
+          <div className="yn-filter-tabs" role="tablist">
+            {statusTabs.map((tab) => {
+              const active = statusFilter === tab.value;
+              return (
+                <button
+                  key={tab.value}
+                  type="button"
+                  role="tab"
+                  aria-selected={active}
+                  className={`yn-filter-tab ${active ? "is-active" : ""}`}
+                  onClick={() => {
+                    setStatusFilter(tab.value);
+                    setCurrentIndex(0);
+                  }}
+                >
+                  <span>{tab.label}</span>
+                  <span className="yn-tab-count tabular-nums">({tab.count})</span>
+                </button>
+              );
+            })}
           </div>
 
-          <Space size={8} style={{ fontSize: 13, color: "#486581" }}>
+          <div
+            style={{
+              display: "flex",
+              alignItems: "center",
+              gap: 8,
+              fontSize: 12.5,
+              color: "#475569",
+              whiteSpace: "nowrap",
+            }}
+          >
             <span>Tự chuyển câu khi đúng</span>
             <Switch size="small" checked={autoNext} onChange={setAutoNext} />
-          </Space>
+          </div>
         </div>
 
         <Row gutter={[10, 10]}>
@@ -469,8 +463,8 @@ export default function StudyWorkspace({
           <Col xs={24} md={10}>
             <Input
               allowClear
-              prefix={<SearchOutlined style={{ color: "#829AB1" }} />}
-              placeholder="Tìm theo từ khóa hoặc số câu (vd: 45, xương bướm)..."
+              prefix={<SearchOutlined style={{ color: "#94A3B8" }} />}
+              placeholder="Tìm từ khóa hoặc số câu..."
               value={searchText}
               onChange={(e) => {
                 setSearchText(e.target.value);
@@ -481,14 +475,14 @@ export default function StudyWorkspace({
         </Row>
       </div>
 
-      {/* Main Study Grid */}
-      <Row gutter={[20, 20]}>
+      {/* Main Content Grid */}
+      <Row gutter={[16, 16]}>
         <Col xs={24} lg={16}>
           {!currentQuestion ? (
-            <Card className="yn-card" styles={{ body: { padding: "48px 24px" } }}>
+            <div className="yn-panel" style={{ padding: "44px 20px", textAlign: "center" }}>
               <Empty
                 description={
-                  <span style={{ color: "#486581" }}>
+                  <span style={{ color: "#475569", fontSize: 13.5 }}>
                     Không có câu hỏi nào phù hợp bộ lọc hiện tại.
                   </span>
                 }
@@ -504,33 +498,31 @@ export default function StudyWorkspace({
                   Xem tất cả câu hỏi
                 </Button>
               </Empty>
-            </Card>
+            </div>
           ) : (
-            <Card className="yn-card" styles={{ body: { padding: "22px 24px" } }}>
-              {/* Question Meta Top Bar */}
+            <div className="yn-panel" style={{ padding: "18px 20px" }}>
+              {/* Question Top Metadata */}
               <div
                 style={{
                   display: "flex",
-                  flexWrap: "wrap",
                   alignItems: "center",
                   justifyContent: "space-between",
-                  gap: 10,
-                  paddingBottom: 14,
-                  marginBottom: 18,
-                  borderBottom: "1px solid #EDF1F7",
+                  gap: 8,
+                  paddingBottom: 12,
+                  marginBottom: 14,
+                  borderBottom: "1px solid #E7ECF2",
                 }}
               >
-                <Space wrap size={8}>
+                <div style={{ display: "flex", alignItems: "center", gap: 6, flexWrap: "wrap" }}>
                   <Tag
                     style={{
                       margin: 0,
-                      background: "#0F3D5E",
+                      background: "#143D60",
                       color: "#FFFFFF",
                       border: "none",
                       fontWeight: 700,
-                      fontSize: 13,
-                      padding: "2px 10px",
-                      borderRadius: 6,
+                      fontSize: 12.5,
+                      padding: "1px 8px",
                     }}
                     className="tabular-nums"
                   >
@@ -540,40 +532,37 @@ export default function StudyWorkspace({
                     style={{
                       margin: 0,
                       background: "#F1F5F9",
-                      color: "#334E68",
+                      color: "#334155",
                       border: "none",
-                      fontWeight: 500,
+                      fontSize: 12,
                     }}
                   >
-                    {currentQuestion.type === "true_false"
-                      ? "Đúng / Sai"
-                      : "Trắc nghiệm 4 đáp án"}
+                    {currentQuestion.type === "true_false" ? "Đúng / Sai" : "Trắc nghiệm"}
                   </Tag>
                   {currentProgress?.lastIsCorrect === true && (
-                    <Tag color="success" style={{ margin: 0 }}>
-                      Đã nắm vững
+                    <Tag color="success" style={{ margin: 0, fontSize: 12 }}>
+                      Đã thuộc
                     </Tag>
                   )}
                   {currentProgress?.lastIsCorrect === false && (
-                    <Tag color="error" style={{ margin: 0 }}>
+                    <Tag color="error" style={{ margin: 0, fontSize: 12 }}>
                       Cần ôn lại
                     </Tag>
                   )}
-                </Space>
+                </div>
 
-                <Space size={8}>
-                  <Text type="secondary" className="tabular-nums" style={{ fontSize: 13 }}>
-                    {safeIndex + 1} / {filteredQuestions.length}
-                  </Text>
+                <div style={{ display: "flex", alignItems: "center", gap: 8, flexShrink: 0 }}>
+                  <span
+                    className="tabular-nums"
+                    style={{ fontSize: 12.5, color: "#64748B", whiteSpace: "nowrap" }}
+                  >
+                    {safeIndex + 1}/{filteredQuestions.length}
+                  </span>
                   <Tooltip
-                    title={
-                      currentProgress?.bookmarked ? "Bỏ đánh dấu câu này" : "Đánh dấu để ôn lại"
-                    }
+                    title={currentProgress?.bookmarked ? "Bỏ đánh dấu" : "Đánh dấu câu này"}
                   >
                     <Button
                       size="small"
-                      type={currentProgress?.bookmarked ? "primary" : "default"}
-                      ghost={Boolean(currentProgress?.bookmarked)}
                       icon={
                         currentProgress?.bookmarked ? (
                           <StarFilled style={{ color: "#D97706" }} />
@@ -588,32 +577,24 @@ export default function StudyWorkspace({
                           : undefined
                       }
                     >
-                      {currentProgress?.bookmarked ? "Đã lưu" : "Đánh dấu"}
+                      <span className="yn-hide-xs">
+                        {currentProgress?.bookmarked ? "Đã lưu" : "Lưu"}
+                      </span>
                     </Button>
                   </Tooltip>
-                </Space>
+                </div>
               </div>
 
-              {/* Chapter subtitle */}
-              <div style={{ fontSize: 12.5, color: "#627D98", fontWeight: 500, marginBottom: 8 }}>
+              {/* Chapter label */}
+              <div style={{ fontSize: 12, color: "#64748B", fontWeight: 500, marginBottom: 6 }}>
                 {currentQuestion.chapter}
               </div>
 
               {/* Question Stem */}
-              <div
-                style={{
-                  fontSize: 17.5,
-                  fontWeight: 600,
-                  color: "#102A43",
-                  lineHeight: 1.55,
-                  marginBottom: 20,
-                }}
-              >
-                {currentQuestion.question}
-              </div>
+              <div className="yn-question-stem">{currentQuestion.question}</div>
 
               {/* Options */}
-              <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+              <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
                 {optionKeys.map((key) => {
                   const text = currentQuestion.options[key] ?? "";
                   const isAnswered = Boolean(activeSelected);
@@ -635,15 +616,15 @@ export default function StudyWorkspace({
                       onClick={() => handleSelectOption(key)}
                     >
                       <span className="yn-option-badge">{key}</span>
-                      <span style={{ flex: 1, paddingTop: 2 }}>{text}</span>
+                      <span style={{ flex: 1, paddingTop: 1 }}>{text}</span>
                       {isAnswered && isCorrectOpt && (
                         <CheckCircleFilled
-                          style={{ color: "#16A34A", fontSize: 19, marginTop: 4 }}
+                          style={{ color: "#15803D", fontSize: 17, marginTop: 3, flexShrink: 0 }}
                         />
                       )}
                       {isAnswered && isUserPick && !isCorrectOpt && (
                         <CloseCircleFilled
-                          style={{ color: "#DC2626", fontSize: 19, marginTop: 4 }}
+                          style={{ color: "#B91C1C", fontSize: 17, marginTop: 3, flexShrink: 0 }}
                         />
                       )}
                     </button>
@@ -651,64 +632,64 @@ export default function StudyWorkspace({
                 })}
               </div>
 
-              {/* Immediate Feedback & Explanation */}
+              {/* High-Contrast Enterprise Feedback Box */}
               {activeSelected && (
-                <div style={{ marginTop: 18 }}>
-                  <Alert
-                    type={activeSelected === currentQuestion.answer ? "success" : "error"}
-                    showIcon
-                    message={
-                      <span style={{ fontWeight: 700 }}>
-                        {activeSelected === currentQuestion.answer
-                          ? "Chính xác! Bạn đã chọn đúng đáp án."
-                          : `Chưa chính xác. Đáp án đúng là ${currentQuestion.answer}.`}
-                      </span>
-                    }
-                    description={
-                      <div style={{ marginTop: 4, color: "#243B53", lineHeight: 1.55 }}>
-                        {currentQuestion.explanation}
-                      </div>
-                    }
-                    style={{ borderRadius: 10 }}
-                  />
+                <div
+                  className={`yn-feedback-box ${
+                    activeSelected === currentQuestion.answer ? "is-correct" : "is-wrong"
+                  }`}
+                >
+                  <div className="yn-feedback-title">
+                    {activeSelected === currentQuestion.answer ? (
+                      <>
+                        <CheckCircleFilled style={{ color: "#15803D" }} />
+                        <span>Chính xác</span>
+                      </>
+                    ) : (
+                      <>
+                        <CloseCircleFilled style={{ color: "#B91C1C" }} />
+                        <span>Chưa chính xác — Đáp án đúng là {currentQuestion.answer}</span>
+                      </>
+                    )}
+                  </div>
+                  <div className="yn-feedback-body">{currentQuestion.explanation}</div>
                 </div>
               )}
 
-              {/* Bottom Navigation Footer */}
+              {/* Bottom Navigation */}
               <div
                 style={{
                   display: "flex",
-                  flexWrap: "wrap",
                   alignItems: "center",
                   justifyContent: "space-between",
-                  gap: 10,
-                  marginTop: 22,
-                  paddingTop: 16,
-                  borderTop: "1px solid #EDF1F7",
+                  gap: 8,
+                  marginTop: 18,
+                  paddingTop: 14,
+                  borderTop: "1px solid #E7ECF2",
                 }}
               >
-                <Space>
+                <div style={{ display: "flex", gap: 6 }}>
                   <Button
                     icon={<LeftOutlined />}
                     disabled={safeIndex === 0}
                     onClick={() => setCurrentIndex((i) => Math.max(0, i - 1))}
                   >
-                    Câu trước
+                    <span className="yn-hide-xs">Câu trước</span>
                   </Button>
                   {activeSelected && (
                     <Button icon={<RedoOutlined />} onClick={handleRetryCurrent}>
-                      Làm lại câu này
+                      Làm lại
                     </Button>
                   )}
-                </Space>
+                </div>
 
-                <Space>
+                <div style={{ display: "flex", gap: 6 }}>
                   <Button
                     className="yn-mobile-grid-btn"
                     icon={<AppstoreOutlined />}
                     onClick={() => setMobileGridOpen(true)}
                   >
-                    Danh sách ({filteredQuestions.length})
+                    Bảng câu
                   </Button>
                   <Button
                     type="primary"
@@ -719,45 +700,41 @@ export default function StudyWorkspace({
                       setCurrentIndex((i) => Math.min(filteredQuestions.length - 1, i + 1))
                     }
                   >
-                    Câu tiếp theo
+                    Tiếp theo
                   </Button>
-                </Space>
+                </div>
               </div>
 
               <div
                 className="yn-kbd-hint"
-                style={{
-                  marginTop: 12,
-                  fontSize: 12,
-                  color: "#829AB1",
-                  textAlign: "right",
-                }}
+                style={{ marginTop: 10, fontSize: 11.5, color: "#94A3B8", textAlign: "right" }}
               >
-                Phím tắt: <strong>A / B / C / D</strong> (hoặc 1–4) để chọn đáp án •{" "}
+                Phím tắt: <strong>A / B / C / D</strong> (hoặc 1–4) chọn đáp án ·{" "}
                 <strong>← / →</strong> chuyển câu
               </div>
-            </Card>
+            </div>
           )}
         </Col>
 
-        {/* Desktop Right Navigator */}
+        {/* Desktop Navigator Sidebar */}
         <Col xs={0} lg={8}>
-          <Card
-            className="yn-card"
-            title={
-              <span style={{ fontWeight: 700, fontSize: 15, color: "#102A43" }}>
-                Bảng câu hỏi ({filteredQuestions.length})
-              </span>
-            }
-            styles={{ body: { padding: 16 } }}
-            style={{ position: "sticky", top: 78 }}
-          >
-            {navigatorContent}
-          </Card>
+          <div className="yn-panel" style={{ position: "sticky", top: 72 }}>
+            <div
+              style={{
+                padding: "12px 16px",
+                borderBottom: "1px solid #E7ECF2",
+                fontWeight: 700,
+                fontSize: 14,
+                color: "#0F172A",
+              }}
+            >
+              Bảng câu hỏi ({filteredQuestions.length})
+            </div>
+            <div style={{ padding: 14 }}>{navigatorContent}</div>
+          </div>
         </Col>
       </Row>
 
-      {/* Mobile Question Grid Drawer */}
       <Drawer
         title={`Bảng câu hỏi (${filteredQuestions.length})`}
         placement="bottom"
@@ -767,20 +744,6 @@ export default function StudyWorkspace({
       >
         {navigatorContent}
       </Drawer>
-
-      <style jsx global>{`
-        .yn-mobile-grid-btn {
-          display: none !important;
-        }
-        @media (max-width: 991px) {
-          .yn-mobile-grid-btn {
-            display: inline-flex !important;
-          }
-          .yn-kbd-hint {
-            display: none !important;
-          }
-        }
-      `}</style>
     </div>
   );
 }

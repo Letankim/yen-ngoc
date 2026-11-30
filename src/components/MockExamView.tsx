@@ -2,18 +2,14 @@
 
 import React, { useEffect, useMemo, useState } from "react";
 import {
-  Alert,
   Button,
-  Card,
   Col,
   Modal,
   Progress,
   Radio,
   Row,
   Select,
-  Space,
   Tag,
-  Typography,
 } from "antd";
 import {
   ArrowLeftOutlined,
@@ -28,8 +24,6 @@ import {
 } from "@ant-design/icons";
 import { ALL_QUESTIONS_BY_SUBJECT, SUBJECT_MAP } from "@/data/subjects";
 import type { ExamRecord, OptionKey, Question, SubjectId } from "@/types/quiz";
-
-const { Title, Text } = Typography;
 
 interface MockExamViewProps {
   subjectId: SubjectId;
@@ -63,7 +57,6 @@ export default function MockExamView({
   const [durationUsed, setDurationUsed] = useState(0);
   const [reviewFilter, setReviewFilter] = useState<"all" | "wrong">("all");
 
-  // Reset setup defaults when subject changes
   useEffect(() => {
     setPhase("setup");
     setQuestionCount(Math.min(40, pool.length));
@@ -96,7 +89,6 @@ export default function MockExamView({
     [subjectId, subject.name, onSaveExamResult]
   );
 
-  // Countdown timer
   useEffect(() => {
     if (phase !== "running") return;
     if (secondsLeft <= 0) {
@@ -162,58 +154,45 @@ export default function MockExamView({
 
   if (phase === "setup") {
     return (
-      <div className="yn-container" style={{ maxWidth: 760 }}>
+      <div className="yn-container" style={{ maxWidth: 680 }}>
         <Button
           type="text"
           icon={<ArrowLeftOutlined />}
           onClick={onBackToStudy}
-          style={{ marginBottom: 12, paddingLeft: 0, color: "#486581" }}
+          style={{ marginBottom: 10, paddingLeft: 0, color: "#475569" }}
         >
           Quay lại luyện tập
         </Button>
 
-        <Card className="yn-card" styles={{ body: { padding: 28 } }}>
-          <Space size={10} style={{ marginBottom: 8 }}>
-            <Tag
-              style={{
-                background: subject.badgeBg,
-                color: subject.accentColor,
-                border: "none",
-                fontWeight: 700,
-              }}
-            >
-              CHẾ ĐỘ THI THỬ
-            </Tag>
-          </Space>
-          <Title level={3} style={{ margin: "0 0 6px", color: "#102A43" }}>
-            Thiết lập đề thi thử
-          </Title>
-          <Text style={{ color: "#486581", display: "block", marginBottom: 24 }}>
-            Đề thi được trộn ngẫu nhiên từ ngân hàng câu hỏi. Các câu làm sai sau khi nộp bài sẽ tự
-            động lưu vào mục <strong>Câu sai</strong> để Yến Ngọc ôn lại.
-          </Text>
+        <div className="yn-panel" style={{ padding: "22px 24px" }}>
+          <h1 className="yn-page-title" style={{ marginBottom: 4 }}>
+            Thiết lập bài thi thử
+          </h1>
+          <p className="yn-page-subtitle" style={{ marginBottom: 22 }}>
+            Câu hỏi được chọn ngẫu nhiên. Sau khi nộp bài, các câu làm sai sẽ tự động lưu vào mục{" "}
+            <strong>Câu sai</strong> để ôn tập lại.
+          </p>
 
           <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
             <div>
-              <Text strong style={{ display: "block", marginBottom: 6, color: "#102A43" }}>
+              <div style={{ fontWeight: 600, fontSize: 13.5, color: "#0F172A", marginBottom: 6 }}>
                 Môn thi
-              </Text>
+              </div>
               <Select
                 value={subjectId}
                 onChange={(val) => onChangeSubject(val as SubjectId)}
                 style={{ width: "100%" }}
-                size="large"
                 options={[
-                  { label: "Giải phẫu – Sinh lý (Ngân hàng 250 câu)", value: "gpsl" },
-                  { label: "Giáo dục Quốc phòng – An ninh (Ngân hàng 120 câu)", value: "gdqp" },
+                  { label: "Giải phẫu – Sinh lý (250 câu)", value: "gpsl" },
+                  { label: "Giáo dục Quốc phòng – An ninh (120 câu)", value: "gdqp" },
                 ]}
               />
             </div>
 
             <div>
-              <Text strong style={{ display: "block", marginBottom: 8, color: "#102A43" }}>
+              <div style={{ fontWeight: 600, fontSize: 13.5, color: "#0F172A", marginBottom: 8 }}>
                 Số lượng câu hỏi
-              </Text>
+              </div>
               <Radio.Group
                 value={questionCount}
                 onChange={(e) => setQuestionCount(e.target.value)}
@@ -223,14 +202,14 @@ export default function MockExamView({
                 <Radio.Button value={20}>20 câu</Radio.Button>
                 <Radio.Button value={40}>40 câu</Radio.Button>
                 <Radio.Button value={50}>50 câu</Radio.Button>
-                <Radio.Button value={pool.length}>Tất cả ({pool.length} câu)</Radio.Button>
+                <Radio.Button value={pool.length}>Tất cả ({pool.length})</Radio.Button>
               </Radio.Group>
             </div>
 
             <div>
-              <Text strong style={{ display: "block", marginBottom: 8, color: "#102A43" }}>
+              <div style={{ fontWeight: 600, fontSize: 13.5, color: "#0F172A", marginBottom: 8 }}>
                 Thời gian làm bài
-              </Text>
+              </div>
               <Radio.Group
                 value={timeMinutes}
                 onChange={(e) => setTimeMinutes(e.target.value)}
@@ -244,7 +223,7 @@ export default function MockExamView({
               </Radio.Group>
             </div>
 
-            <div style={{ paddingTop: 8 }}>
+            <div style={{ paddingTop: 6 }}>
               <Button
                 type="primary"
                 size="large"
@@ -253,15 +232,14 @@ export default function MockExamView({
                 style={{
                   background: subject.accentColor,
                   borderColor: subject.accentColor,
-                  height: 44,
-                  paddingInline: 28,
+                  paddingInline: 24,
                 }}
               >
-                Bắt đầu làm bài thi
+                Bắt đầu làm bài
               </Button>
             </div>
           </div>
-        </Card>
+        </div>
       </div>
     );
   }
@@ -274,66 +252,71 @@ export default function MockExamView({
 
     return (
       <div className="yn-container">
-        {/* Exam Top Status Bar */}
         <div
-          className="yn-card"
+          className="yn-panel"
           style={{
-            padding: "14px 20px",
-            marginBottom: 18,
+            padding: "12px 16px",
+            marginBottom: 14,
             display: "flex",
             flexWrap: "wrap",
             alignItems: "center",
             justifyContent: "space-between",
-            gap: 12,
+            gap: 10,
           }}
         >
-          <div>
-            <Text strong style={{ fontSize: 15, color: "#102A43", display: "block" }}>
-              Thi thử: {subject.name}
-            </Text>
-            <Text type="secondary" className="tabular-nums" style={{ fontSize: 13 }}>
-              Đã trả lời {answeredCount}/{examQuestions.length} câu
-            </Text>
+          <div style={{ minWidth: 0 }}>
+            <div style={{ fontWeight: 700, fontSize: 14.5, color: "#0F172A" }}>
+              Thi thử: {subject.shortName}
+            </div>
+            <div className="tabular-nums" style={{ fontSize: 12.5, color: "#64748B" }}>
+              Đã chọn {answeredCount}/{examQuestions.length} câu
+            </div>
           </div>
 
-          <Space size={12}>
-            <Tag
-              icon={<ClockCircleOutlined />}
-              color={isLowTime ? "error" : "processing"}
+          <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+            <span
               className="tabular-nums"
               style={{
-                margin: 0,
-                fontSize: 15,
+                display: "inline-flex",
+                alignItems: "center",
+                gap: 6,
+                height: 36,
+                padding: "0 12px",
+                borderRadius: 4,
+                border: `1px solid ${isLowTime ? "#FECACA" : "#CBD5E1"}`,
+                background: isLowTime ? "#FEF2F2" : "#F8FAFC",
+                color: isLowTime ? "#991B1B" : "#0F172A",
                 fontWeight: 700,
-                padding: "5px 12px",
-                borderRadius: 8,
+                fontSize: 14,
               }}
             >
+              <ClockCircleOutlined />
               {formatTimer(secondsLeft)}
-            </Tag>
+            </span>
             <Button type="primary" icon={<FileDoneOutlined />} onClick={handleConfirmSubmit}>
               Nộp bài
             </Button>
-          </Space>
+          </div>
         </div>
 
-        <Row gutter={[20, 20]}>
+        <Row gutter={[16, 16]}>
           <Col xs={24} lg={16}>
-            <Card className="yn-card" styles={{ body: { padding: "22px 24px" } }}>
+            <div className="yn-panel" style={{ padding: "18px 20px" }}>
               <div
                 style={{
                   display: "flex",
-                  justifyContent: "space-between",
                   alignItems: "center",
-                  marginBottom: 14,
+                  justifyContent: "space-between",
+                  gap: 8,
                   paddingBottom: 12,
-                  borderBottom: "1px solid #EDF1F7",
+                  marginBottom: 14,
+                  borderBottom: "1px solid #E7ECF2",
                 }}
               >
                 <Tag
                   style={{
-                    background: "#0F3D5E",
-                    color: "#FFF",
+                    background: "#143D60",
+                    color: "#FFFFFF",
                     border: "none",
                     fontWeight: 700,
                     margin: 0,
@@ -342,24 +325,14 @@ export default function MockExamView({
                 >
                   Câu {activeIdx + 1} / {examQuestions.length}
                 </Tag>
-                <Text type="secondary" style={{ fontSize: 12.5 }}>
+                <span style={{ fontSize: 12, color: "#64748B", textAlign: "right" }}>
                   {q.chapter}
-                </Text>
+                </span>
               </div>
 
-              <div
-                style={{
-                  fontSize: 17.5,
-                  fontWeight: 600,
-                  color: "#102A43",
-                  lineHeight: 1.55,
-                  marginBottom: 20,
-                }}
-              >
-                {q.question}
-              </div>
+              <div className="yn-question-stem">{q.question}</div>
 
-              <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+              <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
                 {optKeys.map((key) => {
                   const selected = answers[q.id] === key;
                   return (
@@ -370,7 +343,7 @@ export default function MockExamView({
                       onClick={() => setAnswers((prev) => ({ ...prev, [q.id]: key }))}
                     >
                       <span className="yn-option-badge">{key}</span>
-                      <span style={{ flex: 1, paddingTop: 2 }}>{q.options[key]}</span>
+                      <span style={{ flex: 1, paddingTop: 1 }}>{q.options[key]}</span>
                     </button>
                   );
                 })}
@@ -380,9 +353,9 @@ export default function MockExamView({
                 style={{
                   display: "flex",
                   justifyContent: "space-between",
-                  marginTop: 22,
-                  paddingTop: 16,
-                  borderTop: "1px solid #EDF1F7",
+                  marginTop: 18,
+                  paddingTop: 14,
+                  borderTop: "1px solid #E7ECF2",
                 }}
               >
                 <Button
@@ -399,49 +372,58 @@ export default function MockExamView({
                   disabled={activeIdx >= examQuestions.length - 1}
                   onClick={() => setActiveIdx((i) => Math.min(examQuestions.length - 1, i + 1))}
                 >
-                  Câu tiếp theo
+                  Tiếp theo
                 </Button>
               </div>
-            </Card>
+            </div>
           </Col>
 
           <Col xs={24} lg={8}>
-            <Card
-              className="yn-card"
-              title={<span style={{ fontWeight: 700 }}>Phiếu trả lời</span>}
-              styles={{ body: { padding: 16 } }}
-            >
-              <Progress
-                percent={Math.round((answeredCount / examQuestions.length) * 100)}
-                size="small"
-                strokeColor="#0F3D5E"
-                style={{ marginBottom: 14 }}
-              />
-              <div className="yn-nav-grid">
-                {examQuestions.map((item, idx) => {
-                  const isAnswered = Boolean(answers[item.id]);
-                  return (
-                    <button
-                      key={item.id}
-                      type="button"
-                      className={`yn-nav-tile tabular-nums ${isAnswered ? "is-answered" : ""} ${
-                        idx === activeIdx ? "is-active" : ""
-                      }`}
-                      onClick={() => setActiveIdx(idx)}
-                    >
-                      {idx + 1}
-                    </button>
-                  );
-                })}
+            <div className="yn-panel">
+              <div
+                style={{
+                  padding: "12px 16px",
+                  borderBottom: "1px solid #E7ECF2",
+                  fontWeight: 700,
+                  fontSize: 14,
+                  color: "#0F172A",
+                }}
+              >
+                Phiếu trả lời
               </div>
-            </Card>
+              <div style={{ padding: 14 }}>
+                <Progress
+                  percent={Math.round((answeredCount / examQuestions.length) * 100)}
+                  size="small"
+                  strokeColor="#143D60"
+                  style={{ marginBottom: 12 }}
+                />
+                <div className="yn-nav-grid">
+                  {examQuestions.map((item, idx) => {
+                    const isAnswered = Boolean(answers[item.id]);
+                    return (
+                      <button
+                        key={item.id}
+                        type="button"
+                        className={`yn-nav-tile tabular-nums ${isAnswered ? "is-answered" : ""} ${
+                          idx === activeIdx ? "is-active" : ""
+                        }`}
+                        onClick={() => setActiveIdx(idx)}
+                      >
+                        {idx + 1}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            </div>
           </Col>
         </Row>
       </div>
     );
   }
 
-  // Result phase
+  // Result Phase
   const passed = (resultStats?.score10 ?? 0) >= 5;
   const reviewList =
     reviewFilter === "wrong"
@@ -449,96 +431,100 @@ export default function MockExamView({
       : examQuestions;
 
   return (
-    <div className="yn-container" style={{ maxWidth: 960 }}>
-      <Card className="yn-card" styles={{ body: { padding: 28 } }} style={{ marginBottom: 20 }}>
-        <Row gutter={[20, 20]} align="middle">
+    <div className="yn-container" style={{ maxWidth: 920 }}>
+      <div className="yn-panel" style={{ padding: "20px 22px", marginBottom: 18 }}>
+        <Row gutter={[16, 16]} align="middle">
           <Col xs={24} md={15}>
             <Tag color={passed ? "success" : "error"} style={{ fontWeight: 700, marginBottom: 8 }}>
               {passed ? "ĐẠT YÊU CẦU" : "CẦN ÔN TẬP THÊM"}
             </Tag>
-            <Title level={3} style={{ margin: "0 0 6px", color: "#102A43" }}>
-              Kết quả thi thử — {subject.name}
-            </Title>
-            <Text style={{ color: "#486581" }}>
-              Thời gian hoàn thành: <strong className="tabular-nums">{formatTimer(durationUsed)}</strong>{" "}
-              • Các câu làm sai đã được tự động thêm vào danh sách <strong>Câu sai</strong> để ôn
-              lại.
-            </Text>
-
-            <Space wrap style={{ marginTop: 18 }}>
+            <h1 className="yn-page-title" style={{ marginBottom: 4 }}>
+              Kết quả thi thử — {subject.shortName}
+            </h1>
+            <p className="yn-page-subtitle" style={{ marginBottom: 16 }}>
+              Thời gian: <strong className="tabular-nums">{formatTimer(durationUsed)}</strong> · Các
+              câu sai đã được tự động lưu vào mục <strong>Câu sai</strong>.
+            </p>
+            <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
               <Button type="primary" icon={<RedoOutlined />} onClick={() => setPhase("setup")}>
                 Thi đề mới
               </Button>
               <Button onClick={onBackToStudy}>Quay lại luyện tập</Button>
-            </Space>
+            </div>
           </Col>
 
           <Col xs={24} md={9}>
             <div
               style={{
                 background: "#F8FAFC",
-                border: "1px solid #E3E8EF",
-                borderRadius: 12,
-                padding: 18,
+                border: "1px solid #E7ECF2",
+                borderRadius: 4,
+                padding: 16,
                 textAlign: "center",
               }}
             >
-              <Text type="secondary" style={{ fontSize: 13 }}>
-                Điểm hệ 10
-              </Text>
+              <div style={{ fontSize: 12.5, color: "#64748B" }}>Điểm hệ 10</div>
               <div
                 className="tabular-nums"
                 style={{
-                  fontSize: 38,
+                  fontSize: 34,
                   fontWeight: 700,
                   color: passed ? "#15803D" : "#B91C1C",
                   lineHeight: 1.2,
-                  margin: "4px 0 10px",
+                  margin: "4px 0 8px",
                 }}
               >
                 {resultStats?.score10.toFixed(1)}
               </div>
-              <Space size={14} className="tabular-nums" style={{ fontSize: 13 }}>
+              <div
+                className="tabular-nums"
+                style={{ display: "flex", justifyContent: "center", gap: 12, fontSize: 12.5 }}
+              >
                 <span style={{ color: "#15803D", fontWeight: 600 }}>
                   Đúng: {resultStats?.correct}
                 </span>
                 <span style={{ color: "#B91C1C", fontWeight: 600 }}>
                   Sai: {resultStats?.wrong}
                 </span>
-                <span style={{ color: "#627D98" }}>Bỏ trống: {resultStats?.skipped}</span>
-              </Space>
+                <span style={{ color: "#64748B" }}>Trống: {resultStats?.skipped}</span>
+              </div>
             </div>
           </Col>
         </Row>
-      </Card>
+      </div>
 
       <div
         style={{
           display: "flex",
           justifyContent: "space-between",
           alignItems: "center",
-          marginBottom: 14,
+          marginBottom: 12,
           flexWrap: "wrap",
           gap: 10,
         }}
       >
-        <Title level={4} style={{ margin: 0, color: "#102A43" }}>
+        <h2 className="yn-section-heading" style={{ margin: 0 }}>
           Chi tiết bài làm ({reviewList.length} câu)
-        </Title>
-        <Radio.Group
-          value={reviewFilter}
-          onChange={(e) => setReviewFilter(e.target.value)}
-          optionType="button"
-          buttonStyle="solid"
-        >
-          <Radio.Button value="all">Tất cả ({examQuestions.length})</Radio.Button>
-          <Radio.Button value="wrong">
-            Câu sai / Chưa làm ({(resultStats?.wrong ?? 0) + (resultStats?.skipped ?? 0)})
-          </Radio.Button>
-        </Radio.Group>
+        </h2>
+        <div style={{ display: "flex", gap: 6 }}>
+          <button
+            type="button"
+            className={`yn-filter-tab ${reviewFilter === "all" ? "is-active" : ""}`}
+            onClick={() => setReviewFilter("all")}
+          >
+            Tất cả ({examQuestions.length})
+          </button>
+          <button
+            type="button"
+            className={`yn-filter-tab ${reviewFilter === "wrong" ? "is-active" : ""}`}
+            onClick={() => setReviewFilter("wrong")}
+          >
+            Sai / Trống ({(resultStats?.wrong ?? 0) + (resultStats?.skipped ?? 0)})
+          </button>
+        </div>
       </div>
 
-      <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
+      <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
         {reviewList.map((q) => {
           const picked = answers[q.id];
           const isRight = picked === q.answer;
@@ -546,19 +532,26 @@ export default function MockExamView({
             Boolean(q.options[k])
           );
           return (
-            <Card key={q.id} className="yn-card" styles={{ body: { padding: "18px 20px" } }}>
-              <Space style={{ marginBottom: 8 }}>
+            <div key={q.id} className="yn-panel" style={{ padding: "16px 18px" }}>
+              <div
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "space-between",
+                  gap: 8,
+                  marginBottom: 8,
+                  flexWrap: "wrap",
+                }}
+              >
                 <Tag color={isRight ? "success" : "error"} style={{ margin: 0, fontWeight: 600 }}>
-                  Câu {q.number} • {isRight ? "Đúng" : picked ? "Sai" : "Bỏ trống"}
+                  Câu {q.number} · {isRight ? "Đúng" : picked ? "Sai" : "Bỏ trống"}
                 </Tag>
-                <Text type="secondary" style={{ fontSize: 12.5 }}>
-                  {q.chapter}
-                </Text>
-              </Space>
-              <div style={{ fontWeight: 600, fontSize: 15.5, color: "#102A43", marginBottom: 12 }}>
+                <span style={{ fontSize: 12, color: "#64748B" }}>{q.chapter}</span>
+              </div>
+              <div style={{ fontWeight: 600, fontSize: 15, color: "#0F172A", marginBottom: 10 }}>
                 {q.question}
               </div>
-              <div style={{ display: "flex", flexDirection: "column", gap: 6, marginBottom: 12 }}>
+              <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
                 {optKeys.map((k) => {
                   const isAns = k === q.answer;
                   const isSel = k === picked;
@@ -566,9 +559,9 @@ export default function MockExamView({
                     <div
                       key={k}
                       style={{
-                        padding: "8px 12px",
-                        borderRadius: 8,
-                        fontSize: 14,
+                        padding: "8px 10px",
+                        borderRadius: 3,
+                        fontSize: 13.5,
                         display: "flex",
                         alignItems: "center",
                         gap: 8,
@@ -578,25 +571,23 @@ export default function MockExamView({
                           ? "#FEF2F2"
                           : "#F8FAFC",
                         border: `1px solid ${
-                          isAns ? "#86EFAC" : isSel && !isAns ? "#FCA5A5" : "#EDF1F7"
+                          isAns ? "#86EFAC" : isSel && !isAns ? "#FCA5A5" : "#E7ECF2"
                         }`,
-                        color: isAns ? "#166534" : isSel && !isAns ? "#991B1B" : "#334E68",
+                        color: isAns ? "#14532D" : isSel && !isAns ? "#7F1D1D" : "#334155",
                       }}
                     >
                       <strong>{k}.</strong>
                       <span style={{ flex: 1 }}>{q.options[k]}</span>
-                      {isAns && <CheckCircleFilled style={{ color: "#16A34A" }} />}
-                      {isSel && !isAns && <CloseCircleFilled style={{ color: "#DC2626" }} />}
+                      {isAns && <CheckCircleFilled style={{ color: "#15803D" }} />}
+                      {isSel && !isAns && <CloseCircleFilled style={{ color: "#B91C1C" }} />}
                     </div>
                   );
                 })}
               </div>
-              <Alert
-                type="info"
-                message={q.explanation}
-                style={{ borderRadius: 8, fontSize: 13.5 }}
-              />
-            </Card>
+              <div className="yn-feedback-box is-neutral" style={{ marginTop: 10 }}>
+                <div className="yn-feedback-body">{q.explanation}</div>
+              </div>
+            </div>
           );
         })}
       </div>

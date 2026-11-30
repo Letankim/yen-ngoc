@@ -1,19 +1,7 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
-import {
-  Button,
-  Card,
-  Col,
-  Empty,
-  Progress,
-  Row,
-  Segmented,
-  Space,
-  Table,
-  Tag,
-  Typography,
-} from "antd";
+import { Button, Col, Empty, Progress, Row, Table, Tag, Typography } from "antd";
 import {
   ArrowRightOutlined,
   BookOutlined,
@@ -30,7 +18,7 @@ import { ALL_QUESTIONS, ALL_QUESTIONS_BY_SUBJECT, SUBJECTS } from "@/data/subjec
 import { computeStats } from "@/lib/storage";
 import type { ExamRecord, FilterStatus, ProgressStore, SubjectId } from "@/types/quiz";
 
-const { Title, Text, Paragraph } = Typography;
+const { Text } = Typography;
 
 interface DashboardViewProps {
   store: ProgressStore;
@@ -53,12 +41,13 @@ export default function DashboardView({
     [store.questions]
   );
 
-  const subjectStats = useMemo(() => {
-    return {
+  const subjectStats = useMemo(
+    () => ({
       gpsl: computeStats(ALL_QUESTIONS_BY_SUBJECT.gpsl, store.questions),
       gdqp: computeStats(ALL_QUESTIONS_BY_SUBJECT.gdqp, store.questions),
-    };
-  }, [store.questions]);
+    }),
+    [store.questions]
+  );
 
   const chapterRows = useMemo(() => {
     const qs = ALL_QUESTIONS_BY_SUBJECT[chapterTab];
@@ -86,266 +75,320 @@ export default function DashboardView({
 
   return (
     <div className="yn-container">
-      {/* Top Executive Banner */}
-      <div
-        className="yn-card"
-        style={{
-          padding: "24px 28px",
-          marginBottom: 20,
-          display: "flex",
-          flexWrap: "wrap",
-          alignItems: "center",
-          justifyContent: "space-between",
-          gap: 16,
-          borderLeft: "4px solid #0F3D5E",
-        }}
-      >
+      {/* Top Compact Header */}
+      <div className="yn-panel yn-page-header">
         <div>
-          <Tag
-            style={{
-              background: "#EFF6FF",
-              borderColor: "#BFDBFE",
-              color: "#0F3D5E",
-              fontWeight: 600,
-              marginBottom: 8,
-            }}
-          >
-            CỔNG ÔN THI TRẮC NGHIỆM CHÍNH QUY
-          </Tag>
-          <Title level={3} style={{ margin: "0 0 6px", color: "#102A43" }}>
-            Chào mừng trở lại, Yến Ngọc
-          </Title>
-          <Text style={{ color: "#486581", fontSize: 14.5 }}>
-            Hệ thống tự động lưu tiến độ học, thống kê câu làm sai và phân loại theo từng môn học & chương bài.
-          </Text>
+          <h1 className="yn-page-title">Chào Yến Ngọc</h1>
+          <p className="yn-page-subtitle">
+            Theo dõi tiến độ học, ôn tập câu làm sai và thi thử theo từng môn học.
+          </p>
         </div>
-        <Space wrap>
+        <div
+          className="yn-page-header-actions"
+          style={{ display: "flex", gap: 8, flexShrink: 0 }}
+        >
           <Button
             type="primary"
-            size="large"
-            icon={<BookOutlined />}
+            icon={<MedicineBoxOutlined />}
             onClick={() => onOpenStudy("gpsl", { status: "all" })}
+            style={{ background: "#0E745E", borderColor: "#0E745E" }}
           >
-            Học Giải phẫu – Sinh lý
+            Giải phẫu – SL
           </Button>
           <Button
-            size="large"
+            type="primary"
             icon={<SafetyCertificateOutlined />}
             onClick={() => onOpenStudy("gdqp", { status: "all" })}
-            style={{ borderColor: "#0F3D5E", color: "#0F3D5E" }}
           >
-            Học GDQP – An ninh
+            GDQP – An ninh
           </Button>
-        </Space>
+        </div>
       </div>
 
-      {/* KPI Row */}
-      <Row gutter={[16, 16]} style={{ marginBottom: 24 }}>
-        <Col xs={12} sm={12} lg={6}>
-          <Card size="small" className="yn-card" styles={{ body: { padding: 18 } }}>
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-              <Text type="secondary" style={{ fontSize: 13, fontWeight: 500 }}>
-                Tổng tiến độ ôn tập
-              </Text>
-              <BookOutlined style={{ color: "#0F3D5E", fontSize: 16 }} />
+      {/* KPI Summary Row */}
+      <Row gutter={[12, 12]} style={{ marginBottom: 22 }}>
+        <Col xs={12} lg={6}>
+          <div className="yn-panel" style={{ padding: "14px 16px" }}>
+            <div
+              style={{
+                display: "flex",
+                justifyContent: "space-between",
+                alignItems: "center",
+                gap: 6,
+              }}
+            >
+              <span
+                style={{
+                  fontSize: 12.5,
+                  color: "#475569",
+                  fontWeight: 500,
+                  whiteSpace: "nowrap",
+                }}
+              >
+                Đã học
+              </span>
+              <BookOutlined style={{ color: "#143D60", fontSize: 14 }} />
             </div>
             <div
               className="tabular-nums"
-              style={{ fontSize: 26, fontWeight: 700, color: "#102A43", margin: "8px 0 4px" }}
+              style={{
+                fontSize: 22,
+                fontWeight: 700,
+                color: "#0F172A",
+                margin: "6px 0 6px",
+                whiteSpace: "nowrap",
+              }}
             >
-              {overall.learned}{" "}
-              <span style={{ fontSize: 14, fontWeight: 500, color: "#627D98" }}>
-                / {overall.total} câu
+              {overall.learned}
+              <span style={{ fontSize: 13, fontWeight: 500, color: "#64748B" }}>
+                {" "}
+                / {overall.total}
               </span>
             </div>
             <Progress
               percent={overall.completion}
               size="small"
-              strokeColor="#0F3D5E"
+              strokeColor="#143D60"
+              trailColor="#E2E8F0"
               showInfo={false}
+              style={{ margin: 0 }}
             />
-          </Card>
+          </div>
         </Col>
 
-        <Col xs={12} sm={12} lg={6}>
-          <Card size="small" className="yn-card" styles={{ body: { padding: 18 } }}>
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-              <Text type="secondary" style={{ fontSize: 13, fontWeight: 500 }}>
-                Tỷ lệ trả lời đúng
-              </Text>
-              <CheckCircleOutlined style={{ color: "#15803D", fontSize: 16 }} />
+        <Col xs={12} lg={6}>
+          <div className="yn-panel" style={{ padding: "14px 16px" }}>
+            <div
+              style={{
+                display: "flex",
+                justifyContent: "space-between",
+                alignItems: "center",
+                gap: 6,
+              }}
+            >
+              <span
+                style={{
+                  fontSize: 12.5,
+                  color: "#475569",
+                  fontWeight: 500,
+                  whiteSpace: "nowrap",
+                }}
+              >
+                Tỷ lệ đúng
+              </span>
+              <CheckCircleOutlined style={{ color: "#15803D", fontSize: 14 }} />
             </div>
             <div
               className="tabular-nums"
-              style={{ fontSize: 26, fontWeight: 700, color: "#15803D", margin: "8px 0 4px" }}
+              style={{ fontSize: 22, fontWeight: 700, color: "#15803D", margin: "6px 0 4px" }}
             >
               {overall.accuracy}%
             </div>
-            <Text style={{ fontSize: 12.5, color: "#627D98" }}>
-              Đã nắm vững {overall.mastered} câu hỏi
-            </Text>
-          </Card>
+            <div style={{ fontSize: 12, color: "#64748B", whiteSpace: "nowrap" }}>
+              Đúng {overall.mastered} câu
+            </div>
+          </div>
         </Col>
 
-        <Col xs={12} sm={12} lg={6}>
-          <Card size="small" className="yn-card" styles={{ body: { padding: 18 } }}>
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-              <Text type="secondary" style={{ fontSize: 13, fontWeight: 500 }}>
-                Câu làm sai cần ôn
-              </Text>
-              <ExclamationCircleOutlined style={{ color: "#DC2626", fontSize: 16 }} />
+        <Col xs={12} lg={6}>
+          <div className="yn-panel" style={{ padding: "14px 16px" }}>
+            <div
+              style={{
+                display: "flex",
+                justifyContent: "space-between",
+                alignItems: "center",
+                gap: 6,
+              }}
+            >
+              <span
+                style={{
+                  fontSize: 12.5,
+                  color: "#475569",
+                  fontWeight: 500,
+                  whiteSpace: "nowrap",
+                }}
+              >
+                Câu làm sai
+              </span>
+              <ExclamationCircleOutlined style={{ color: "#B91C1C", fontSize: 14 }} />
             </div>
             <div
               className="tabular-nums"
-              style={{ fontSize: 26, fontWeight: 700, color: "#B91C1C", margin: "8px 0 4px" }}
+              style={{ fontSize: 22, fontWeight: 700, color: "#B91C1C", margin: "6px 0 4px" }}
             >
               {overall.wrong}
             </div>
-            <Text style={{ fontSize: 12.5, color: "#627D98" }}>
-              Tự động gom vào danh sách ôn lại
-            </Text>
-          </Card>
+            <div style={{ fontSize: 12, color: "#64748B", whiteSpace: "nowrap" }}>
+              Cần ôn luyện lại
+            </div>
+          </div>
         </Col>
 
-        <Col xs={12} sm={12} lg={6}>
-          <Card size="small" className="yn-card" styles={{ body: { padding: 18 } }}>
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-              <Text type="secondary" style={{ fontSize: 13, fontWeight: 500 }}>
-                Câu đã đánh dấu
-              </Text>
-              <StarOutlined style={{ color: "#D97706", fontSize: 16 }} />
+        <Col xs={12} lg={6}>
+          <div className="yn-panel" style={{ padding: "14px 16px" }}>
+            <div
+              style={{
+                display: "flex",
+                justifyContent: "space-between",
+                alignItems: "center",
+                gap: 6,
+              }}
+            >
+              <span
+                style={{
+                  fontSize: 12.5,
+                  color: "#475569",
+                  fontWeight: 500,
+                  whiteSpace: "nowrap",
+                }}
+              >
+                Đã đánh dấu
+              </span>
+              <StarOutlined style={{ color: "#B45309", fontSize: 14 }} />
             </div>
             <div
               className="tabular-nums"
-              style={{ fontSize: 26, fontWeight: 700, color: "#B45309", margin: "8px 0 4px" }}
+              style={{ fontSize: 22, fontWeight: 700, color: "#B45309", margin: "6px 0 4px" }}
             >
               {overall.bookmarked}
             </div>
-            <Text style={{ fontSize: 12.5, color: "#627D98" }}>
-              Lưu các câu trọng tâm khó nhớ
-            </Text>
-          </Card>
+            <div style={{ fontSize: 12, color: "#64748B", whiteSpace: "nowrap" }}>
+              Câu trọng tâm
+            </div>
+          </div>
         </Col>
       </Row>
 
-      {/* Subject Cards */}
-      <Title level={4} style={{ margin: "0 0 14px", color: "#102A43" }}>
-        Danh sách môn học
-      </Title>
-      <Row gutter={[20, 20]} style={{ marginBottom: 28 }}>
+      {/* Subjects */}
+      <h2 className="yn-section-heading">Môn học</h2>
+      <Row gutter={[16, 16]} style={{ marginBottom: 24 }}>
         {SUBJECTS.map((subj) => {
           const st = subjectStats[subj.id];
           const Icon =
             subj.id === "gpsl" ? MedicineBoxOutlined : SafetyCertificateOutlined;
           return (
             <Col xs={24} lg={12} key={subj.id}>
-              <Card
-                className="yn-card"
-                styles={{ body: { padding: 24 } }}
-                style={{ height: "100%" }}
+              <div
+                className="yn-panel"
+                style={{
+                  padding: "18px 20px",
+                  height: "100%",
+                  display: "flex",
+                  flexDirection: "column",
+                  justifyContent: "space-between",
+                }}
               >
-                <div
-                  style={{
-                    display: "flex",
-                    alignItems: "flex-start",
-                    justifyContent: "space-between",
-                    gap: 12,
-                    marginBottom: 14,
-                  }}
-                >
-                  <div style={{ display: "flex", gap: 12, alignItems: "center" }}>
-                    <div
-                      style={{
-                        width: 44,
-                        height: 44,
-                        borderRadius: 10,
-                        background: subj.badgeBg,
-                        color: subj.accentColor,
-                        display: "flex",
-                        alignItems: "center",
-                        justifyContent: "center",
-                        fontSize: 20,
-                        flexShrink: 0,
-                      }}
-                    >
-                      <Icon />
-                    </div>
-                    <div>
-                      <Space size={8} style={{ marginBottom: 2 }}>
-                        <Tag
-                          style={{
-                            margin: 0,
-                            background: subj.badgeBg,
-                            color: subj.accentColor,
-                            border: "none",
-                            fontWeight: 600,
-                          }}
-                        >
-                          {subj.code}
-                        </Tag>
-                        <Text type="secondary" style={{ fontSize: 12.5 }}>
-                          {subj.chapters.length} chuyên đề • {subj.totalQuestions} câu
-                        </Text>
-                      </Space>
-                      <Title level={4} style={{ margin: 0, color: "#102A43" }}>
-                        {subj.name}
-                      </Title>
-                    </div>
-                  </div>
-                </div>
-
-                <Paragraph
-                  style={{ color: "#486581", fontSize: 14, marginBottom: 16, minHeight: 42 }}
-                >
-                  {subj.description}
-                </Paragraph>
-
-                {/* Progress Bar */}
-                <div
-                  style={{
-                    background: "#F8FAFC",
-                    border: "1px solid #EDF1F7",
-                    borderRadius: 10,
-                    padding: "12px 14px",
-                    marginBottom: 18,
-                  }}
-                >
+                <div>
                   <div
                     style={{
                       display: "flex",
+                      alignItems: "center",
                       justifyContent: "space-between",
-                      marginBottom: 6,
-                      fontSize: 13,
+                      gap: 10,
+                      marginBottom: 10,
                     }}
                   >
-                    <span style={{ color: "#334E68", fontWeight: 500 }}>
-                      Đã học:{" "}
-                      <strong className="tabular-nums">
-                        {st.learned}/{st.total}
-                      </strong>{" "}
-                      ({st.completion}%)
-                    </span>
-                    <span style={{ color: "#15803D", fontWeight: 600 }} className="tabular-nums">
-                      Đúng {st.mastered} • Sai {st.wrong}
-                    </span>
+                    <div style={{ display: "flex", alignItems: "center", gap: 10, minWidth: 0 }}>
+                      <div
+                        style={{
+                          width: 36,
+                          height: 36,
+                          borderRadius: 3,
+                          background: subj.badgeBg,
+                          color: subj.accentColor,
+                          display: "flex",
+                          alignItems: "center",
+                          justifyContent: "center",
+                          fontSize: 17,
+                          flexShrink: 0,
+                        }}
+                      >
+                        <Icon />
+                      </div>
+                      <div style={{ minWidth: 0 }}>
+                        <div
+                          style={{
+                            fontWeight: 700,
+                            fontSize: 16,
+                            color: "#0F172A",
+                            lineHeight: 1.3,
+                          }}
+                        >
+                          {subj.name}
+                        </div>
+                        <div style={{ fontSize: 12.5, color: "#64748B", marginTop: 2 }}>
+                          {subj.chapters.length} chuyên đề • {subj.totalQuestions} câu hỏi
+                        </div>
+                      </div>
+                    </div>
                   </div>
-                  <Progress
-                    percent={st.completion}
-                    strokeColor={subj.accentColor}
-                    trailColor="#E2E8F0"
-                    showInfo={false}
-                    size="small"
-                  />
+
+                  <p
+                    style={{
+                      margin: "0 0 14px",
+                      fontSize: 13.5,
+                      color: "#475569",
+                      lineHeight: 1.5,
+                    }}
+                  >
+                    {subj.description}
+                  </p>
+
+                  {/* Progress Box */}
+                  <div
+                    style={{
+                      background: "#F8FAFC",
+                      border: "1px solid #E7ECF2",
+                      borderRadius: 3,
+                      padding: "10px 12px",
+                      marginBottom: 16,
+                    }}
+                  >
+                    <div
+                      style={{
+                        display: "flex",
+                        justifyContent: "space-between",
+                        alignItems: "center",
+                        marginBottom: 6,
+                        fontSize: 12.5,
+                        gap: 8,
+                      }}
+                    >
+                      <span style={{ color: "#334155", whiteSpace: "nowrap" }}>
+                        Tiến độ:{" "}
+                        <strong className="tabular-nums">
+                          {st.learned}/{st.total}
+                        </strong>{" "}
+                        ({st.completion}%)
+                      </span>
+                      <span
+                        className="tabular-nums"
+                        style={{ color: "#475569", whiteSpace: "nowrap" }}
+                      >
+                        <span style={{ color: "#15803D", fontWeight: 600 }}>Đúng {st.mastered}</span>
+                        {" · "}
+                        <span style={{ color: "#B91C1C", fontWeight: 600 }}>Sai {st.wrong}</span>
+                      </span>
+                    </div>
+                    <Progress
+                      percent={st.completion}
+                      strokeColor={subj.accentColor}
+                      trailColor="#E2E8F0"
+                      showInfo={false}
+                      size="small"
+                      style={{ margin: 0 }}
+                    />
+                  </div>
                 </div>
 
-                <Space wrap size={10}>
+                <div className="yn-subject-actions">
                   <Button
                     type="primary"
                     icon={<ArrowRightOutlined />}
                     onClick={() => onOpenStudy(subj.id, { status: "all" })}
                     style={{ background: subj.accentColor, borderColor: subj.accentColor }}
                   >
-                    {st.learned > 0 ? "Tiếp tục luyện tập" : "Bắt đầu học"}
+                    {st.learned > 0 ? "Học tiếp" : "Bắt đầu học"}
                   </Button>
                   <Button
                     danger={st.wrong > 0}
@@ -353,55 +396,66 @@ export default function DashboardView({
                     icon={<ExclamationCircleOutlined />}
                     onClick={() => onOpenStudy(subj.id, { status: "wrong" })}
                   >
-                    Ôn câu sai ({st.wrong})
+                    Câu sai ({st.wrong})
                   </Button>
-                  <Button
-                    icon={<FileDoneOutlined />}
-                    onClick={() => onOpenExam(subj.id)}
-                  >
+                  <Button icon={<FileDoneOutlined />} onClick={() => onOpenExam(subj.id)}>
                     Thi thử
                   </Button>
-                </Space>
-              </Card>
+                </div>
+              </div>
             </Col>
           );
         })}
       </Row>
 
-      {/* Chapter Progress Breakdown & Recent Exams */}
-      <Row gutter={[20, 20]}>
+      {/* Chapter Progress & Exam History */}
+      <Row gutter={[16, 16]}>
         <Col xs={24} xl={15}>
-          <Card
-            className="yn-card"
-            title={
-              <span style={{ fontWeight: 700, color: "#102A43" }}>
-                Chi tiết tiến độ theo chuyên đề
+          <div className="yn-panel" style={{ overflow: "hidden" }}>
+            <div
+              style={{
+                padding: "14px 16px",
+                borderBottom: "1px solid #E7ECF2",
+                display: "flex",
+                flexWrap: "wrap",
+                alignItems: "center",
+                justifyContent: "space-between",
+                gap: 10,
+              }}
+            >
+              <span style={{ fontWeight: 700, fontSize: 14.5, color: "#0F172A" }}>
+                Tiến độ theo chuyên đề
               </span>
-            }
-            extra={
-              <Segmented
-                value={chapterTab}
-                onChange={(val) => setChapterTab(val as SubjectId)}
-                options={[
-                  { label: "Giải phẫu – Sinh lý", value: "gpsl" },
-                  { label: "GDQP – An ninh", value: "gdqp" },
-                ]}
-              />
-            }
-            styles={{ body: { padding: "0 0 8px" } }}
-          >
+              <div style={{ display: "flex", gap: 6 }}>
+                <button
+                  type="button"
+                  className={`yn-filter-tab ${chapterTab === "gpsl" ? "is-active" : ""}`}
+                  onClick={() => setChapterTab("gpsl")}
+                >
+                  Giải phẫu – SL
+                </button>
+                <button
+                  type="button"
+                  className={`yn-filter-tab ${chapterTab === "gdqp" ? "is-active" : ""}`}
+                  onClick={() => setChapterTab("gdqp")}
+                >
+                  GDQP – An ninh
+                </button>
+              </div>
+            </div>
+
             <Table
               dataSource={chapterRows}
               pagination={false}
-              size="middle"
-              scroll={{ x: 560 }}
+              size="small"
+              scroll={{ x: 500 }}
               columns={[
                 {
                   title: "Chương / Bài học",
                   dataIndex: "chapter",
                   key: "chapter",
                   render: (text: string) => (
-                    <Text strong style={{ color: "#102A43", fontSize: 13.5 }}>
+                    <Text style={{ color: "#0F172A", fontWeight: 500, fontSize: 13 }}>
                       {text}
                     </Text>
                   ),
@@ -409,19 +463,22 @@ export default function DashboardView({
                 {
                   title: "Tiến độ",
                   key: "progress",
-                  width: 150,
+                  width: 130,
                   render: (_, r) => (
                     <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
                       <Progress
                         percent={r.completion}
                         size="small"
                         showInfo={false}
-                        strokeColor={chapterTab === "gpsl" ? "#0E7C66" : "#0F3D5E"}
-                        style={{ margin: 0, width: 70 }}
+                        strokeColor={chapterTab === "gpsl" ? "#0E745E" : "#143D60"}
+                        style={{ margin: 0, width: 58 }}
                       />
-                      <Text className="tabular-nums" style={{ fontSize: 12.5, color: "#486581" }}>
+                      <span
+                        className="tabular-nums"
+                        style={{ fontSize: 12, color: "#475569", whiteSpace: "nowrap" }}
+                      >
                         {r.learned}/{r.total}
-                      </Text>
+                      </span>
                     </div>
                   ),
                 },
@@ -429,7 +486,7 @@ export default function DashboardView({
                   title: "Sai",
                   dataIndex: "wrong",
                   key: "wrong",
-                  width: 68,
+                  width: 56,
                   align: "center",
                   render: (w: number) =>
                     w > 0 ? (
@@ -437,18 +494,19 @@ export default function DashboardView({
                         {w}
                       </Tag>
                     ) : (
-                      <Text type="secondary">0</Text>
+                      <span style={{ color: "#94A3B8", fontSize: 12 }}>0</span>
                     ),
                 },
                 {
                   title: "",
                   key: "action",
-                  width: 96,
+                  width: 74,
                   align: "right",
                   render: (_, r) => (
                     <Button
                       type="link"
                       size="small"
+                      style={{ padding: "0 4px" }}
                       onClick={() =>
                         onOpenStudy(chapterTab, { chapter: r.chapter, status: "all" })
                       }
@@ -459,83 +517,108 @@ export default function DashboardView({
                 },
               ]}
             />
-          </Card>
+          </div>
         </Col>
 
         <Col xs={24} xl={9}>
-          <Card
-            className="yn-card"
-            title={
-              <Space>
-                <TrophyOutlined style={{ color: "#0F3D5E" }} />
-                <span style={{ fontWeight: 700, color: "#102A43" }}>Lịch sử thi thử</span>
-              </Space>
-            }
-            styles={{ body: { padding: store.examHistory.length ? "12px 16px" : "28px 16px" } }}
-          >
-            {store.examHistory.length === 0 ? (
-              <Empty
-                image={Empty.PRESENTED_IMAGE_SIMPLE}
-                description={
-                  <span style={{ color: "#627D98" }}>
-                    Chưa có bài thi thử nào. Thử sức ngay để kiểm tra kiến thức!
-                  </span>
-                }
-              >
-                <Button type="primary" onClick={() => onOpenExam("gpsl")}>
-                  Làm đề thi thử đầu tiên
-                </Button>
-              </Empty>
-            ) : (
-              <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
-                {store.examHistory.slice(0, 6).map((rec: ExamRecord) => {
-                  const passed = rec.score10 >= 5;
-                  return (
-                    <div
-                      key={rec.id}
-                      style={{
-                        padding: "12px 14px",
-                        borderRadius: 10,
-                        border: "1px solid #EDF1F7",
-                        background: "#F8FAFC",
-                        display: "flex",
-                        justifyContent: "space-between",
-                        alignItems: "center",
-                        gap: 10,
-                      }}
-                    >
-                      <div>
-                        <Text strong style={{ color: "#102A43", display: "block", fontSize: 13.5 }}>
-                          {rec.subjectName}
-                        </Text>
-                        <Space size={10} style={{ fontSize: 12, color: "#627D98", marginTop: 2 }}>
-                          <span className="tabular-nums">
-                            Đúng {rec.correctCount}/{rec.totalQuestions}
-                          </span>
-                          <span>
-                            <ClockCircleOutlined /> {formatDuration(rec.durationSeconds)}
-                          </span>
-                        </Space>
-                      </div>
-                      <Tag
-                        color={passed ? "success" : "error"}
+          <div className="yn-panel" style={{ height: "100%" }}>
+            <div
+              style={{
+                padding: "14px 16px",
+                borderBottom: "1px solid #E7ECF2",
+                display: "flex",
+                alignItems: "center",
+                gap: 8,
+              }}
+            >
+              <TrophyOutlined style={{ color: "#143D60" }} />
+              <span style={{ fontWeight: 700, fontSize: 14.5, color: "#0F172A" }}>
+                Lịch sử thi thử
+              </span>
+            </div>
+
+            <div style={{ padding: store.examHistory.length ? 14 : "28px 16px" }}>
+              {store.examHistory.length === 0 ? (
+                <Empty
+                  image={Empty.PRESENTED_IMAGE_SIMPLE}
+                  description={
+                    <span style={{ color: "#64748B", fontSize: 13 }}>
+                      Chưa có bài thi thử nào.
+                    </span>
+                  }
+                >
+                  <Button type="primary" size="small" onClick={() => onOpenExam("gpsl")}>
+                    Làm đề thi thử
+                  </Button>
+                </Empty>
+              ) : (
+                <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+                  {store.examHistory.slice(0, 6).map((rec: ExamRecord) => {
+                    const passed = rec.score10 >= 5;
+                    return (
+                      <div
+                        key={rec.id}
                         style={{
-                          margin: 0,
-                          fontSize: 14,
-                          fontWeight: 700,
-                          padding: "3px 10px",
-                          borderRadius: 8,
+                          padding: "10px 12px",
+                          borderRadius: 3,
+                          border: "1px solid #E7ECF2",
+                          background: "#F8FAFC",
+                          display: "flex",
+                          justifyContent: "space-between",
+                          alignItems: "center",
+                          gap: 10,
                         }}
-                        className="tabular-nums"
                       >
-                        {rec.score10.toFixed(1)} đ
-                      </Tag>
-                    </div>
-                  );
-                })}
-              </div>
-            )}
-          </Card>
+                        <div style={{ minWidth: 0 }}>
+                          <div
+                            style={{
+                              fontWeight: 600,
+                              color: "#0F172A",
+                              fontSize: 13.5,
+                              whiteSpace: "nowrap",
+                              overflow: "hidden",
+                              textOverflow: "ellipsis",
+                            }}
+                          >
+                            {rec.subjectName}
+                          </div>
+                          <div
+                            className="tabular-nums"
+                            style={{
+                              fontSize: 12,
+                              color: "#64748B",
+                              marginTop: 2,
+                              display: "flex",
+                              gap: 10,
+                            }}
+                          >
+                            <span>
+                              Đúng {rec.correctCount}/{rec.totalQuestions}
+                            </span>
+                            <span>
+                              <ClockCircleOutlined /> {formatDuration(rec.durationSeconds)}
+                            </span>
+                          </div>
+                        </div>
+                        <Tag
+                          color={passed ? "success" : "error"}
+                          style={{
+                            margin: 0,
+                            fontSize: 13,
+                            fontWeight: 700,
+                            padding: "2px 8px",
+                          }}
+                          className="tabular-nums"
+                        >
+                          {rec.score10.toFixed(1)} đ
+                        </Tag>
+                      </div>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
+          </div>
         </Col>
       </Row>
     </div>

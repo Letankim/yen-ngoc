@@ -22,7 +22,6 @@ export interface SubjectInfo {
   name: string;
   shortName: string;
   description: string;
-  sourceNote: string;
   accentColor: string;
   badgeBg: string;
   totalQuestions: number;

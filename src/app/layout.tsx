@@ -1,7 +1,7 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Be_Vietnam_Pro } from "next/font/google";
 import { AntdRegistry } from "@ant-design/nextjs-registry";
-import { ConfigProvider } from "antd";
+import { App as AntdApp, ConfigProvider } from "antd";
 import viVN from "antd/locale/vi_VN";
 import "./globals.css";
 
@@ -13,9 +13,14 @@ const beVietnamPro = Be_Vietnam_Pro({
 });
 
 export const metadata: Metadata = {
-  title: "Yến Ngọc — Hệ thống Ôn thi Trắc nghiệm",
+  title: "Yến Ngọc — Ôn thi Trắc nghiệm",
   description:
-    "Nền tảng luyện thi trắc nghiệm chuyên nghiệp các môn Giải phẫu – Sinh lý (250 câu) và Giáo dục Quốc phòng – An ninh (120 câu).",
+    "Hệ thống ôn luyện trắc nghiệm các môn Giải phẫu – Sinh lý và Giáo dục Quốc phòng – An ninh.",
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({
@@ -31,37 +36,72 @@ export default function RootLayout({
             locale={viVN}
             theme={{
               token: {
-                colorPrimary: "#0F3D5E",
-                colorInfo: "#0F3D5E",
+                colorPrimary: "#143D60",
+                colorInfo: "#2563EB",
+                colorInfoBg: "#F1F5F9",
+                colorInfoBorder: "#CBD5E1",
                 colorSuccess: "#15803D",
+                colorSuccessBg: "#F0FDF4",
+                colorSuccessBorder: "#BBF7D0",
                 colorWarning: "#B45309",
+                colorWarningBg: "#FFFBEB",
+                colorWarningBorder: "#FDE68A",
                 colorError: "#B91C1C",
-                colorBgLayout: "#F4F6F9",
+                colorErrorBg: "#FEF2F2",
+                colorErrorBorder: "#FECACA",
+                colorBgLayout: "#F3F5F8",
                 colorBgContainer: "#FFFFFF",
-                colorBorder: "#E3E8EF",
-                colorBorderSecondary: "#EDF1F7",
-                colorText: "#102A43",
-                colorTextSecondary: "#486581",
-                borderRadius: 8,
+                colorBorder: "#D8E0EA",
+                colorBorderSecondary: "#E7ECF2",
+                colorText: "#0F172A",
+                colorTextSecondary: "#475569",
+                borderRadius: 4,
+                borderRadiusLG: 4,
+                borderRadiusSM: 2,
+                borderRadiusXS: 2,
                 fontFamily:
                   "var(--font-be-vietnam-pro), -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
               },
               components: {
                 Button: {
                   fontWeight: 500,
-                  controlHeight: 38,
+                  controlHeight: 36,
+                  borderRadius: 4,
+                  borderRadiusLG: 4,
+                  borderRadiusSM: 3,
                 },
                 Card: {
-                  borderRadiusLG: 12,
+                  borderRadiusLG: 4,
+                  headerBg: "#FFFFFF",
+                },
+                Input: {
+                  borderRadius: 4,
+                },
+                Select: {
+                  borderRadius: 4,
+                },
+                Tag: {
+                  borderRadiusSM: 2,
+                },
+                Alert: {
+                  borderRadiusLG: 4,
+                  colorInfoBg: "#F8FAFC",
+                  colorInfoBorder: "#CBD5E1",
+                  colorSuccessBg: "#F0FDF4",
+                  colorSuccessBorder: "#BBF7D0",
+                  colorErrorBg: "#FEF2F2",
+                  colorErrorBorder: "#FECACA",
                 },
                 Segmented: {
+                  borderRadius: 4,
+                  borderRadiusSM: 3,
                   itemSelectedBg: "#FFFFFF",
-                  itemSelectedColor: "#0F3D5E",
+                  itemSelectedColor: "#143D60",
                 },
               },
             }}
           >
-            {children}
+            <AntdApp>{children}</AntdApp>
           </ConfigProvider>
         </AntdRegistry>
       </body>
