@@ -1,9 +1,10 @@
 "use client";
 
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   Button,
   Col,
+  Drawer,
   Modal,
   Progress,
   Radio,
@@ -12,11 +13,15 @@ import {
   Tag,
 } from "antd";
 import {
+  AppstoreOutlined,
   ArrowLeftOutlined,
   CheckCircleFilled,
   ClockCircleOutlined,
   CloseCircleFilled,
+  ExclamationCircleOutlined,
   FileDoneOutlined,
+  FlagFilled,
+  FlagOutlined,
   LeftOutlined,
   PlayCircleOutlined,
   RedoOutlined,
@@ -33,6 +38,7 @@ interface MockExamViewProps {
     answers: Array<{ question: Question; selected?: OptionKey }>
   ) => void;
   onBackToStudy: () => void;
+  onReviewWrong: () => void;
 }
 
 type ExamPhase = "setup" | "running" | "result";
@@ -42,93 +48,179 @@ export default function MockExamView({
   onChangeSubject,
   onSaveExamResult,
   onBackToStudy,
+  onReviewWrong,
 }: MockExamViewProps) {
   const subject = SUBJECT_MAP[subjectId];
   const pool = ALL_QUESTIONS_BY_SUBJECT[subjectId];
 
   const [phase, setPhase] = useState<ExamPhase>("setup");
-  const [questionCount, setQuestionCount] = useState<number>(40);
+  const [questionCount, setQuestionCount] = useState<number>(Math.min(40, pool.length));
   const [timeMinutes, setTimeMinutes] = useState<number>(30);
+  const [chapterScope, setChapterScope] = useState<string>("ALL");
+
   const [examQuestions, setExamQuestions] = useState<Question[]>([]);
   const [answers, setAnswers] = useState<Record<string, OptionKey>>({});
+  const [flaggedIds, setFlaggedIds] = useState<Record<string, boolean>>({});
   const [activeIdx, setActiveIdx] = useState(0);
   const [secondsLeft, setSecondsLeft] = useState(0);
   const [startedAt, setStartedAt] = useState(0);
   const [durationUsed, setDurationUsed] = useState(0);
   const [reviewFilter, setReviewFilter] = useState<"all" | "wrong">("all");
 
+  // Controlled modals & mobile sheet drawer (100% React 19 safe)
+  const [submitModalOpen, setSubmitModalOpen] = useState(false);
+  const [exitModalOpen, setExitModalOpen] = useState(false);
+  const [mobileSheetOpen, setMobileSheetOpen] = useState(false);
+
+  // Refs to avoid timer drift and stale closures on auto-submit
+  const examQuestionsRef = useRef<Question[]>(examQuestions);
+  const answersRef = useRef<Record<string, OptionKey>>(answers);
+  const startedAtRef = useRef<number>(startedAt);
+  const submittedRef = useRef<boolean>(false);
+
+  examQuestionsRef.current = examQuestions;
+  answersRef.current = answers;
+  startedAtRef.current = startedAt;
+
+  const filteredPool = useMemo(() => {
+    if (chapterScope === "ALL") return pool;
+    return pool.filter((q) => q.chapter === chapterScope);
+  }, [pool, chapterScope]);
+
+  // Reset setup defaults when subject changes
   useEffect(() => {
     setPhase("setup");
+    setChapterScope("ALL");
     setQuestionCount(Math.min(40, pool.length));
+    setSubmitModalOpen(false);
+    setExitModalOpen(false);
+    setMobileSheetOpen(false);
   }, [subjectId, pool.length]);
 
-  const finishExam = React.useCallback(
-    (questionsList: Question[], answerMap: Record<string, OptionKey>, startTs: number) => {
-      const elapsed = Math.max(1, Math.round((Date.now() - startTs) / 1000));
-      setDurationUsed(elapsed);
-      let correct = 0;
-      const payload = questionsList.map((q) => {
-        const sel = answerMap[q.id];
-        if (sel === q.answer) correct++;
-        return { question: q, selected: sel };
-      });
-      const score10 = Number(((correct / questionsList.length) * 10).toFixed(2));
-      const record: ExamRecord = {
-        id: `exam-${Date.now()}`,
-        subjectId,
-        subjectName: subject.name,
-        totalQuestions: questionsList.length,
-        correctCount: correct,
-        score10,
-        durationSeconds: elapsed,
-        completedAt: Date.now(),
-      };
-      onSaveExamResult(record, payload);
-      setPhase("result");
-    },
-    [subjectId, subject.name, onSaveExamResult]
-  );
+  // Adjust questionCount if chapter scope shrinks available pool
+  useEffect(() => {
+    if (questionCount > filteredPool.length) {
+      setQuestionCount(filteredPool.length);
+    }
+  }, [filteredPool.length, questionCount]);
 
+  const executeSubmit = useCallback(() => {
+    if (submittedRef.current) return;
+    const questionsList = examQuestionsRef.current;
+    if (questionsList.length === 0) return;
+    submittedRef.current = true;
+
+    const answerMap = answersRef.current;
+    const elapsed = Math.max(1, Math.round((Date.now() - startedAtRef.current) / 1000));
+    setDurationUsed(elapsed);
+
+    let correct = 0;
+    const payload = questionsList.map((q) => {
+      const sel = answerMap[q.id];
+      if (sel === q.answer) correct++;
+      return { question: q, selected: sel };
+    });
+
+    const score10 = Number(((correct / questionsList.length) * 10).toFixed(2));
+    const record: ExamRecord = {
+      id: `exam-${Date.now()}`,
+      subjectId,
+      subjectName: subject.name,
+      totalQuestions: questionsList.length,
+      correctCount: correct,
+      score10,
+      durationSeconds: elapsed,
+      completedAt: Date.now(),
+    };
+
+    onSaveExamResult(record, payload);
+    setSubmitModalOpen(false);
+    setExitModalOpen(false);
+    setMobileSheetOpen(false);
+    setPhase("result");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }, [subjectId, subject.name, onSaveExamResult]);
+
+  // Smooth 1-second interval while running
   useEffect(() => {
     if (phase !== "running") return;
-    if (secondsLeft <= 0) {
-      finishExam(examQuestions, answers, startedAt);
-      return;
-    }
-    const timer = window.setInterval(() => {
-      setSecondsLeft((prev) => prev - 1);
+    const interval = window.setInterval(() => {
+      setSecondsLeft((prev) => {
+        if (prev <= 1) {
+          window.clearInterval(interval);
+          return 0;
+        }
+        return prev - 1;
+      });
     }, 1000);
-    return () => window.clearInterval(timer);
-  }, [phase, secondsLeft, examQuestions, answers, startedAt, finishExam]);
+    return () => window.clearInterval(interval);
+  }, [phase]);
+
+  // Auto-submit cleanly when timer hits 0
+  useEffect(() => {
+    if (phase === "running" && secondsLeft === 0 && startedAt > 0 && !submittedRef.current) {
+      executeSubmit();
+    }
+  }, [phase, secondsLeft, startedAt, executeSubmit]);
+
+  // Keyboard shortcuts during running exam (A-D / 1-4, Left/Right)
+  useEffect(() => {
+    if (phase !== "running" || submitModalOpen || exitModalOpen) return;
+    const q = examQuestions[activeIdx];
+    if (!q) return;
+
+    const onKeyDown = (e: KeyboardEvent) => {
+      const tag = (e.target as HTMLElement | null)?.tagName;
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+
+      if (e.key === "ArrowRight") {
+        e.preventDefault();
+        setActiveIdx((i) => Math.min(i + 1, examQuestions.length - 1));
+      } else if (e.key === "ArrowLeft") {
+        e.preventDefault();
+        setActiveIdx((i) => Math.max(i - 1, 0));
+      } else {
+        const keyMap: Record<string, OptionKey> = {
+          a: "A",
+          "1": "A",
+          b: "B",
+          "2": "B",
+          c: "C",
+          "3": "C",
+          d: "D",
+          "4": "D",
+        };
+        const mapped = keyMap[e.key.toLowerCase()];
+        if (mapped && q.options[mapped]) {
+          setAnswers((prev) => ({ ...prev, [q.id]: mapped }));
+        }
+      }
+    };
+
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [phase, submitModalOpen, exitModalOpen, examQuestions, activeIdx]);
 
   const startExam = () => {
-    const shuffled = [...pool];
+    const shuffled = [...filteredPool];
     for (let i = shuffled.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
     }
-    const picked = shuffled.slice(0, Math.min(questionCount, pool.length));
+    const count = Math.max(1, Math.min(questionCount, shuffled.length));
+    const picked = shuffled.slice(0, count);
+    submittedRef.current = false;
     setExamQuestions(picked);
     setAnswers({});
+    setFlaggedIds({});
     setActiveIdx(0);
     setSecondsLeft(timeMinutes * 60);
     setStartedAt(Date.now());
     setReviewFilter("all");
+    setSubmitModalOpen(false);
+    setExitModalOpen(false);
     setPhase("running");
-  };
-
-  const handleConfirmSubmit = () => {
-    const unanswered = examQuestions.length - Object.keys(answers).length;
-    Modal.confirm({
-      title: "Xác nhận nộp bài thi thử?",
-      content:
-        unanswered > 0
-          ? `Bạn còn ${unanswered} câu chưa chọn đáp án. Bạn vẫn muốn nộp bài ngay?`
-          : "Bạn đã hoàn thành toàn bộ câu hỏi. Xác nhận nộp bài và xem kết quả?",
-      okText: "Nộp bài",
-      cancelText: "Tiếp tục làm",
-      onOk: () => finishExam(examQuestions, answers, startedAt),
-    });
+    window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   const formatTimer = (sec: number) => {
@@ -137,22 +229,59 @@ export default function MockExamView({
     return `${m.toString().padStart(2, "0")}:${s.toString().padStart(2, "0")}`;
   };
 
+  const answeredCount = Object.keys(answers).length;
+  const unansweredCount = Math.max(0, examQuestions.length - answeredCount);
+  const flaggedCount = Object.values(flaggedIds).filter(Boolean).length;
+
+  const jumpToFirstUnanswered = () => {
+    const idx = examQuestions.findIndex((q) => !answers[q.id]);
+    if (idx !== -1) {
+      setActiveIdx(idx);
+      setSubmitModalOpen(false);
+    }
+  };
+
   const resultStats = useMemo(() => {
     if (phase !== "result" || examQuestions.length === 0) return null;
     let correct = 0;
     let wrong = 0;
     let skipped = 0;
+    const byChapter = new Map<string, { total: number; correct: number }>();
+
     for (const q of examQuestions) {
       const sel = answers[q.id];
-      if (!sel) skipped++;
-      else if (sel === q.answer) correct++;
-      else wrong++;
+      const ch = byChapter.get(q.chapter) ?? { total: 0, correct: 0 };
+      ch.total++;
+      if (!sel) {
+        skipped++;
+      } else if (sel === q.answer) {
+        correct++;
+        ch.correct++;
+      } else {
+        wrong++;
+      }
+      byChapter.set(q.chapter, ch);
     }
     const score10 = (correct / examQuestions.length) * 10;
-    return { correct, wrong, skipped, score10 };
+    return {
+      correct,
+      wrong,
+      skipped,
+      score10,
+      chapters: Array.from(byChapter.entries()).map(([chapter, v]) => ({
+        chapter,
+        ...v,
+        pct: Math.round((v.correct / v.total) * 100),
+      })),
+    };
   }, [phase, examQuestions, answers]);
 
+  // =========================================================
+  // PHASE 1: SETUP
+  // =========================================================
   if (phase === "setup") {
+    const presetCounts = [20, 40, 50].filter((n) => n < filteredPool.length);
+
     return (
       <div className="yn-container" style={{ maxWidth: 680 }}>
         <Button
@@ -169,8 +298,8 @@ export default function MockExamView({
             Thiết lập bài thi thử
           </h1>
           <p className="yn-page-subtitle" style={{ marginBottom: 22 }}>
-            Câu hỏi được chọn ngẫu nhiên. Sau khi nộp bài, các câu làm sai sẽ tự động lưu vào mục{" "}
-            <strong>Câu sai</strong> để ôn tập lại.
+            Câu hỏi được trộn ngẫu nhiên và tính giờ thực tế. Sau khi nộp bài, các câu làm sai sẽ
+            tự động lưu vào mục <strong>Câu sai</strong> để ôn tập lại.
           </p>
 
           <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
@@ -190,6 +319,24 @@ export default function MockExamView({
             </div>
 
             <div>
+              <div style={{ fontWeight: 600, fontSize: 13.5, color: "#0F172A", marginBottom: 6 }}>
+                Phạm vi chuyên đề
+              </div>
+              <Select
+                value={chapterScope}
+                onChange={(val) => setChapterScope(val)}
+                style={{ width: "100%" }}
+                options={[
+                  { label: `Tất cả chuyên đề (${pool.length} câu)`, value: "ALL" },
+                  ...subject.chapters.map((ch) => ({
+                    label: `${ch} (${pool.filter((q) => q.chapter === ch).length} câu)`,
+                    value: ch,
+                  })),
+                ]}
+              />
+            </div>
+
+            <div>
               <div style={{ fontWeight: 600, fontSize: 13.5, color: "#0F172A", marginBottom: 8 }}>
                 Số lượng câu hỏi
               </div>
@@ -200,10 +347,14 @@ export default function MockExamView({
                 buttonStyle="solid"
                 className="yn-radio-wrap"
               >
-                <Radio.Button value={20}>20 câu</Radio.Button>
-                <Radio.Button value={40}>40 câu</Radio.Button>
-                <Radio.Button value={50}>50 câu</Radio.Button>
-                <Radio.Button value={pool.length}>Tất cả ({pool.length})</Radio.Button>
+                {presetCounts.map((n) => (
+                  <Radio.Button key={n} value={n}>
+                    {n} câu
+                  </Radio.Button>
+                ))}
+                <Radio.Button value={filteredPool.length}>
+                  Tất cả ({filteredPool.length} câu)
+                </Radio.Button>
               </Radio.Group>
             </div>
 
@@ -246,14 +397,137 @@ export default function MockExamView({
     );
   }
 
+  // =========================================================
+  // PHASE 2: RUNNING EXAM
+  // =========================================================
   if (phase === "running") {
     const q = examQuestions[activeIdx];
+    if (!q) return null;
     const optKeys = (["A", "B", "C", "D"] as OptionKey[]).filter((k) => Boolean(q.options[k]));
-    const answeredCount = Object.keys(answers).length;
     const isLowTime = secondsLeft < 120;
+    const isFlagged = Boolean(flaggedIds[q.id]);
+
+    const answerSheetContent = (
+      <div>
+        <div
+          style={{
+            display: "flex",
+            justifyContent: "space-between",
+            fontSize: 12.5,
+            marginBottom: 6,
+            color: "#334155",
+          }}
+        >
+          <span>
+            Đã chọn: <strong className="tabular-nums">{answeredCount}/{examQuestions.length}</strong>
+          </span>
+          <span>
+            Chưa làm: <strong className="tabular-nums">{unansweredCount}</strong>
+          </span>
+        </div>
+        <Progress
+          percent={Math.round((answeredCount / examQuestions.length) * 100)}
+          size="small"
+          strokeColor="#143D60"
+          trailColor="#E2E8F0"
+          showInfo={false}
+          style={{ marginBottom: 12 }}
+        />
+
+        <div
+          style={{
+            display: "flex",
+            gap: 12,
+            flexWrap: "wrap",
+            fontSize: 11.5,
+            color: "#64748B",
+            marginBottom: 10,
+          }}
+        >
+          <span>
+            <span
+              style={{
+                display: "inline-block",
+                width: 8,
+                height: 8,
+                background: "#EFF6FF",
+                border: "1px solid #93C5FD",
+                marginRight: 4,
+              }}
+            />
+            Đã chọn
+          </span>
+          <span>
+            <span
+              style={{
+                display: "inline-block",
+                width: 8,
+                height: 8,
+                background: "#FFFFFF",
+                border: "1px solid #CBD5E1",
+                marginRight: 4,
+              }}
+            />
+            Chưa làm
+          </span>
+          <span>
+            <span
+              style={{
+                display: "inline-block",
+                width: 8,
+                height: 8,
+                background: "#D97706",
+                marginRight: 4,
+              }}
+            />
+            Đánh dấu ({flaggedCount})
+          </span>
+        </div>
+
+        <div style={{ maxHeight: 360, overflowY: "auto", paddingRight: 4 }}>
+          <div className="yn-nav-grid">
+            {examQuestions.map((item, idx) => {
+              const isAnswered = Boolean(answers[item.id]);
+              const itemFlagged = Boolean(flaggedIds[item.id]);
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  className={`yn-nav-tile tabular-nums ${isAnswered ? "is-answered" : ""} ${
+                    idx === activeIdx ? "is-active" : ""
+                  }`}
+                  onClick={() => {
+                    setActiveIdx(idx);
+                    setMobileSheetOpen(false);
+                  }}
+                >
+                  {idx + 1}
+                  {itemFlagged && <span className="yn-nav-bookmark-dot" />}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        <div style={{ marginTop: 14, paddingTop: 12, borderTop: "1px solid #E7ECF2" }}>
+          <Button
+            type="primary"
+            block
+            icon={<FileDoneOutlined />}
+            onClick={() => {
+              setMobileSheetOpen(false);
+              setSubmitModalOpen(true);
+            }}
+          >
+            Nộp bài ({answeredCount}/{examQuestions.length})
+          </Button>
+        </div>
+      </div>
+    );
 
     return (
       <div className="yn-container">
+        {/* Exam Top Bar */}
         <div
           className="yn-panel"
           style={{
@@ -272,10 +546,11 @@ export default function MockExamView({
             </div>
             <div className="tabular-nums" style={{ fontSize: 12.5, color: "#64748B" }}>
               Đã chọn {answeredCount}/{examQuestions.length} câu
+              {unansweredCount > 0 ? ` · Còn ${unansweredCount} câu chưa làm` : " · Đã hoàn thành"}
             </div>
           </div>
 
-          <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
             <span
               className="tabular-nums"
               style={{
@@ -283,7 +558,7 @@ export default function MockExamView({
                 alignItems: "center",
                 gap: 6,
                 height: 36,
-                padding: "0 12px",
+                padding: "0 11px",
                 borderRadius: 4,
                 border: `1px solid ${isLowTime ? "#FECACA" : "#CBD5E1"}`,
                 background: isLowTime ? "#FEF2F2" : "#F8FAFC",
@@ -295,7 +570,12 @@ export default function MockExamView({
               <ClockCircleOutlined />
               {formatTimer(secondsLeft)}
             </span>
-            <Button type="primary" icon={<FileDoneOutlined />} onClick={handleConfirmSubmit}>
+            <Button onClick={() => setExitModalOpen(true)}>Thoát</Button>
+            <Button
+              type="primary"
+              icon={<FileDoneOutlined />}
+              onClick={() => setSubmitModalOpen(true)}
+            >
               Nộp bài
             </Button>
           </div>
@@ -315,23 +595,45 @@ export default function MockExamView({
                   borderBottom: "1px solid #E7ECF2",
                 }}
               >
-                <Tag
-                  style={{
-                    background: "#143D60",
-                    color: "#FFFFFF",
-                    border: "none",
-                    fontWeight: 700,
-                    margin: 0,
-                  }}
-                  className="tabular-nums"
+                <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+                  <Tag
+                    style={{
+                      background: "#143D60",
+                      color: "#FFFFFF",
+                      border: "none",
+                      fontWeight: 700,
+                      margin: 0,
+                    }}
+                    className="tabular-nums"
+                  >
+                    Câu {activeIdx + 1} / {examQuestions.length}
+                  </Tag>
+                  {answers[q.id] ? (
+                    <Tag color="processing" style={{ margin: 0, fontSize: 12 }}>
+                      Đã chọn {answers[q.id]}
+                    </Tag>
+                  ) : (
+                    <Tag style={{ margin: 0, fontSize: 12 }}>Chưa chọn</Tag>
+                  )}
+                </div>
+
+                <Button
+                  size="small"
+                  icon={isFlagged ? <FlagFilled style={{ color: "#D97706" }} /> : <FlagOutlined />}
+                  onClick={() =>
+                    setFlaggedIds((prev) => ({ ...prev, [q.id]: !prev[q.id] }))
+                  }
+                  style={
+                    isFlagged
+                      ? { borderColor: "#F59E0B", color: "#B45309", background: "#FFFBEB" }
+                      : undefined
+                  }
                 >
-                  Câu {activeIdx + 1} / {examQuestions.length}
-                </Tag>
-                <span style={{ fontSize: 12, color: "#64748B", textAlign: "right" }}>
-                  {q.chapter}
-                </span>
+                  <span className="yn-hide-xs">{isFlagged ? "Đã gắn cờ" : "Xem lại"}</span>
+                </Button>
               </div>
 
+              <div style={{ fontSize: 12, color: "#64748B", marginBottom: 6 }}>{q.chapter}</div>
               <div className="yn-question-stem">{q.question}</div>
 
               <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
@@ -351,37 +653,55 @@ export default function MockExamView({
                 })}
               </div>
 
-              <div
-                style={{
-                  display: "flex",
-                  justifyContent: "space-between",
-                  marginTop: 18,
-                  paddingTop: 14,
-                  borderTop: "1px solid #E7ECF2",
-                }}
-              >
-                <Button
-                  icon={<LeftOutlined />}
-                  disabled={activeIdx === 0}
-                  onClick={() => setActiveIdx((i) => Math.max(0, i - 1))}
-                >
-                  Câu trước
-                </Button>
-                <Button
-                  type="primary"
-                  icon={<RightOutlined />}
-                  iconPosition="end"
-                  disabled={activeIdx >= examQuestions.length - 1}
-                  onClick={() => setActiveIdx((i) => Math.min(examQuestions.length - 1, i + 1))}
-                >
-                  Tiếp theo
-                </Button>
+              {/* Zero-overflow responsive footer */}
+              <div className="yn-question-footer">
+                <div className="yn-footer-primary">
+                  <Button
+                    icon={<LeftOutlined />}
+                    disabled={activeIdx === 0}
+                    onClick={() => setActiveIdx((i) => Math.max(0, i - 1))}
+                  >
+                    Câu trước
+                  </Button>
+                  {activeIdx < examQuestions.length - 1 ? (
+                    <Button
+                      type="primary"
+                      icon={<RightOutlined />}
+                      iconPosition="end"
+                      onClick={() =>
+                        setActiveIdx((i) => Math.min(examQuestions.length - 1, i + 1))
+                      }
+                    >
+                      Tiếp theo
+                    </Button>
+                  ) : (
+                    <Button
+                      type="primary"
+                      icon={<FileDoneOutlined />}
+                      style={{ background: "#0E745E", borderColor: "#0E745E" }}
+                      onClick={() => setSubmitModalOpen(true)}
+                    >
+                      Nộp bài
+                    </Button>
+                  )}
+                </div>
+
+                <div className="yn-footer-secondary yn-footer-secondary-mobile-only">
+                  <Button
+                    className="yn-mobile-grid-btn"
+                    icon={<AppstoreOutlined />}
+                    onClick={() => setMobileSheetOpen(true)}
+                  >
+                    Phiếu trả lời ({answeredCount}/{examQuestions.length})
+                  </Button>
+                </div>
               </div>
             </div>
           </Col>
 
-          <Col xs={24} lg={8}>
-            <div className="yn-panel">
+          {/* Desktop Answer Sheet */}
+          <Col xs={0} lg={8}>
+            <div className="yn-panel" style={{ position: "sticky", top: 72 }}>
               <div
                 style={{
                   padding: "12px 16px",
@@ -393,40 +713,157 @@ export default function MockExamView({
               >
                 Phiếu trả lời
               </div>
-              <div style={{ padding: 14 }}>
-                <Progress
-                  percent={Math.round((answeredCount / examQuestions.length) * 100)}
-                  size="small"
-                  strokeColor="#143D60"
-                  style={{ marginBottom: 12 }}
-                />
-                <div className="yn-nav-grid">
-                  {examQuestions.map((item, idx) => {
-                    const isAnswered = Boolean(answers[item.id]);
-                    return (
-                      <button
-                        key={item.id}
-                        type="button"
-                        className={`yn-nav-tile tabular-nums ${isAnswered ? "is-answered" : ""} ${
-                          idx === activeIdx ? "is-active" : ""
-                        }`}
-                        onClick={() => setActiveIdx(idx)}
-                      >
-                        {idx + 1}
-                      </button>
-                    );
-                  })}
-                </div>
-              </div>
+              <div style={{ padding: 14 }}>{answerSheetContent}</div>
             </div>
           </Col>
         </Row>
+
+        {/* Mobile Answer Sheet Drawer */}
+        <Drawer
+          title={
+            <span style={{ fontWeight: 700, fontSize: 15, color: "#0F172A" }}>
+              Phiếu trả lời ({answeredCount}/{examQuestions.length})
+            </span>
+          }
+          placement="bottom"
+          height="74vh"
+          open={mobileSheetOpen}
+          onClose={() => setMobileSheetOpen(false)}
+          styles={{
+            header: { background: "#FFFFFF", borderBottom: "1px solid #E7ECF2" },
+            body: { background: "#FFFFFF", padding: 16 },
+          }}
+        >
+          {answerSheetContent}
+        </Drawer>
+
+        {/* Controlled Submit Confirmation Modal (100% Reliable in React 19) */}
+        <Modal
+          open={submitModalOpen}
+          onCancel={() => setSubmitModalOpen(false)}
+          centered
+          width={440}
+          title={
+            <div style={{ display: "flex", alignItems: "center", gap: 8, color: "#0F172A" }}>
+              <FileDoneOutlined style={{ color: "#143D60" }} />
+              <span>Xác nhận nộp bài thi thử</span>
+            </div>
+          }
+          footer={
+            <div style={{ display: "flex", justifyContent: "flex-end", gap: 8, flexWrap: "wrap" }}>
+              {unansweredCount > 0 && (
+                <Button onClick={jumpToFirstUnanswered}>Về câu chưa làm</Button>
+              )}
+              <Button onClick={() => setSubmitModalOpen(false)}>Tiếp tục làm</Button>
+              <Button type="primary" icon={<FileDoneOutlined />} onClick={executeSubmit}>
+                Xác nhận nộp bài
+              </Button>
+            </div>
+          }
+        >
+          <div style={{ padding: "8px 0 4px" }}>
+            <div
+              style={{
+                display: "grid",
+                gridTemplateColumns: "1fr 1fr",
+                gap: 8,
+                marginBottom: 14,
+              }}
+            >
+              <div
+                style={{
+                  background: "#F8FAFC",
+                  border: "1px solid #E7ECF2",
+                  borderRadius: 4,
+                  padding: "10px 12px",
+                }}
+              >
+                <div style={{ fontSize: 12, color: "#64748B" }}>Đã trả lời</div>
+                <div
+                  className="tabular-nums"
+                  style={{ fontSize: 18, fontWeight: 700, color: "#143D60" }}
+                >
+                  {answeredCount} / {examQuestions.length} câu
+                </div>
+              </div>
+              <div
+                style={{
+                  background: "#F8FAFC",
+                  border: "1px solid #E7ECF2",
+                  borderRadius: 4,
+                  padding: "10px 12px",
+                }}
+              >
+                <div style={{ fontSize: 12, color: "#64748B" }}>Thời gian còn lại</div>
+                <div
+                  className="tabular-nums"
+                  style={{ fontSize: 18, fontWeight: 700, color: "#0F172A" }}
+                >
+                  {formatTimer(secondsLeft)}
+                </div>
+              </div>
+            </div>
+
+            {unansweredCount > 0 ? (
+              <div className="yn-feedback-box is-wrong" style={{ marginTop: 0 }}>
+                <div className="yn-feedback-title">
+                  <ExclamationCircleOutlined />
+                  <span>Còn {unansweredCount} câu chưa chọn đáp án</span>
+                </div>
+                <div className="yn-feedback-body">
+                  Các câu bỏ trống sẽ bị tính là chưa đúng. Bạn vẫn muốn xác nhận nộp bài ngay?
+                </div>
+              </div>
+            ) : (
+              <div className="yn-feedback-box is-correct" style={{ marginTop: 0 }}>
+                <div className="yn-feedback-title">
+                  <CheckCircleFilled />
+                  <span>Bạn đã trả lời đủ {examQuestions.length} câu hỏi</span>
+                </div>
+                <div className="yn-feedback-body">
+                  Nhấn <strong>Xác nhận nộp bài</strong> để chấm điểm và xem đáp án chi tiết.
+                </div>
+              </div>
+            )}
+          </div>
+        </Modal>
+
+        {/* Controlled Exit Confirmation Modal */}
+        <Modal
+          open={exitModalOpen}
+          onCancel={() => setExitModalOpen(false)}
+          centered
+          width={400}
+          title={<span style={{ color: "#0F172A" }}>Thoát bài thi thử?</span>}
+          footer={
+            <div style={{ display: "flex", justifyContent: "flex-end", gap: 8 }}>
+              <Button onClick={() => setExitModalOpen(false)}>Ở lại làm tiếp</Button>
+              <Button
+                danger
+                type="primary"
+                onClick={() => {
+                  setExitModalOpen(false);
+                  setPhase("setup");
+                }}
+              >
+                Thoát bài thi
+              </Button>
+            </div>
+          }
+        >
+          <p style={{ margin: "6px 0", color: "#334155", fontSize: 14 }}>
+            Kết quả bài thi hiện tại chưa được nộp sẽ không được lưu. Bạn có chắc chắn muốn thoát?
+          </p>
+        </Modal>
       </div>
     );
   }
 
-  // Result Phase
+  // =========================================================
+  // PHASE 3: RESULT & REVIEW
+  // =========================================================
   const passed = (resultStats?.score10 ?? 0) >= 5;
+  const wrongAndSkipped = (resultStats?.wrong ?? 0) + (resultStats?.skipped ?? 0);
   const reviewList =
     reviewFilter === "wrong"
       ? examQuestions.filter((q) => answers[q.id] !== q.answer)
@@ -444,13 +881,18 @@ export default function MockExamView({
               Kết quả thi thử — {subject.shortName}
             </h1>
             <p className="yn-page-subtitle" style={{ marginBottom: 16 }}>
-              Thời gian: <strong className="tabular-nums">{formatTimer(durationUsed)}</strong> · Các
-              câu sai đã được tự động lưu vào mục <strong>Câu sai</strong>.
+              Thời gian làm bài: <strong className="tabular-nums">{formatTimer(durationUsed)}</strong>{" "}
+              · Các câu làm sai đã được lưu vào mục <strong>Câu sai</strong> để ôn tập lại.
             </p>
             <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
               <Button type="primary" icon={<RedoOutlined />} onClick={() => setPhase("setup")}>
                 Thi đề mới
               </Button>
+              {(resultStats?.wrong ?? 0) > 0 && (
+                <Button danger icon={<ExclamationCircleOutlined />} onClick={onReviewWrong}>
+                  Ôn ngay câu sai ({resultStats?.wrong})
+                </Button>
+              )}
               <Button onClick={onBackToStudy}>Quay lại luyện tập</Button>
             </div>
           </Col>
@@ -493,6 +935,55 @@ export default function MockExamView({
             </div>
           </Col>
         </Row>
+
+        {/* Chapter Breakdown inside Result */}
+        {resultStats && resultStats.chapters.length > 1 && (
+          <div style={{ marginTop: 18, paddingTop: 14, borderTop: "1px solid #E7ECF2" }}>
+            <div style={{ fontSize: 13, fontWeight: 700, color: "#0F172A", marginBottom: 10 }}>
+              Phân tích kết quả theo chuyên đề
+            </div>
+            <Row gutter={[10, 8]}>
+              {resultStats.chapters.map((ch) => (
+                <Col xs={24} sm={12} key={ch.chapter}>
+                  <div
+                    style={{
+                      display: "flex",
+                      justifyContent: "space-between",
+                      alignItems: "center",
+                      gap: 8,
+                      fontSize: 12.5,
+                      padding: "6px 10px",
+                      background: "#F8FAFC",
+                      border: "1px solid #E7ECF2",
+                      borderRadius: 3,
+                    }}
+                  >
+                    <span
+                      style={{
+                        color: "#334155",
+                        overflow: "hidden",
+                        textOverflow: "ellipsis",
+                        whiteSpace: "nowrap",
+                      }}
+                    >
+                      {ch.chapter}
+                    </span>
+                    <span
+                      className="tabular-nums"
+                      style={{
+                        fontWeight: 700,
+                        color: ch.pct >= 70 ? "#15803D" : ch.pct >= 50 ? "#B45309" : "#B91C1C",
+                        whiteSpace: "nowrap",
+                      }}
+                    >
+                      {ch.correct}/{ch.total} ({ch.pct}%)
+                    </span>
+                  </div>
+                </Col>
+              ))}
+            </Row>
+          </div>
+        )}
       </div>
 
       <div
@@ -521,13 +1012,13 @@ export default function MockExamView({
             className={`yn-filter-tab ${reviewFilter === "wrong" ? "is-active" : ""}`}
             onClick={() => setReviewFilter("wrong")}
           >
-            Sai / Trống ({(resultStats?.wrong ?? 0) + (resultStats?.skipped ?? 0)})
+            Sai / Trống ({wrongAndSkipped})
           </button>
         </div>
       </div>
 
       <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
-        {reviewList.map((q) => {
+        {reviewList.map((q, idx) => {
           const picked = answers[q.id];
           const isRight = picked === q.answer;
           const optKeys = (["A", "B", "C", "D"] as OptionKey[]).filter((k) =>
@@ -546,7 +1037,7 @@ export default function MockExamView({
                 }}
               >
                 <Tag color={isRight ? "success" : "error"} style={{ margin: 0, fontWeight: 600 }}>
-                  Câu {q.number} · {isRight ? "Đúng" : picked ? "Sai" : "Bỏ trống"}
+                  Câu {idx + 1} (Mã #{q.number}) · {isRight ? "Đúng" : picked ? "Sai" : "Bỏ trống"}
                 </Tag>
                 <span style={{ fontSize: 12, color: "#64748B" }}>{q.chapter}</span>
               </div>

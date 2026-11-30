@@ -122,6 +122,7 @@ export default function YenNgocApp() {
             onChangeSubject={setActiveSubject}
             onSaveExamResult={saveExamResult}
             onBackToStudy={() => handleOpenStudy(activeSubject, { status: "all" })}
+            onReviewWrong={() => handleOpenStudy(activeSubject, { status: "wrong" })}
           />
         )}
       </main>

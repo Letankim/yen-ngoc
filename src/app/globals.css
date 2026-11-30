@@ -686,9 +686,15 @@ body {
 }
 
 /* Crisp Ant Design Surface & Toast Overrides (Guarantee White BG + Dark Text) */
-.ant-drawer-content {
+.ant-drawer-content,
+.ant-modal-content {
   background: #ffffff !important;
   color: #0f172a !important;
+  border-radius: 4px !important;
+}
+
+.ant-modal-header {
+  background: #ffffff !important;
 }
 
 .ant-popover-inner {
