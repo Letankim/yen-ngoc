@@ -1,0 +1,4002 @@
+[
+  {
+    "id": "gpsl-1",
+    "subjectId": "gpsl",
+    "number": 1,
+    "type": "mcq",
+    "chapter": "Bài 1: Đại cương Giải phẫu - Sinh lý & Da",
+    "question": "Giải phẫu học là môn học nghiên cứu về nội dung nào?",
+    "options": {
+      "A": "Quá trình gây bệnh của vi khuẩn",
+      "B": "Hình thể, cấu tạo, vị trí và liên quan của các cơ quan",
+      "C": "Chức năng và điều hòa chức năng của các cơ quan",
+      "D": "Các phản ứng hóa học trong tế bào"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Hình thể, cấu tạo, vị trí và liên quan của các cơ quan (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-2",
+    "subjectId": "gpsl",
+    "number": 2,
+    "type": "mcq",
+    "chapter": "Bài 1: Đại cương Giải phẫu - Sinh lý & Da",
+    "question": "Sinh lý học là môn học nghiên cứu về nội dung nào?",
+    "options": {
+      "A": "Cách chẩn đoán và điều trị bệnh",
+      "B": "Hình thể và vị trí của các cơ quan",
+      "C": "Chức năng và hoạt động điều hòa chức năng của các cơ quan, hệ cơ quan",
+      "D": "Cấu trúc phân tử của thuốc"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Chức năng và hoạt động điều hòa chức năng của các cơ quan, hệ cơ quan (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-3",
+    "subjectId": "gpsl",
+    "number": 3,
+    "type": "mcq",
+    "chapter": "Bài 1: Đại cương Giải phẫu - Sinh lý & Da",
+    "question": "Theo thuật ngữ định hướng giải phẫu, \"phía trước\" là phía nào của cơ thể?",
+    "options": {
+      "A": "Phía lưng",
+      "B": "Phía gần đầu",
+      "C": "Phía xa đường giữa",
+      "D": "Phía bụng"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Phía bụng (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-4",
+    "subjectId": "gpsl",
+    "number": 4,
+    "type": "mcq",
+    "chapter": "Bài 1: Đại cương Giải phẫu - Sinh lý & Da",
+    "question": "Khi mô tả bên phải, bên trái trong giải phẫu, ta tính theo bên nào?",
+    "options": {
+      "A": "Tùy theo vị trí đứng của người khám",
+      "B": "Tùy theo hướng nhìn của hình vẽ",
+      "C": "Bên phải, bên trái của người quan sát",
+      "D": "Bên phải, bên trái của người được mô tả"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Bên phải, bên trái của người được mô tả (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-5",
+    "subjectId": "gpsl",
+    "number": 5,
+    "type": "mcq",
+    "chapter": "Bài 1: Đại cương Giải phẫu - Sinh lý & Da",
+    "question": "Theo Ph. Engels, sự sống là phương thức tồn tại của vật chất nào?",
+    "options": {
+      "A": "Protein",
+      "B": "Glucid",
+      "C": "Lipid",
+      "D": "Muối khoáng"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Protein (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-6",
+    "subjectId": "gpsl",
+    "number": 6,
+    "type": "mcq",
+    "chapter": "Bài 1: Đại cương Giải phẫu - Sinh lý & Da",
+    "question": "Ranh giới giữa sống và chết được xác định khi nào?",
+    "options": {
+      "A": "Khi cơ thể ngừng sinh sản",
+      "B": "Khi thân nhiệt giảm nhẹ",
+      "C": "Khi quá trình tự đổi mới vật chất dừng lại",
+      "D": "Khi cơ thể ngừng lớn"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Khi quá trình tự đổi mới vật chất dừng lại (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-7",
+    "subjectId": "gpsl",
+    "number": 7,
+    "type": "mcq",
+    "chapter": "Bài 1: Đại cương Giải phẫu - Sinh lý & Da",
+    "question": "Ba đặc điểm cơ bản của cơ thể sống gồm những đặc điểm nào?",
+    "options": {
+      "A": "Sinh trưởng, phát dục, lão hóa",
+      "B": "Hô hấp, tuần hoàn, tiêu hóa",
+      "C": "Vận động, cảm giác, tư duy",
+      "D": "Chuyển hóa, tính chịu kích thích, sự sinh sản"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Chuyển hóa, tính chịu kích thích, sự sinh sản (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-8",
+    "subjectId": "gpsl",
+    "number": 8,
+    "type": "mcq",
+    "chapter": "Bài 1: Đại cương Giải phẫu - Sinh lý & Da",
+    "question": "Quá trình dị hóa có đặc điểm nào sau đây?",
+    "options": {
+      "A": "Chỉ xảy ra khi cơ thể đang lớn",
+      "B": "Tổng hợp chất phức tạp từ chất đơn giản, tích lũy năng lượng",
+      "C": "Không liên quan đến năng lượng",
+      "D": "Phân giải chất phức tạp thành chất đơn giản, giải phóng năng lượng"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Phân giải chất phức tạp thành chất đơn giản, giải phóng năng lượng (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-9",
+    "subjectId": "gpsl",
+    "number": 9,
+    "type": "mcq",
+    "chapter": "Bài 1: Đại cương Giải phẫu - Sinh lý & Da",
+    "question": "Đồng hóa chiếm ưu thế trong trường hợp nào sau đây?",
+    "options": {
+      "A": "Cơ thể đang lớn, hồi phục sau bệnh, có thai",
+      "B": "Hoạt động thể lực mạnh",
+      "C": "Mắc bệnh mạn tính",
+      "D": "Nhịn đói kéo dài"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Cơ thể đang lớn, hồi phục sau bệnh, có thai (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-10",
+    "subjectId": "gpsl",
+    "number": 10,
+    "type": "mcq",
+    "chapter": "Bài 1: Đại cương Giải phẫu - Sinh lý & Da",
+    "question": "Hiện tượng \"rụt tay khi chạm vào vật nóng\" thể hiện đặc điểm nào của cơ thể sống?",
+    "options": {
+      "A": "Tính chịu kích thích",
+      "B": "Sự sinh sản",
+      "C": "Chuyển hóa",
+      "D": "Đồng hóa"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Tính chịu kích thích (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-11",
+    "subjectId": "gpsl",
+    "number": 11,
+    "type": "mcq",
+    "chapter": "Bài 1: Đại cương Giải phẫu - Sinh lý & Da",
+    "question": "Tế bào được định nghĩa là gì?",
+    "options": {
+      "A": "Thành phần chỉ có ở cơ thể động vật",
+      "B": "Một bào quan của cơ thể",
+      "C": "Đơn vị nhỏ nhất còn giữ đầy đủ các đặc điểm của sự sống",
+      "D": "Đơn vị cấu tạo riêng của mô liên kết"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Đơn vị nhỏ nhất còn giữ đầy đủ các đặc điểm của sự sống (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-12",
+    "subjectId": "gpsl",
+    "number": 12,
+    "type": "mcq",
+    "chapter": "Bài 1: Đại cương Giải phẫu - Sinh lý & Da",
+    "question": "Các mức tổ chức của cơ thể được sắp xếp theo thứ tự nào?",
+    "options": {
+      "A": "Tế bào → mô → cơ quan → hệ cơ quan → cơ thể",
+      "B": "Mô → tế bào → cơ quan → cơ thể → hệ cơ quan",
+      "C": "Tế bào → cơ quan → mô → hệ cơ quan → cơ thể",
+      "D": "Cơ quan → mô → tế bào → hệ cơ quan → cơ thể"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Tế bào → mô → cơ quan → hệ cơ quan → cơ thể (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-13",
+    "subjectId": "gpsl",
+    "number": 13,
+    "type": "mcq",
+    "chapter": "Bài 1: Đại cương Giải phẫu - Sinh lý & Da",
+    "question": "Thành phần hóa học quan trọng nhất của tế bào (tham gia cấu trúc, enzym, kháng thể, hormon) là gì?",
+    "options": {
+      "A": "Protein",
+      "B": "Nước",
+      "C": "Muối khoáng",
+      "D": "Lipid"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Protein (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-14",
+    "subjectId": "gpsl",
+    "number": 14,
+    "type": "mcq",
+    "chapter": "Bài 1: Đại cương Giải phẫu - Sinh lý & Da",
+    "question": "Màng tế bào được cấu tạo chủ yếu bởi thành phần nào?",
+    "options": {
+      "A": "Lớp ADN",
+      "B": "Lớp phospholipid kép xen kẽ protein",
+      "C": "Lớp cellulose",
+      "D": "Một lớp glucid"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Lớp phospholipid kép xen kẽ protein (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-15",
+    "subjectId": "gpsl",
+    "number": 15,
+    "type": "mcq",
+    "chapter": "Bài 1: Đại cương Giải phẫu - Sinh lý & Da",
+    "question": "Bộ phận nào là trung tâm điều khiển và di truyền của tế bào?",
+    "options": {
+      "A": "Nhân",
+      "B": "Lysosom",
+      "C": "Bào tương",
+      "D": "Màng tế bào"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Nhân (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-16",
+    "subjectId": "gpsl",
+    "number": 16,
+    "type": "mcq",
+    "chapter": "Bài 1: Đại cương Giải phẫu - Sinh lý & Da",
+    "question": "Bào quan nào chứa enzym tiêu hóa nội bào, phân giải chất thải và vi khuẩn?",
+    "options": {
+      "A": "Ty thể",
+      "B": "Ribosom",
+      "C": "Trung thể",
+      "D": "Lysosom"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Lysosom (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-17",
+    "subjectId": "gpsl",
+    "number": 17,
+    "type": "mcq",
+    "chapter": "Bài 1: Đại cương Giải phẫu - Sinh lý & Da",
+    "question": "Gián phân (nguyên phân) có đặc điểm nào sau đây?",
+    "options": {
+      "A": "Tạo 2 tế bào con có bộ nhiễm sắc thể giống hệt tế bào mẹ",
+      "B": "Không hình thành thoi vô sắc",
+      "C": "Nhân và bào tương thắt eo, chia trực tiếp làm đôi",
+      "D": "Thường gặp ở tế bào già, tế bào ung thư"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Tạo 2 tế bào con có bộ nhiễm sắc thể giống hệt tế bào mẹ (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-18",
+    "subjectId": "gpsl",
+    "number": 18,
+    "type": "mcq",
+    "chapter": "Bài 1: Đại cương Giải phẫu - Sinh lý & Da",
+    "question": "Loại mô nào có chức năng co rút tạo cử động?",
+    "options": {
+      "A": "Mô cơ",
+      "B": "Mô biểu mô",
+      "C": "Mô thần kinh",
+      "D": "Mô liên kết"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Mô cơ (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-19",
+    "subjectId": "gpsl",
+    "number": 19,
+    "type": "mcq",
+    "chapter": "Bài 1: Đại cương Giải phẫu - Sinh lý & Da",
+    "question": "Lớp ngoài cùng của thượng bì là lớp nào?",
+    "options": {
+      "A": "Lớp mỡ",
+      "B": "Lớp sừng",
+      "C": "Lớp liên kết",
+      "D": "Lớp cơ"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Lớp sừng (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-20",
+    "subjectId": "gpsl",
+    "number": 20,
+    "type": "mcq",
+    "chapter": "Bài 1: Đại cương Giải phẫu - Sinh lý & Da",
+    "question": "Tế bào hắc tố tạo màu da nằm ở lớp nào của da?",
+    "options": {
+      "A": "Thượng bì",
+      "B": "Mô dưới da",
+      "C": "Hạ bì",
+      "D": "Trung bì"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Thượng bì (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-21",
+    "subjectId": "gpsl",
+    "number": 21,
+    "type": "mcq",
+    "chapter": "Bài 1: Đại cương Giải phẫu - Sinh lý & Da",
+    "question": "Nang lông, tuyến mồ hôi, tuyến bã nằm chủ yếu ở lớp nào của da?",
+    "options": {
+      "A": "Trung bì",
+      "B": "Thượng bì",
+      "C": "Lớp sừng",
+      "D": "Lớp tế bào hắc tố"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Trung bì (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-22",
+    "subjectId": "gpsl",
+    "number": 22,
+    "type": "mcq",
+    "chapter": "Bài 1: Đại cương Giải phẫu - Sinh lý & Da",
+    "question": "Dưới tác dụng của ánh nắng, da tổng hợp được vitamin nào?",
+    "options": {
+      "A": "Vitamin K",
+      "B": "Vitamin A",
+      "C": "Vitamin C",
+      "D": "Vitamin D"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Vitamin D (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-23",
+    "subjectId": "gpsl",
+    "number": 23,
+    "type": "mcq",
+    "chapter": "Bài 1: Đại cương Giải phẫu - Sinh lý & Da",
+    "question": "Da tham gia điều hòa thân nhiệt bằng cách nào?",
+    "options": {
+      "A": "Tổng hợp vitamin D",
+      "B": "Tiết mồ hôi, co – giãn mạch máu dưới da",
+      "C": "Tạo màu da",
+      "D": "Mọc lông, tóc"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Tiết mồ hôi, co – giãn mạch máu dưới da (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-24",
+    "subjectId": "gpsl",
+    "number": 24,
+    "type": "mcq",
+    "chapter": "Bài 2: Đầu, mặt, cổ & Thân mình",
+    "question": "Khối xương mặt gồm bao nhiêu xương?",
+    "options": {
+      "A": "8 xương",
+      "B": "12 xương",
+      "C": "14 xương",
+      "D": "22 xương"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. 14 xương (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-25",
+    "subjectId": "gpsl",
+    "number": 25,
+    "type": "mcq",
+    "chapter": "Bài 2: Đầu, mặt, cổ & Thân mình",
+    "question": "Xương nào nằm ở nền sọ, hình con bướm, có hố yên chứa tuyến yên?",
+    "options": {
+      "A": "Xương bướm",
+      "B": "Xương chẩm",
+      "C": "Xương trán",
+      "D": "Xương sàng"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Xương bướm (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-26",
+    "subjectId": "gpsl",
+    "number": 26,
+    "type": "mcq",
+    "chapter": "Bài 2: Đầu, mặt, cổ & Thân mình",
+    "question": "Lỗ chẩm lớn (nơi nối tủy sống với hành não) thuộc xương nào?",
+    "options": {
+      "A": "Xương thái dương",
+      "B": "Xương bướm",
+      "C": "Xương đỉnh",
+      "D": "Xương chẩm"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Xương chẩm (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-27",
+    "subjectId": "gpsl",
+    "number": 27,
+    "type": "mcq",
+    "chapter": "Bài 2: Đầu, mặt, cổ & Thân mình",
+    "question": "Mảnh sàng cho thần kinh khứu giác đi qua thuộc xương nào?",
+    "options": {
+      "A": "Xương lệ",
+      "B": "Xương mũi",
+      "C": "Xương lá mía",
+      "D": "Xương sàng"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Xương sàng (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-28",
+    "subjectId": "gpsl",
+    "number": 28,
+    "type": "mcq",
+    "chapter": "Bài 2: Đầu, mặt, cổ & Thân mình",
+    "question": "Khớp động duy nhất của các xương đầu mặt là khớp nào?",
+    "options": {
+      "A": "Khớp răng cưa giữa các xương sọ",
+      "B": "Khớp giữa xương trán và xương đỉnh",
+      "C": "Khớp giữa xương mũi và xương hàm trên",
+      "D": "Khớp thái dương hàm"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Khớp thái dương hàm (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-29",
+    "subjectId": "gpsl",
+    "number": 29,
+    "type": "mcq",
+    "chapter": "Bài 2: Đầu, mặt, cổ & Thân mình",
+    "question": "Khi khám trẻ sơ sinh, thóp lõm gợi ý tình trạng gì?",
+    "options": {
+      "A": "Mất nước",
+      "B": "Thiếu máu",
+      "C": "Tăng áp lực nội sọ",
+      "D": "Suy tim"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Mất nước (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-30",
+    "subjectId": "gpsl",
+    "number": 30,
+    "type": "mcq",
+    "chapter": "Bài 2: Đầu, mặt, cổ & Thân mình",
+    "question": "Cột sống có bao nhiêu đốt sống ngực?",
+    "options": {
+      "A": "4 đốt",
+      "B": "5 đốt",
+      "C": "7 đốt",
+      "D": "12 đốt"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. 12 đốt (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-31",
+    "subjectId": "gpsl",
+    "number": 31,
+    "type": "mcq",
+    "chapter": "Bài 2: Đầu, mặt, cổ & Thân mình",
+    "question": "Thành phần nào nằm giữa các thân đốt sống giúp giảm chấn động?",
+    "options": {
+      "A": "Đĩa đệm",
+      "B": "Tủy sống",
+      "C": "Dây chằng",
+      "D": "Sụn sườn"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Đĩa đệm (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-32",
+    "subjectId": "gpsl",
+    "number": 32,
+    "type": "mcq",
+    "chapter": "Bài 2: Đầu, mặt, cổ & Thân mình",
+    "question": "Xương sườn thật là những xương sườn nào?",
+    "options": {
+      "A": "Xương sườn I–III",
+      "B": "Xương sườn I–VII",
+      "C": "Xương sườn XI–XII",
+      "D": "Xương sườn VIII–X"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Xương sườn I–VII (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-33",
+    "subjectId": "gpsl",
+    "number": 33,
+    "type": "mcq",
+    "chapter": "Bài 2: Đầu, mặt, cổ & Thân mình",
+    "question": "Lồng ngực được cấu tạo bởi các thành phần nào?",
+    "options": {
+      "A": "12 đốt sống ngực và xương vai",
+      "B": "12 đốt sống ngực, 12 đôi xương sườn và xương ức",
+      "C": "7 đốt sống cổ, xương đòn và xương ức",
+      "D": "5 đốt sống thắt lưng và 12 đôi xương sườn"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. 12 đốt sống ngực, 12 đôi xương sườn và xương ức (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-34",
+    "subjectId": "gpsl",
+    "number": 34,
+    "type": "mcq",
+    "chapter": "Bài 2: Đầu, mặt, cổ & Thân mình",
+    "question": "Cơ bám da mặt do dây thần kinh sọ nào chi phối?",
+    "options": {
+      "A": "Dây XII",
+      "B": "Dây X",
+      "C": "Dây V",
+      "D": "Dây VII"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Dây VII (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-35",
+    "subjectId": "gpsl",
+    "number": 35,
+    "type": "mcq",
+    "chapter": "Bài 2: Đầu, mặt, cổ & Thân mình",
+    "question": "Cơ nào ở hai bên cổ, giúp nghiêng và xoay đầu, là mốc để tìm động mạch cảnh?",
+    "options": {
+      "A": "Cơ cắn",
+      "B": "Cơ ức đòn chũm",
+      "C": "Cơ thang",
+      "D": "Cơ ngực lớn"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Cơ ức đòn chũm (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-36",
+    "subjectId": "gpsl",
+    "number": 36,
+    "type": "mcq",
+    "chapter": "Bài 2: Đầu, mặt, cổ & Thân mình",
+    "question": "Vách cơ ngăn cách khoang ngực và khoang bụng là cơ nào?",
+    "options": {
+      "A": "Cơ liên sườn",
+      "B": "Cơ thẳng bụng",
+      "C": "Cơ lưng rộng",
+      "D": "Cơ hoành"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Cơ hoành (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-37",
+    "subjectId": "gpsl",
+    "number": 37,
+    "type": "mcq",
+    "chapter": "Bài 2: Đầu, mặt, cổ & Thân mình",
+    "question": "Vị trí bắt mạch cảnh là ở đâu?",
+    "options": {
+      "A": "Trước tai",
+      "B": "Bờ sau cơ thang",
+      "C": "Hõm trên xương ức",
+      "D": "Bờ trước cơ ức đòn chũm, ngang sụn giáp"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Bờ trước cơ ức đòn chũm, ngang sụn giáp (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-38",
+    "subjectId": "gpsl",
+    "number": 38,
+    "type": "mcq",
+    "chapter": "Bài 2: Đầu, mặt, cổ & Thân mình",
+    "question": "Tĩnh mạch cổ nổi ở tư thế nửa ngồi là dấu hiệu gợi ý bệnh lý gì?",
+    "options": {
+      "A": "Suy tim phải",
+      "B": "Thiếu máu",
+      "C": "Viêm phổi",
+      "D": "Suy thận"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Suy tim phải (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-39",
+    "subjectId": "gpsl",
+    "number": 39,
+    "type": "mcq",
+    "chapter": "Bài 2: Đầu, mặt, cổ & Thân mình",
+    "question": "Liệt dây thần kinh VII gây biểu hiện nào?",
+    "options": {
+      "A": "Mất thính lực",
+      "B": "Không nhai được",
+      "C": "Méo miệng, nhắm mắt không kín",
+      "D": "Mất cảm giác da mặt"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Méo miệng, nhắm mắt không kín (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-40",
+    "subjectId": "gpsl",
+    "number": 40,
+    "type": "mcq",
+    "chapter": "Bài 2: Đầu, mặt, cổ & Thân mình",
+    "question": "Khi chọc dò màng phổi, kim được đưa ở bờ trên xương sườn dưới nhằm mục đích gì?",
+    "options": {
+      "A": "Giảm đau cho người bệnh",
+      "B": "Dễ chọc vào nhu mô phổi",
+      "C": "Tránh làm tổn thương tim",
+      "D": "Tránh bó mạch – thần kinh liên sườn"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Tránh bó mạch – thần kinh liên sườn (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-41",
+    "subjectId": "gpsl",
+    "number": 41,
+    "type": "mcq",
+    "chapter": "Bài 3: Chi trên & Chi dưới",
+    "question": "Đai vai gồm những xương nào?",
+    "options": {
+      "A": "Xương chậu, xương cùng",
+      "B": "Xương đòn, xương vai",
+      "C": "Xương ức, xương sườn",
+      "D": "Xương cánh tay, xương quay"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Xương đòn, xương vai (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-42",
+    "subjectId": "gpsl",
+    "number": 42,
+    "type": "mcq",
+    "chapter": "Bài 3: Chi trên & Chi dưới",
+    "question": "Xương nào nằm ở phía trong cẳng tay?",
+    "options": {
+      "A": "Xương chày",
+      "B": "Xương trụ",
+      "C": "Xương quay",
+      "D": "Xương mác"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Xương trụ (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-43",
+    "subjectId": "gpsl",
+    "number": 43,
+    "type": "mcq",
+    "chapter": "Bài 3: Chi trên & Chi dưới",
+    "question": "Xương nào sờ được dưới da, dễ gãy khi ngã chống tay?",
+    "options": {
+      "A": "Xương trụ",
+      "B": "Xương vai",
+      "C": "Xương đòn",
+      "D": "Xương cánh tay"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Xương đòn (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-44",
+    "subjectId": "gpsl",
+    "number": 44,
+    "type": "mcq",
+    "chapter": "Bài 3: Chi trên & Chi dưới",
+    "question": "Mỗi bàn tay có bao nhiêu xương cổ tay?",
+    "options": {
+      "A": "5 xương",
+      "B": "7 xương",
+      "C": "8 xương",
+      "D": "14 xương"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. 8 xương (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-45",
+    "subjectId": "gpsl",
+    "number": 45,
+    "type": "mcq",
+    "chapter": "Bài 3: Chi trên & Chi dưới",
+    "question": "Khớp nào có cử động rộng nhất cơ thể nên dễ bị trật khớp?",
+    "options": {
+      "A": "Khớp háng",
+      "B": "Khớp khuỷu",
+      "C": "Khớp gối",
+      "D": "Khớp vai"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Khớp vai (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-46",
+    "subjectId": "gpsl",
+    "number": 46,
+    "type": "mcq",
+    "chapter": "Bài 3: Chi trên & Chi dưới",
+    "question": "Khớp lớn nhất cơ thể, có xương bánh chè và sụn chêm là khớp nào?",
+    "options": {
+      "A": "Khớp háng",
+      "B": "Khớp vai",
+      "C": "Khớp gối",
+      "D": "Khớp cổ chân"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Khớp gối (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-47",
+    "subjectId": "gpsl",
+    "number": 47,
+    "type": "mcq",
+    "chapter": "Bài 3: Chi trên & Chi dưới",
+    "question": "Mốc xương sờ được dưới da, dùng để xác định vị trí tiêm mông là gì?",
+    "options": {
+      "A": "Mào chậu",
+      "B": "Mỏm cùng vai",
+      "C": "Xương bánh chè",
+      "D": "Mắt cá trong"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Mào chậu (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-48",
+    "subjectId": "gpsl",
+    "number": 48,
+    "type": "mcq",
+    "chapter": "Bài 3: Chi trên & Chi dưới",
+    "question": "Ở cẳng chân, xương nào nằm phía ngoài?",
+    "options": {
+      "A": "Xương chày",
+      "B": "Xương quay",
+      "C": "Xương trụ",
+      "D": "Xương mác"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Xương mác (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-49",
+    "subjectId": "gpsl",
+    "number": 49,
+    "type": "mcq",
+    "chapter": "Bài 3: Chi trên & Chi dưới",
+    "question": "Cơ nào trùm lên khớp vai, giúp dạng cánh tay và là vị trí tiêm bắp ở cánh tay?",
+    "options": {
+      "A": "Cơ delta",
+      "B": "Cơ ngực lớn",
+      "C": "Cơ tam đầu cánh tay",
+      "D": "Cơ nhị đầu cánh tay"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Cơ delta (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-50",
+    "subjectId": "gpsl",
+    "number": 50,
+    "type": "mcq",
+    "chapter": "Bài 3: Chi trên & Chi dưới",
+    "question": "Cơ nhị đầu cánh tay có tác dụng gì?",
+    "options": {
+      "A": "Duỗi cổ tay",
+      "B": "Duỗi cẳng tay",
+      "C": "Gấp cẳng tay",
+      "D": "Dạng cánh tay"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Gấp cẳng tay (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-51",
+    "subjectId": "gpsl",
+    "number": 51,
+    "type": "mcq",
+    "chapter": "Bài 3: Chi trên & Chi dưới",
+    "question": "Cơ tứ đầu đùi có tác dụng gì?",
+    "options": {
+      "A": "Gấp mu bàn chân",
+      "B": "Khép đùi",
+      "C": "Gấp cẳng chân",
+      "D": "Duỗi cẳng chân"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Duỗi cẳng chân (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-52",
+    "subjectId": "gpsl",
+    "number": 52,
+    "type": "mcq",
+    "chapter": "Bài 3: Chi trên & Chi dưới",
+    "question": "Tiêm bắp ở mặt trước ngoài đùi được thực hiện ở vị trí nào?",
+    "options": {
+      "A": "1/3 trên mặt trong đùi",
+      "B": "1/3 dưới mặt sau đùi",
+      "C": "Ngay trên khớp gối",
+      "D": "1/3 giữa đường nối gai chậu trước trên với bờ ngoài xương bánh chè"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. 1/3 giữa đường nối gai chậu trước trên với bờ ngoài xương bánh chè (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-53",
+    "subjectId": "gpsl",
+    "number": 53,
+    "type": "mcq",
+    "chapter": "Bài 3: Chi trên & Chi dưới",
+    "question": "Tiêm bắp sai vị trí ở vùng mông có thể làm tổn thương dây thần kinh nào?",
+    "options": {
+      "A": "Thần kinh ngồi",
+      "B": "Thần kinh bịt",
+      "C": "Thần kinh quay",
+      "D": "Thần kinh đùi"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Thần kinh ngồi (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-54",
+    "subjectId": "gpsl",
+    "number": 54,
+    "type": "mcq",
+    "chapter": "Bài 3: Chi trên & Chi dưới",
+    "question": "Khi đo huyết áp, ống nghe được đặt trên động mạch nào?",
+    "options": {
+      "A": "Động mạch nách",
+      "B": "Động mạch trụ",
+      "C": "Động mạch cánh tay ở nếp khuỷu",
+      "D": "Động mạch quay ở cổ tay"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Động mạch cánh tay ở nếp khuỷu (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-55",
+    "subjectId": "gpsl",
+    "number": 55,
+    "type": "mcq",
+    "chapter": "Bài 3: Chi trên & Chi dưới",
+    "question": "Vị trí thường dùng để lấy máu xét nghiệm và tiêm tĩnh mạch là ở đâu?",
+    "options": {
+      "A": "Tĩnh mạch khoeo",
+      "B": "Tĩnh mạch nách",
+      "C": "Tĩnh mạch hiển bé",
+      "D": "Tĩnh mạch nếp khuỷu"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Tĩnh mạch nếp khuỷu (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-56",
+    "subjectId": "gpsl",
+    "number": 56,
+    "type": "mcq",
+    "chapter": "Bài 3: Chi trên & Chi dưới",
+    "question": "Tĩnh mạch nào chạy dọc bờ ngoài cẳng tay và cánh tay?",
+    "options": {
+      "A": "Tĩnh mạch giữa khuỷu",
+      "B": "Tĩnh mạch hiển lớn",
+      "C": "Tĩnh mạch đầu",
+      "D": "Tĩnh mạch nền"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Tĩnh mạch đầu (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-57",
+    "subjectId": "gpsl",
+    "number": 57,
+    "type": "mcq",
+    "chapter": "Bài 3: Chi trên & Chi dưới",
+    "question": "Tĩnh mạch hiển lớn đi qua vị trí nào ở vùng cổ chân?",
+    "options": {
+      "A": "Trước mắt cá trong",
+      "B": "Sau mắt cá ngoài",
+      "C": "Sau mắt cá trong",
+      "D": "Giữa mu bàn chân"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Trước mắt cá trong (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-58",
+    "subjectId": "gpsl",
+    "number": 58,
+    "type": "mcq",
+    "chapter": "Bài 3: Chi trên & Chi dưới",
+    "question": "Vị trí bắt mạch động mạch đùi là ở đâu?",
+    "options": {
+      "A": "Sau gối",
+      "B": "Điểm giữa nếp bẹn",
+      "C": "Sau mắt cá trong",
+      "D": "Mặt trong đùi"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Điểm giữa nếp bẹn (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-59",
+    "subjectId": "gpsl",
+    "number": 59,
+    "type": "mcq",
+    "chapter": "Bài 3: Chi trên & Chi dưới",
+    "question": "Động mạch mu chân được bắt mạch ở vị trí nào?",
+    "options": {
+      "A": "Sau gối",
+      "B": "Mu bàn chân, giữa xương đốt bàn I và II",
+      "C": "Sau mắt cá trong",
+      "D": "Mặt ngoài cẳng chân"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Mu bàn chân, giữa xương đốt bàn I và II (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-60",
+    "subjectId": "gpsl",
+    "number": 60,
+    "type": "mcq",
+    "chapter": "Bài 3: Chi trên & Chi dưới",
+    "question": "Garo cầm máu nên đặt ở đoạn chi nào?",
+    "options": {
+      "A": "Cánh tay hoặc đùi (đoạn chi có một xương)",
+      "B": "Cẳng tay hoặc cẳng chân",
+      "C": "Ngay trên vết thương ở bàn tay",
+      "D": "Cổ tay hoặc cổ chân"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Cánh tay hoặc đùi (đoạn chi có một xương) (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-61",
+    "subjectId": "gpsl",
+    "number": 61,
+    "type": "mcq",
+    "chapter": "Bài 3: Chi trên & Chi dưới",
+    "question": "Tổn thương thần kinh quay gây biểu hiện nào?",
+    "options": {
+      "A": "Mất cảm giác mặt trước đùi",
+      "B": "Không dạng được cánh tay",
+      "C": "Bàn tay rủ cổ cò",
+      "D": "Không khép được đùi"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Bàn tay rủ cổ cò (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-62",
+    "subjectId": "gpsl",
+    "number": 62,
+    "type": "mcq",
+    "chapter": "Bài 3: Chi trên & Chi dưới",
+    "question": "Dây thần kinh to và dài nhất cơ thể là dây nào?",
+    "options": {
+      "A": "Thần kinh đùi",
+      "B": "Thần kinh ngồi",
+      "C": "Thần kinh giữa",
+      "D": "Thần kinh trụ"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Thần kinh ngồi (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-63",
+    "subjectId": "gpsl",
+    "number": 63,
+    "type": "mcq",
+    "chapter": "Bài 3: Chi trên & Chi dưới",
+    "question": "Giãn tĩnh mạch chi dưới hay gặp ở người đứng lâu là do nguyên nhân nào?",
+    "options": {
+      "A": "Van tĩnh mạch bị hỏng làm máu ứ lại",
+      "B": "Thần kinh ngồi bị chèn ép",
+      "C": "Động mạch chi dưới bị tắc",
+      "D": "Thiếu máu"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Van tĩnh mạch bị hỏng làm máu ứ lại (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-64",
+    "subjectId": "gpsl",
+    "number": 64,
+    "type": "mcq",
+    "chapter": "Bài 4: Hệ Thần kinh",
+    "question": "Hệ thần kinh trung ương gồm những thành phần nào?",
+    "options": {
+      "A": "12 đôi dây thần kinh sọ",
+      "B": "31 đôi dây thần kinh sống",
+      "C": "Các hạch thần kinh",
+      "D": "Não bộ và tủy sống"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Não bộ và tủy sống (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-65",
+    "subjectId": "gpsl",
+    "number": 65,
+    "type": "mcq",
+    "chapter": "Bài 4: Hệ Thần kinh",
+    "question": "Hệ thần kinh ngoại biên gồm những thành phần nào?",
+    "options": {
+      "A": "Não bộ và tủy sống",
+      "B": "12 đôi dây sọ, 31 đôi dây sống và các hạch thần kinh",
+      "C": "Đại não và tiểu não",
+      "D": "Hành não và cầu não"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. 12 đôi dây sọ, 31 đôi dây sống và các hạch thần kinh (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-66",
+    "subjectId": "gpsl",
+    "number": 66,
+    "type": "mcq",
+    "chapter": "Bài 4: Hệ Thần kinh",
+    "question": "Hệ thần kinh thực vật có chức năng gì?",
+    "options": {
+      "A": "Điều khiển hoạt động của các nội tạng",
+      "B": "Điều khiển cơ vân",
+      "C": "Điều khiển tư duy, trí nhớ",
+      "D": "Tiếp nhận cảm giác ở da"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Điều khiển hoạt động của các nội tạng (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-67",
+    "subjectId": "gpsl",
+    "number": 67,
+    "type": "mcq",
+    "chapter": "Bài 4: Hệ Thần kinh",
+    "question": "Bộ phận nào của nơron dẫn xung động đi xa và thường có bao myelin?",
+    "options": {
+      "A": "Sợi trục",
+      "B": "Synap",
+      "C": "Sợi nhánh",
+      "D": "Thân nơron"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Sợi trục (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-68",
+    "subjectId": "gpsl",
+    "number": 68,
+    "type": "mcq",
+    "chapter": "Bài 4: Hệ Thần kinh",
+    "question": "Vì sao tổn thương não, tủy sống thường để lại di chứng?",
+    "options": {
+      "A": "Não không có mạch máu nuôi dưỡng",
+      "B": "Nơron trưởng thành hầu như không sinh sản thay thế",
+      "C": "Tủy sống không có màng bao bọc",
+      "D": "Dịch não tủy gây độc cho nơron"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Nơron trưởng thành hầu như không sinh sản thay thế (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-69",
+    "subjectId": "gpsl",
+    "number": 69,
+    "type": "mcq",
+    "chapter": "Bài 4: Hệ Thần kinh",
+    "question": "Tủy sống kéo dài từ ngang đốt sống cổ I đến ngang đốt sống nào?",
+    "options": {
+      "A": "Thắt lưng I–II",
+      "B": "Xương cùng",
+      "C": "Thắt lưng IV–V",
+      "D": "Ngực XII"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Thắt lưng I–II (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-70",
+    "subjectId": "gpsl",
+    "number": 70,
+    "type": "mcq",
+    "chapter": "Bài 4: Hệ Thần kinh",
+    "question": "Chọc dò dịch não tủy được thực hiện ở khe đốt sống nào?",
+    "options": {
+      "A": "Thắt lưng III–IV hoặc IV–V",
+      "B": "Cổ I–II",
+      "C": "Ngực IV–V",
+      "D": "Thắt lưng I–II"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Thắt lưng III–IV hoặc IV–V (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-71",
+    "subjectId": "gpsl",
+    "number": 71,
+    "type": "mcq",
+    "chapter": "Bài 4: Hệ Thần kinh",
+    "question": "Tủy sống có hai chức năng chính nào?",
+    "options": {
+      "A": "Thị giác và thính giác",
+      "B": "Tư duy và trí nhớ",
+      "C": "Nội tiết và chuyển hóa",
+      "D": "Phản xạ và dẫn truyền"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Phản xạ và dẫn truyền (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-72",
+    "subjectId": "gpsl",
+    "number": 72,
+    "type": "mcq",
+    "chapter": "Bài 4: Hệ Thần kinh",
+    "question": "Tổn thương tủy sống ngang ở một mức nào đó sẽ gây hậu quả gì?",
+    "options": {
+      "A": "Liệt nửa người phía trên mức tổn thương",
+      "B": "Không ảnh hưởng đến vận động",
+      "C": "Liệt và mất cảm giác phần cơ thể phía dưới mức tổn thương",
+      "D": "Chỉ mất cảm giác vùng đầu mặt"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Liệt và mất cảm giác phần cơ thể phía dưới mức tổn thương (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-73",
+    "subjectId": "gpsl",
+    "number": 73,
+    "type": "mcq",
+    "chapter": "Bài 4: Hệ Thần kinh",
+    "question": "Đồi thị (thuộc não trung gian) có chức năng chính là gì?",
+    "options": {
+      "A": "Trạm cảm giác",
+      "B": "Trung tâm thăng bằng",
+      "C": "Trung tâm thị giác",
+      "D": "Trung tâm hô hấp"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Trạm cảm giác (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-74",
+    "subjectId": "gpsl",
+    "number": 74,
+    "type": "mcq",
+    "chapter": "Bài 4: Hệ Thần kinh",
+    "question": "Thùy nào của đại não phụ trách thị giác?",
+    "options": {
+      "A": "Thùy trán",
+      "B": "Thùy chẩm",
+      "C": "Thùy đỉnh",
+      "D": "Thùy thái dương"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Thùy chẩm (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-75",
+    "subjectId": "gpsl",
+    "number": 75,
+    "type": "mcq",
+    "chapter": "Bài 4: Hệ Thần kinh",
+    "question": "Thùy thái dương của đại não phụ trách chức năng nào?",
+    "options": {
+      "A": "Vận động có ý thức",
+      "B": "Thính giác, hiểu lời nói",
+      "C": "Cảm giác của cơ thể",
+      "D": "Thị giác"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Thính giác, hiểu lời nói (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-76",
+    "subjectId": "gpsl",
+    "number": 76,
+    "type": "mcq",
+    "chapter": "Bài 4: Hệ Thần kinh",
+    "question": "Tai biến mạch máu não ở bán cầu não trái thường gây liệt nửa người bên nào?",
+    "options": {
+      "A": "Cả hai bên",
+      "B": "Bên trái",
+      "C": "Không gây liệt",
+      "D": "Bên phải"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Bên phải (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-77",
+    "subjectId": "gpsl",
+    "number": 77,
+    "type": "mcq",
+    "chapter": "Bài 4: Hệ Thần kinh",
+    "question": "Ba lớp màng não theo thứ tự từ ngoài vào trong là gì?",
+    "options": {
+      "A": "Màng cứng, màng nhện, màng nuôi",
+      "B": "Màng nhện, màng cứng, màng nuôi",
+      "C": "Màng cứng, màng nuôi, màng nhện",
+      "D": "Màng nuôi, màng nhện, màng cứng"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Màng cứng, màng nhện, màng nuôi (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-78",
+    "subjectId": "gpsl",
+    "number": 78,
+    "type": "mcq",
+    "chapter": "Bài 4: Hệ Thần kinh",
+    "question": "Dây thần kinh sọ số II có chức năng gì?",
+    "options": {
+      "A": "Nghe",
+      "B": "Vận động lưỡi",
+      "C": "Nhìn (thị giác)",
+      "D": "Ngửi (khứu giác)"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Nhìn (thị giác) (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-79",
+    "subjectId": "gpsl",
+    "number": 79,
+    "type": "mcq",
+    "chapter": "Bài 4: Hệ Thần kinh",
+    "question": "Dây thần kinh sọ nào chi phối tim, phổi và ống tiêu hóa?",
+    "options": {
+      "A": "Dây XII (hạ thiệt)",
+      "B": "Dây VII (mặt)",
+      "C": "Dây V (sinh ba)",
+      "D": "Dây X (lang thang)"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Dây X (lang thang) (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-80",
+    "subjectId": "gpsl",
+    "number": 80,
+    "type": "mcq",
+    "chapter": "Bài 4: Hệ Thần kinh",
+    "question": "Kích thích phó giao cảm gây tác dụng nào trên đồng tử?",
+    "options": {
+      "A": "Co đồng tử",
+      "B": "Giãn đồng tử",
+      "C": "Không thay đổi",
+      "D": "Mất phản xạ đồng tử"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Co đồng tử (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-81",
+    "subjectId": "gpsl",
+    "number": 81,
+    "type": "mcq",
+    "chapter": "Bài 4: Hệ Thần kinh",
+    "question": "Kích thích phó giao cảm gây tác dụng nào trên dạ dày – ruột?",
+    "options": {
+      "A": "Tăng co bóp, tăng tiết dịch",
+      "B": "Co thắt mạch máu ruột",
+      "C": "Ngừng hoàn toàn tiêu hóa",
+      "D": "Giảm co bóp, giảm tiết dịch"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Tăng co bóp, tăng tiết dịch (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-82",
+    "subjectId": "gpsl",
+    "number": 82,
+    "type": "mcq",
+    "chapter": "Bài 4: Hệ Thần kinh",
+    "question": "Kích thích giao cảm gây tác dụng nào trên tim?",
+    "options": {
+      "A": "Tăng nhịp, tăng sức co bóp",
+      "B": "Ngừng tim",
+      "C": "Giảm nhịp, giảm sức co bóp",
+      "D": "Không ảnh hưởng"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Tăng nhịp, tăng sức co bóp (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-83",
+    "subjectId": "gpsl",
+    "number": 83,
+    "type": "mcq",
+    "chapter": "Bài 4: Hệ Thần kinh",
+    "question": "Một cung phản xạ gồm bao nhiêu bộ phận?",
+    "options": {
+      "A": "3 bộ phận",
+      "B": "4 bộ phận",
+      "C": "5 bộ phận",
+      "D": "6 bộ phận"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. 5 bộ phận (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-84",
+    "subjectId": "gpsl",
+    "number": 84,
+    "type": "mcq",
+    "chapter": "Bài 4: Hệ Thần kinh",
+    "question": "Phản xạ có điều kiện có đặc điểm nào?",
+    "options": {
+      "A": "Bẩm sinh, di truyền, bền vững",
+      "B": "Hình thành trong quá trình sống, không bền vững, cần được củng cố",
+      "C": "Có ở mọi cá thể cùng loài",
+      "D": "Trung tâm nằm ở tủy sống"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Hình thành trong quá trình sống, không bền vững, cần được củng cố (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-85",
+    "subjectId": "gpsl",
+    "number": 85,
+    "type": "mcq",
+    "chapter": "Bài 4: Hệ Thần kinh",
+    "question": "Ví dụ nào sau đây là phản xạ không điều kiện?",
+    "options": {
+      "A": "Phản xạ bú ở trẻ sơ sinh",
+      "B": "Thấy quả chanh tiết nước bọt",
+      "C": "Thấy đèn đỏ thì dừng xe",
+      "D": "Nghe chuông báo thì đứng dậy ra chơi"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Phản xạ bú ở trẻ sơ sinh (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-86",
+    "subjectId": "gpsl",
+    "number": 86,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Tim nằm ở vị trí nào trong lồng ngực?",
+    "options": {
+      "A": "Trong ổ bụng, sau dạ dày",
+      "B": "Trung thất giữa, giữa hai phổi, trên cơ hoành, hơi lệch sang trái",
+      "C": "Dưới cơ hoành, lệch sang phải",
+      "D": "Trung thất sau, sau thực quản"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Trung thất giữa, giữa hai phổi, trên cơ hoành, hơi lệch sang trái (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-87",
+    "subjectId": "gpsl",
+    "number": 87,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Mỏm tim đập ở vị trí nào?",
+    "options": {
+      "A": "Khoang liên sườn IV cạnh bờ trái xương ức",
+      "B": "Khoang liên sườn II cạnh bờ phải xương ức",
+      "C": "Khoang liên sườn V trên đường giữa đòn trái",
+      "D": "Mũi ức"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Khoang liên sườn V trên đường giữa đòn trái (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-88",
+    "subjectId": "gpsl",
+    "number": 88,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Tim được nuôi dưỡng bởi động mạch nào?",
+    "options": {
+      "A": "Động mạch vành phải và trái",
+      "B": "Động mạch cảnh",
+      "C": "Động mạch dưới đòn",
+      "D": "Động mạch phổi"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Động mạch vành phải và trái (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-89",
+    "subjectId": "gpsl",
+    "number": 89,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Tắc động mạch vành có thể gây bệnh gì?",
+    "options": {
+      "A": "Suy thận",
+      "B": "Tăng huyết áp",
+      "C": "Hen phế quản",
+      "D": "Nhồi máu cơ tim"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Nhồi máu cơ tim (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-90",
+    "subjectId": "gpsl",
+    "number": 90,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Tâm nhĩ phải nhận máu từ đâu?",
+    "options": {
+      "A": "Tĩnh mạch chủ trên và tĩnh mạch chủ dưới",
+      "B": "4 tĩnh mạch phổi",
+      "C": "Động mạch chủ",
+      "D": "Động mạch phổi"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Tĩnh mạch chủ trên và tĩnh mạch chủ dưới (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-91",
+    "subjectId": "gpsl",
+    "number": 91,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Tâm nhĩ trái nhận máu từ đâu?",
+    "options": {
+      "A": "Động mạch phổi",
+      "B": "Tĩnh mạch chủ trên",
+      "C": "4 tĩnh mạch phổi",
+      "D": "Tĩnh mạch chủ dưới"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. 4 tĩnh mạch phổi (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-92",
+    "subjectId": "gpsl",
+    "number": 92,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Buồng tim nào có thành dày nhất?",
+    "options": {
+      "A": "Tâm nhĩ trái",
+      "B": "Tâm nhĩ phải",
+      "C": "Tâm thất trái",
+      "D": "Tâm thất phải"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Tâm thất trái (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-93",
+    "subjectId": "gpsl",
+    "number": 93,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Van ba lá nằm ở vị trí nào?",
+    "options": {
+      "A": "Giữa tâm thất phải và động mạch phổi",
+      "B": "Giữa tâm thất trái và động mạch chủ",
+      "C": "Giữa tâm nhĩ trái và tâm thất trái",
+      "D": "Giữa tâm nhĩ phải và tâm thất phải"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Giữa tâm nhĩ phải và tâm thất phải (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-94",
+    "subjectId": "gpsl",
+    "number": 94,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Van động mạch phổi và van động mạch chủ còn được gọi là gì?",
+    "options": {
+      "A": "Van nhĩ thất",
+      "B": "Van tổ chim (van bán nguyệt)",
+      "C": "Van ba lá",
+      "D": "Van hai lá"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Van tổ chim (van bán nguyệt) (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-95",
+    "subjectId": "gpsl",
+    "number": 95,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Khi đứt động mạch, máu chảy có đặc điểm gì?",
+    "options": {
+      "A": "Chảy rỉ, màu đỏ sẫm",
+      "B": "Phun thành tia, màu đỏ tươi",
+      "C": "Đông lại ngay lập tức",
+      "D": "Chảy rỉ, màu vàng nhạt"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Phun thành tia, màu đỏ tươi (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-96",
+    "subjectId": "gpsl",
+    "number": 96,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Loại mạch máu nào là nơi trao đổi chất giữa máu và mô?",
+    "options": {
+      "A": "Mao mạch",
+      "B": "Động mạch chủ",
+      "C": "Động mạch",
+      "D": "Tĩnh mạch"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Mao mạch (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-97",
+    "subjectId": "gpsl",
+    "number": 97,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Vòng tuần hoàn nhỏ bắt đầu từ buồng tim nào?",
+    "options": {
+      "A": "Tâm nhĩ phải",
+      "B": "Tâm thất trái",
+      "C": "Tâm nhĩ trái",
+      "D": "Tâm thất phải"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Tâm thất phải (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-98",
+    "subjectId": "gpsl",
+    "number": 98,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Mạch máu nào sau đây chứa máu giàu oxy?",
+    "options": {
+      "A": "Tĩnh mạch chủ trên",
+      "B": "Tĩnh mạch phổi",
+      "C": "Tĩnh mạch chủ dưới",
+      "D": "Động mạch phổi"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Tĩnh mạch phổi (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-99",
+    "subjectId": "gpsl",
+    "number": 99,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Đặc tính nào giúp tim tự phát xung động và co bóp nhịp nhàng, kể cả khi bị cắt rời thần kinh?",
+    "options": {
+      "A": "Tính tự động",
+      "B": "Tính hưng phấn",
+      "C": "Tính dẫn truyền",
+      "D": "Tính trơ có chu kỳ"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Tính tự động (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-100",
+    "subjectId": "gpsl",
+    "number": 100,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Nhờ đặc tính nào mà tim không bị co cứng?",
+    "options": {
+      "A": "Tính tự động",
+      "B": "Tính dẫn truyền",
+      "C": "Tính trơ có chu kỳ",
+      "D": "Tính hưng phấn"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Tính trơ có chu kỳ (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-101",
+    "subjectId": "gpsl",
+    "number": 101,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Thứ tự đường đi của xung động trong hệ thống dẫn truyền của tim là gì?",
+    "options": {
+      "A": "Bó His → nút xoang → nút nhĩ thất → mạng Purkinje",
+      "B": "Mạng Purkinje → bó His → nút nhĩ thất → nút xoang",
+      "C": "Nút nhĩ thất → nút xoang → bó His → mạng Purkinje",
+      "D": "Nút xoang → nút nhĩ thất → bó His → mạng Purkinje"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Nút xoang → nút nhĩ thất → bó His → mạng Purkinje (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-102",
+    "subjectId": "gpsl",
+    "number": 102,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Một chu chuyển tim kéo dài khoảng bao lâu?",
+    "options": {
+      "A": "0,1 giây",
+      "B": "0,3 giây",
+      "C": "0,4 giây",
+      "D": "0,8 giây"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. 0,8 giây (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-103",
+    "subjectId": "gpsl",
+    "number": 103,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Tiếng tim thứ nhất (T1) được tạo ra do nguyên nhân nào?",
+    "options": {
+      "A": "Máu chảy vào tâm nhĩ",
+      "B": "Đóng van nhĩ thất khi bắt đầu thất thu",
+      "C": "Đóng van tổ chim khi bắt đầu tâm trương",
+      "D": "Mở van động mạch chủ"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Đóng van nhĩ thất khi bắt đầu thất thu (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-104",
+    "subjectId": "gpsl",
+    "number": 104,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Dây thần kinh X (phó giao cảm) tác động lên tim như thế nào?",
+    "options": {
+      "A": "Không ảnh hưởng đến tim",
+      "B": "Làm tim đập chậm, yếu",
+      "C": "Làm tim đập nhanh, mạnh",
+      "D": "Làm tăng huyết áp"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Làm tim đập chậm, yếu (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-105",
+    "subjectId": "gpsl",
+    "number": 105,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Trường hợp nào sau đây có mạch chậm?",
+    "options": {
+      "A": "Khi mất máu",
+      "B": "Khi xúc động",
+      "C": "Khi ngủ, ở vận động viên",
+      "D": "Khi sốt"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Khi ngủ, ở vận động viên (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-106",
+    "subjectId": "gpsl",
+    "number": 106,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Huyết áp tối ưu là bao nhiêu?",
+    "options": {
+      "A": "Dưới 140/90 mmHg",
+      "B": "Dưới 120/80 mmHg",
+      "C": "Dưới 160/100 mmHg",
+      "D": "Dưới 90/60 mmHg"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Dưới 120/80 mmHg (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-107",
+    "subjectId": "gpsl",
+    "number": 107,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Tăng huyết áp được xác định khi huyết áp từ bao nhiêu trở lên?",
+    "options": {
+      "A": "120/80 mmHg",
+      "B": "130/85 mmHg",
+      "C": "140/90 mmHg",
+      "D": "160/100 mmHg"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. 140/90 mmHg (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-108",
+    "subjectId": "gpsl",
+    "number": 108,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Huyết áp kẹp là khi hiệu áp (HA tâm thu – HA tâm trương) như thế nào?",
+    "options": {
+      "A": "Khoảng 30 mmHg",
+      "B": "≤ 20 mmHg",
+      "C": "Khoảng 40 mmHg",
+      "D": "≥ 60 mmHg"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. ≤ 20 mmHg (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-109",
+    "subjectId": "gpsl",
+    "number": 109,
+    "type": "mcq",
+    "chapter": "Bài 5: Hệ Tuần hoàn",
+    "question": "Yếu tố nào sau đây làm giảm huyết áp?",
+    "options": {
+      "A": "Máu đặc (độ quánh tăng)",
+      "B": "Mất máu, mất nước",
+      "C": "Xơ vữa động mạch",
+      "D": "Mạch máu co"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Mất máu, mất nước (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-110",
+    "subjectId": "gpsl",
+    "number": 110,
+    "type": "mcq",
+    "chapter": "Bài 6: Sinh lý Máu",
+    "question": "Huyết tương chiếm khoảng bao nhiêu phần trăm thể tích máu?",
+    "options": {
+      "A": "25%",
+      "B": "45%",
+      "C": "55%",
+      "D": "75%"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. 55% (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-111",
+    "subjectId": "gpsl",
+    "number": 111,
+    "type": "mcq",
+    "chapter": "Bài 6: Sinh lý Máu",
+    "question": "pH máu bình thường là bao nhiêu?",
+    "options": {
+      "A": "6,35–6,45",
+      "B": "7,00–7,10",
+      "C": "7,35–7,45",
+      "D": "7,85–7,95"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. 7,35–7,45 (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-112",
+    "subjectId": "gpsl",
+    "number": 112,
+    "type": "mcq",
+    "chapter": "Bài 6: Sinh lý Máu",
+    "question": "Hematocrit là gì?",
+    "options": {
+      "A": "Tỷ lệ thể tích tế bào máu so với máu toàn phần",
+      "B": "Tỷ lệ huyết tương trong máu",
+      "C": "Lượng huyết sắc tố trong máu",
+      "D": "Số lượng bạch cầu trong máu"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Tỷ lệ thể tích tế bào máu so với máu toàn phần (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-113",
+    "subjectId": "gpsl",
+    "number": 113,
+    "type": "mcq",
+    "chapter": "Bài 6: Sinh lý Máu",
+    "question": "Chức năng hô hấp của máu là gì?",
+    "options": {
+      "A": "Vận chuyển chất dinh dưỡng từ ruột đến tế bào",
+      "B": "Vận chuyển hormon đến các cơ quan",
+      "C": "Vận chuyển O₂ từ phổi đến mô và CO₂ từ mô về phổi",
+      "D": "Mang chất cặn bã đến thận để thải ra ngoài"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Vận chuyển O₂ từ phổi đến mô và CO₂ từ mô về phổi (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-114",
+    "subjectId": "gpsl",
+    "number": 114,
+    "type": "mcq",
+    "chapter": "Bài 6: Sinh lý Máu",
+    "question": "Protein huyết tương nào có vai trò giữ nước trong lòng mạch?",
+    "options": {
+      "A": "Globulin",
+      "B": "Albumin",
+      "C": "Hemoglobin",
+      "D": "Fibrinogen"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Albumin (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-115",
+    "subjectId": "gpsl",
+    "number": 115,
+    "type": "mcq",
+    "chapter": "Bài 6: Sinh lý Máu",
+    "question": "Protein huyết tương nào tham gia vào quá trình đông máu?",
+    "options": {
+      "A": "Albumin",
+      "B": "Globulin",
+      "C": "Insulin",
+      "D": "Fibrinogen"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Fibrinogen (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-116",
+    "subjectId": "gpsl",
+    "number": 116,
+    "type": "mcq",
+    "chapter": "Bài 6: Sinh lý Máu",
+    "question": "Khi albumin máu giảm (suy dinh dưỡng, bệnh gan, bệnh thận), người bệnh có biểu hiện gì?",
+    "options": {
+      "A": "Sốt",
+      "B": "Vàng da",
+      "C": "Phù",
+      "D": "Chảy máu"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Phù (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-117",
+    "subjectId": "gpsl",
+    "number": 117,
+    "type": "mcq",
+    "chapter": "Bài 6: Sinh lý Máu",
+    "question": "Hồng cầu có hình dạng như thế nào?",
+    "options": {
+      "A": "Hình đĩa lõm hai mặt, không có nhân",
+      "B": "Hình thoi, có nhân",
+      "C": "Hình sao, nhiều nhánh",
+      "D": "Hình cầu, có nhân"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Hình đĩa lõm hai mặt, không có nhân (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-118",
+    "subjectId": "gpsl",
+    "number": 118,
+    "type": "mcq",
+    "chapter": "Bài 6: Sinh lý Máu",
+    "question": "Hồng cầu già bị tiêu hủy chủ yếu ở cơ quan nào?",
+    "options": {
+      "A": "Gan",
+      "B": "Lách",
+      "C": "Thận",
+      "D": "Tủy xương"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Lách (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-119",
+    "subjectId": "gpsl",
+    "number": 119,
+    "type": "mcq",
+    "chapter": "Bài 6: Sinh lý Máu",
+    "question": "Nguyên liệu cần cho quá trình sinh hồng cầu gồm những chất nào?",
+    "options": {
+      "A": "Kali, vitamin C",
+      "B": "Iod, vitamin A",
+      "C": "Canxi, vitamin D",
+      "D": "Sắt, protein, vitamin B12, acid folic"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Sắt, protein, vitamin B12, acid folic (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-120",
+    "subjectId": "gpsl",
+    "number": 120,
+    "type": "mcq",
+    "chapter": "Bài 6: Sinh lý Máu",
+    "question": "Người bệnh suy thận mạn thường bị thiếu máu vì nguyên nhân nào?",
+    "options": {
+      "A": "Mất máu qua phân",
+      "B": "Lách tăng tạo hồng cầu",
+      "C": "Thận giảm tiết erythropoietin",
+      "D": "Gan giảm tổng hợp albumin"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Thận giảm tiết erythropoietin (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-121",
+    "subjectId": "gpsl",
+    "number": 121,
+    "type": "mcq",
+    "chapter": "Bài 6: Sinh lý Máu",
+    "question": "Biểu hiện thường gặp của thiếu máu là gì?",
+    "options": {
+      "A": "Da đỏ, sốt cao",
+      "B": "Vàng da, ngứa",
+      "C": "Da xanh, niêm mạc nhợt, mệt mỏi",
+      "D": "Phù, tiểu ít"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Da xanh, niêm mạc nhợt, mệt mỏi (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-122",
+    "subjectId": "gpsl",
+    "number": 122,
+    "type": "mcq",
+    "chapter": "Bài 6: Sinh lý Máu",
+    "question": "Bạch cầu ưa acid tăng trong trường hợp nào?",
+    "options": {
+      "A": "Thiếu máu",
+      "B": "Dị ứng, nhiễm ký sinh trùng",
+      "C": "Mất nước",
+      "D": "Nhiễm khuẩn cấp"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Dị ứng, nhiễm ký sinh trùng (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-123",
+    "subjectId": "gpsl",
+    "number": 123,
+    "type": "mcq",
+    "chapter": "Bài 6: Sinh lý Máu",
+    "question": "Loại bạch cầu nào chuyển thành đại thực bào khi vào mô?",
+    "options": {
+      "A": "Bạch cầu ưa base",
+      "B": "Bạch cầu ưa acid",
+      "C": "Bạch cầu lympho",
+      "D": "Bạch cầu mono"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Bạch cầu mono (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-124",
+    "subjectId": "gpsl",
+    "number": 124,
+    "type": "mcq",
+    "chapter": "Bài 6: Sinh lý Máu",
+    "question": "Bạch cầu lympho B có chức năng gì?",
+    "options": {
+      "A": "Thực bào vi khuẩn",
+      "B": "Biệt hóa thành tương bào tiết kháng thể",
+      "C": "Tạo nút tiểu cầu",
+      "D": "Giải phóng histamin"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Biệt hóa thành tương bào tiết kháng thể (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-125",
+    "subjectId": "gpsl",
+    "number": 125,
+    "type": "mcq",
+    "chapter": "Bài 6: Sinh lý Máu",
+    "question": "Số lượng bạch cầu bình thường là bao nhiêu?",
+    "options": {
+      "A": "1–2 G/L",
+      "B": "4–10 G/L",
+      "C": "20–30 G/L",
+      "D": "150–400 G/L"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. 4–10 G/L (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-126",
+    "subjectId": "gpsl",
+    "number": 126,
+    "type": "mcq",
+    "chapter": "Bài 6: Sinh lý Máu",
+    "question": "Mủ ở ổ viêm chính là gì?",
+    "options": {
+      "A": "Hồng cầu bị vỡ",
+      "B": "Tiểu cầu kết tụ",
+      "C": "Huyết tương đông đặc",
+      "D": "Xác bạch cầu, vi khuẩn và tế bào bị phá hủy"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Xác bạch cầu, vi khuẩn và tế bào bị phá hủy (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-127",
+    "subjectId": "gpsl",
+    "number": 127,
+    "type": "mcq",
+    "chapter": "Bài 6: Sinh lý Máu",
+    "question": "Giảm tiểu cầu (ví dụ trong sốt xuất huyết) gây biểu hiện gì?",
+    "options": {
+      "A": "Chảy máu dưới da, chảy máu cam, chảy máu chân răng",
+      "B": "Vàng da",
+      "C": "Tăng huyết áp",
+      "D": "Phù toàn thân"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Chảy máu dưới da, chảy máu cam, chảy máu chân răng (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-128",
+    "subjectId": "gpsl",
+    "number": 128,
+    "type": "mcq",
+    "chapter": "Bài 6: Sinh lý Máu",
+    "question": "Giai đoạn đầu tiên của quá trình cầm máu là gì?",
+    "options": {
+      "A": "Co mạch",
+      "B": "Tạo nút tiểu cầu",
+      "C": "Đông máu",
+      "D": "Tan cục máu"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Co mạch (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-129",
+    "subjectId": "gpsl",
+    "number": 129,
+    "type": "mcq",
+    "chapter": "Bài 6: Sinh lý Máu",
+    "question": "Trong quá trình đông máu, thrombin biến chất nào thành fibrin?",
+    "options": {
+      "A": "Fibrinogen",
+      "B": "Albumin",
+      "C": "Prothrombin",
+      "D": "Globulin"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Fibrinogen (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-130",
+    "subjectId": "gpsl",
+    "number": 130,
+    "type": "mcq",
+    "chapter": "Bài 6: Sinh lý Máu",
+    "question": "Quá trình đông máu cần có những yếu tố nào?",
+    "options": {
+      "A": "Ion Na⁺ và vitamin C",
+      "B": "Ion Ca²⁺ và vitamin K",
+      "C": "Ion Cl⁻ và vitamin D",
+      "D": "Ion K⁺ và vitamin A"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Ion Ca²⁺ và vitamin K (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-131",
+    "subjectId": "gpsl",
+    "number": 131,
+    "type": "mcq",
+    "chapter": "Bài 6: Sinh lý Máu",
+    "question": "Chất chống đông citrat dùng trong túi máu có tác dụng nhờ cơ chế nào?",
+    "options": {
+      "A": "Gắn ion Ca²⁺",
+      "B": "Tăng tổng hợp fibrin",
+      "C": "Phá hủy tiểu cầu",
+      "D": "Gắn vitamin K"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Gắn ion Ca²⁺ (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-132",
+    "subjectId": "gpsl",
+    "number": 132,
+    "type": "mcq",
+    "chapter": "Bài 7: Hệ Hô hấp",
+    "question": "Thứ tự các phần của đường dẫn khí từ ngoài vào trong là gì?",
+    "options": {
+      "A": "Hầu – mũi – khí quản – thanh quản – phế quản",
+      "B": "Mũi – thanh quản – hầu – khí quản – phế quản",
+      "C": "Mũi – hầu – khí quản – thanh quản – phế quản",
+      "D": "Mũi – hầu – thanh quản – khí quản – phế quản"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Mũi – hầu – thanh quản – khí quản – phế quản (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-133",
+    "subjectId": "gpsl",
+    "number": 133,
+    "type": "mcq",
+    "chapter": "Bài 7: Hệ Hô hấp",
+    "question": "Mũi có chức năng gì đối với không khí hít vào?",
+    "options": {
+      "A": "Lọc bụi, sưởi ấm, làm ẩm không khí",
+      "B": "Phát âm",
+      "C": "Tiêu hóa thức ăn",
+      "D": "Trao đổi khí"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Lọc bụi, sưởi ấm, làm ẩm không khí (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-134",
+    "subjectId": "gpsl",
+    "number": 134,
+    "type": "mcq",
+    "chapter": "Bài 7: Hệ Hô hấp",
+    "question": "Bộ phận nào được coi là ngã tư của đường thở và đường ăn?",
+    "options": {
+      "A": "Hầu",
+      "B": "Thanh quản",
+      "C": "Khí quản",
+      "D": "Thực quản"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Hầu (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-135",
+    "subjectId": "gpsl",
+    "number": 135,
+    "type": "mcq",
+    "chapter": "Bài 7: Hệ Hô hấp",
+    "question": "Cấu trúc nào đậy kín đường thở khi nuốt để thức ăn không lọt vào?",
+    "options": {
+      "A": "Dây thanh âm",
+      "B": "Nắp thanh môn",
+      "C": "Vòng sụn khí quản",
+      "D": "Sụn giáp"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Nắp thanh môn (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-136",
+    "subjectId": "gpsl",
+    "number": 136,
+    "type": "mcq",
+    "chapter": "Bài 7: Hệ Hô hấp",
+    "question": "Vì sao dị vật đường thở thường rơi vào phổi phải?",
+    "options": {
+      "A": "Phổi phải có ít thùy hơn",
+      "B": "Phế quản gốc phải ngắn, to và dốc hơn phế quản gốc trái",
+      "C": "Phổi phải nhỏ hơn phổi trái",
+      "D": "Phế quản gốc trái to hơn"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Phế quản gốc phải ngắn, to và dốc hơn phế quản gốc trái (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-137",
+    "subjectId": "gpsl",
+    "number": 137,
+    "type": "mcq",
+    "chapter": "Bài 7: Hệ Hô hấp",
+    "question": "Đơn vị chức năng của phổi là gì?",
+    "options": {
+      "A": "Thùy phổi",
+      "B": "Phế quản",
+      "C": "Màng phổi",
+      "D": "Phế nang"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Phế nang (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-138",
+    "subjectId": "gpsl",
+    "number": 138,
+    "type": "mcq",
+    "chapter": "Bài 7: Hệ Hô hấp",
+    "question": "Áp suất trong khoang màng phổi có đặc điểm gì?",
+    "options": {
+      "A": "Luôn thay đổi ngẫu nhiên",
+      "B": "Thấp hơn áp suất khí quyển (áp suất âm)",
+      "C": "Bằng áp suất khí quyển",
+      "D": "Cao hơn áp suất khí quyển"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Thấp hơn áp suất khí quyển (áp suất âm) (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-139",
+    "subjectId": "gpsl",
+    "number": 139,
+    "type": "mcq",
+    "chapter": "Bài 7: Hệ Hô hấp",
+    "question": "Khi không khí lọt vào khoang màng phổi (tràn khí màng phổi) sẽ gây ra tình trạng gì?",
+    "options": {
+      "A": "Phổi giãn to hơn",
+      "B": "Không ảnh hưởng đến hô hấp",
+      "C": "Phổi bị xẹp, gây khó thở",
+      "D": "Tăng trao đổi khí"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Phổi bị xẹp, gây khó thở (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-140",
+    "subjectId": "gpsl",
+    "number": 140,
+    "type": "mcq",
+    "chapter": "Bài 7: Hệ Hô hấp",
+    "question": "Thở ra bình thường có đặc điểm gì?",
+    "options": {
+      "A": "Cần co cơ ngực lớn",
+      "B": "Chủ động, cần co cơ hoành",
+      "C": "Cần co cơ ức đòn chũm",
+      "D": "Thụ động, không cần co cơ"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Thụ động, không cần co cơ (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-141",
+    "subjectId": "gpsl",
+    "number": 141,
+    "type": "mcq",
+    "chapter": "Bài 7: Hệ Hô hấp",
+    "question": "Những cơ nào tham gia khi thở ra gắng sức?",
+    "options": {
+      "A": "Cơ delta",
+      "B": "Cơ hoành, cơ liên sườn ngoài",
+      "C": "Cơ ức đòn chũm",
+      "D": "Cơ thành bụng, cơ liên sườn trong"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Cơ thành bụng, cơ liên sườn trong (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-142",
+    "subjectId": "gpsl",
+    "number": 142,
+    "type": "mcq",
+    "chapter": "Bài 7: Hệ Hô hấp",
+    "question": "Tần số thở bình thường của người lớn là bao nhiêu?",
+    "options": {
+      "A": "8–10 lần/phút",
+      "B": "16–20 lần/phút",
+      "C": "30–40 lần/phút",
+      "D": "60–80 lần/phút"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. 16–20 lần/phút (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-143",
+    "subjectId": "gpsl",
+    "number": 143,
+    "type": "mcq",
+    "chapter": "Bài 7: Hệ Hô hấp",
+    "question": "Khí cặn là gì?",
+    "options": {
+      "A": "Lượng khí hít thêm tối đa sau hít vào bình thường",
+      "B": "Lượng khí hít vào bình thường",
+      "C": "Lượng khí còn lại trong phổi sau khi thở ra tối đa",
+      "D": "Lượng khí thở ra thêm tối đa sau thở ra bình thường"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Lượng khí còn lại trong phổi sau khi thở ra tối đa (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-144",
+    "subjectId": "gpsl",
+    "number": 144,
+    "type": "mcq",
+    "chapter": "Bài 7: Hệ Hô hấp",
+    "question": "Dung tích sống bằng tổng của các thể tích nào?",
+    "options": {
+      "A": "TV + IRV + ERV",
+      "B": "TV + RV",
+      "C": "IRV + RV",
+      "D": "ERV + RV"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. TV + IRV + ERV (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-145",
+    "subjectId": "gpsl",
+    "number": 145,
+    "type": "mcq",
+    "chapter": "Bài 7: Hệ Hô hấp",
+    "question": "Dung tích sống ở người lớn khoảng bao nhiêu?",
+    "options": {
+      "A": "500 ml",
+      "B": "1.000–1.500 ml",
+      "C": "3.500–4.500 ml",
+      "D": "6.000–8.000 ml"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. 3.500–4.500 ml (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-146",
+    "subjectId": "gpsl",
+    "number": 146,
+    "type": "mcq",
+    "chapter": "Bài 7: Hệ Hô hấp",
+    "question": "CO₂ được vận chuyển trong máu chủ yếu dưới dạng nào?",
+    "options": {
+      "A": "Bicarbonat (HCO₃⁻) trong huyết tương",
+      "B": "Gắn với hemoglobin",
+      "C": "Gắn với albumin",
+      "D": "Hòa tan trong huyết tương"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Bicarbonat (HCO₃⁻) trong huyết tương (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-147",
+    "subjectId": "gpsl",
+    "number": 147,
+    "type": "mcq",
+    "chapter": "Bài 7: Hệ Hô hấp",
+    "question": "Vì sao khí CO (carbon monoxid) gây ngộ độc?",
+    "options": {
+      "A": "Làm co thắt phế quản",
+      "B": "Phá hủy màng phế nang",
+      "C": "Gắn với hemoglobin rất bền, chiếm chỗ O₂",
+      "D": "Kích thích trung tâm hô hấp quá mức"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Gắn với hemoglobin rất bền, chiếm chỗ O₂ (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-148",
+    "subjectId": "gpsl",
+    "number": 148,
+    "type": "mcq",
+    "chapter": "Bài 7: Hệ Hô hấp",
+    "question": "Xử trí ban đầu người bị ngộ độc khí CO do đốt than trong phòng kín là gì?",
+    "options": {
+      "A": "Cho nằm nghỉ tại chỗ",
+      "B": "Cho uống nhiều nước",
+      "C": "Đóng kín cửa để giữ ấm",
+      "D": "Đưa người bệnh ra nơi thoáng khí, cho thở oxy"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Đưa người bệnh ra nơi thoáng khí, cho thở oxy (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-149",
+    "subjectId": "gpsl",
+    "number": 149,
+    "type": "mcq",
+    "chapter": "Bài 7: Hệ Hô hấp",
+    "question": "Yếu tố kích thích hô hấp mạnh nhất là gì?",
+    "options": {
+      "A": "Thân nhiệt giảm",
+      "B": "H⁺ máu giảm",
+      "C": "CO₂ máu tăng",
+      "D": "O₂ máu tăng"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. CO₂ máu tăng (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-150",
+    "subjectId": "gpsl",
+    "number": 150,
+    "type": "mcq",
+    "chapter": "Bài 7: Hệ Hô hấp",
+    "question": "Ở phổi, O₂ khuếch tán theo chiều nào?",
+    "options": {
+      "A": "Từ tế bào vào máu",
+      "B": "Từ phế nang vào máu",
+      "C": "Từ máu ra phế nang",
+      "D": "Từ máu vào tế bào"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Từ phế nang vào máu (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-151",
+    "subjectId": "gpsl",
+    "number": 151,
+    "type": "mcq",
+    "chapter": "Bài 7: Hệ Hô hấp",
+    "question": "Phản xạ bảo vệ nào giúp đẩy dị vật ra khỏi đường thở?",
+    "options": {
+      "A": "Nấc",
+      "B": "Ngáp",
+      "C": "Nuốt",
+      "D": "Ho, hắt hơi"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Ho, hắt hơi (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-152",
+    "subjectId": "gpsl",
+    "number": 152,
+    "type": "mcq",
+    "chapter": "Bài 8: Hệ Tiêu hóa",
+    "question": "Trẻ em có bao nhiêu răng sữa?",
+    "options": {
+      "A": "32 răng",
+      "B": "36 răng",
+      "C": "20 răng",
+      "D": "28 răng"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. 20 răng (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-153",
+    "subjectId": "gpsl",
+    "number": 153,
+    "type": "mcq",
+    "chapter": "Bài 8: Hệ Tiêu hóa",
+    "question": "Ba đôi tuyến nước bọt lớn gồm những tuyến nào?",
+    "options": {
+      "A": "Tuyến mang tai, tuyến dưới hàm, tuyến dưới lưỡi",
+      "B": "Tuyến tụy, tuyến dưới hàm, tuyến mang tai",
+      "C": "Tuyến giáp, tuyến cận giáp, tuyến mang tai",
+      "D": "Tuyến lệ, tuyến mang tai, tuyến dưới lưỡi"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Tuyến mang tai, tuyến dưới hàm, tuyến dưới lưỡi (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-154",
+    "subjectId": "gpsl",
+    "number": 154,
+    "type": "mcq",
+    "chapter": "Bài 8: Hệ Tiêu hóa",
+    "question": "Bệnh quai bị là do virus gây viêm tuyến nào?",
+    "options": {
+      "A": "Tuyến mang tai",
+      "B": "Tuyến dưới hàm",
+      "C": "Tuyến giáp",
+      "D": "Tuyến dưới lưỡi"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Tuyến mang tai (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-155",
+    "subjectId": "gpsl",
+    "number": 155,
+    "type": "mcq",
+    "chapter": "Bài 8: Hệ Tiêu hóa",
+    "question": "Lỗ nối dạ dày với thực quản được gọi là gì?",
+    "options": {
+      "A": "Hang vị",
+      "B": "Đáy vị",
+      "C": "Môn vị",
+      "D": "Tâm vị"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Tâm vị (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-156",
+    "subjectId": "gpsl",
+    "number": 156,
+    "type": "mcq",
+    "chapter": "Bài 8: Hệ Tiêu hóa",
+    "question": "Loét dạ dày thường gặp ở vị trí nào?",
+    "options": {
+      "A": "Đáy vị",
+      "B": "Bờ cong lớn",
+      "C": "Tâm vị",
+      "D": "Bờ cong nhỏ và vùng hang vị – môn vị"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Bờ cong nhỏ và vùng hang vị – môn vị (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-157",
+    "subjectId": "gpsl",
+    "number": 157,
+    "type": "mcq",
+    "chapter": "Bài 8: Hệ Tiêu hóa",
+    "question": "Đoạn ruột non nào có hình chữ C ôm lấy đầu tụy?",
+    "options": {
+      "A": "Hồi tràng",
+      "B": "Manh tràng",
+      "C": "Tá tràng",
+      "D": "Hỗng tràng"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Tá tràng (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-158",
+    "subjectId": "gpsl",
+    "number": 158,
+    "type": "mcq",
+    "chapter": "Bài 8: Hệ Tiêu hóa",
+    "question": "Ruột thừa nằm ở vị trí nào?",
+    "options": {
+      "A": "Hố chậu trái",
+      "B": "Thượng vị",
+      "C": "Hạ sườn phải",
+      "D": "Hố chậu phải"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Hố chậu phải (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-159",
+    "subjectId": "gpsl",
+    "number": 159,
+    "type": "mcq",
+    "chapter": "Bài 8: Hệ Tiêu hóa",
+    "question": "Điểm McBurney là điểm đau trong bệnh nào?",
+    "options": {
+      "A": "Loét dạ dày",
+      "B": "Viêm tụy cấp",
+      "C": "Viêm ruột thừa",
+      "D": "Viêm túi mật"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Viêm ruột thừa (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-160",
+    "subjectId": "gpsl",
+    "number": 160,
+    "type": "mcq",
+    "chapter": "Bài 8: Hệ Tiêu hóa",
+    "question": "Tuyến lớn nhất cơ thể là tuyến nào?",
+    "options": {
+      "A": "Tụy",
+      "B": "Tuyến nước bọt mang tai",
+      "C": "Gan",
+      "D": "Tuyến giáp"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Gan (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-161",
+    "subjectId": "gpsl",
+    "number": 161,
+    "type": "mcq",
+    "chapter": "Bài 8: Hệ Tiêu hóa",
+    "question": "Mật được dự trữ và cô đặc ở đâu?",
+    "options": {
+      "A": "Gan",
+      "B": "Tá tràng",
+      "C": "Tụy",
+      "D": "Túi mật"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Túi mật (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-162",
+    "subjectId": "gpsl",
+    "number": 162,
+    "type": "mcq",
+    "chapter": "Bài 8: Hệ Tiêu hóa",
+    "question": "Tụy nội tiết tiết ra những hormon nào?",
+    "options": {
+      "A": "Estrogen và progesteron",
+      "B": "Insulin và glucagon",
+      "C": "Adrenalin và noradrenalin",
+      "D": "T3 và T4"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Insulin và glucagon (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-163",
+    "subjectId": "gpsl",
+    "number": 163,
+    "type": "mcq",
+    "chapter": "Bài 8: Hệ Tiêu hóa",
+    "question": "Viêm phúc mạc có dấu hiệu điển hình nào?",
+    "options": {
+      "A": "Bụng mềm, ấn không đau",
+      "B": "Đau bụng âm ỉ khi đói",
+      "C": "Bụng cứng như gỗ",
+      "D": "Bụng chướng hơi nhẹ"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Bụng cứng như gỗ (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-164",
+    "subjectId": "gpsl",
+    "number": 164,
+    "type": "mcq",
+    "chapter": "Bài 8: Hệ Tiêu hóa",
+    "question": "Men amylase trong nước bọt biến đổi một phần tinh bột chín thành chất gì?",
+    "options": {
+      "A": "Glycerol",
+      "B": "Acid amin",
+      "C": "Acid béo",
+      "D": "Đường mantose"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Đường mantose (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-165",
+    "subjectId": "gpsl",
+    "number": 165,
+    "type": "mcq",
+    "chapter": "Bài 8: Hệ Tiêu hóa",
+    "question": "HCl trong dịch vị có tác dụng gì?",
+    "options": {
+      "A": "Tiêu hóa tinh bột",
+      "B": "Nhũ tương hóa mỡ",
+      "C": "Hấp thu vitamin",
+      "D": "Hoạt hóa pepsin, diệt khuẩn"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Hoạt hóa pepsin, diệt khuẩn (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-166",
+    "subjectId": "gpsl",
+    "number": 166,
+    "type": "mcq",
+    "chapter": "Bài 8: Hệ Tiêu hóa",
+    "question": "Chất nhầy của dạ dày có vai trò gì?",
+    "options": {
+      "A": "Tiêu hóa protein",
+      "B": "Trung hòa dịch mật",
+      "C": "Tiêu hóa tinh bột",
+      "D": "Bảo vệ niêm mạc dạ dày khỏi acid và pepsin"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Bảo vệ niêm mạc dạ dày khỏi acid và pepsin (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-167",
+    "subjectId": "gpsl",
+    "number": 167,
+    "type": "mcq",
+    "chapter": "Bài 8: Hệ Tiêu hóa",
+    "question": "Vi khuẩn nào là yếu tố tấn công gây viêm, loét dạ dày?",
+    "options": {
+      "A": "E. coli",
+      "B": "Tụ cầu vàng",
+      "C": "H. pylori",
+      "D": "Liên cầu"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. H. pylori (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-168",
+    "subjectId": "gpsl",
+    "number": 168,
+    "type": "mcq",
+    "chapter": "Bài 8: Hệ Tiêu hóa",
+    "question": "Dịch mật có tác dụng gì?",
+    "options": {
+      "A": "Tiêu hóa tinh bột",
+      "B": "Diệt khuẩn trong ruột",
+      "C": "Tiêu hóa protein",
+      "D": "Nhũ tương hóa mỡ, giúp hấp thu mỡ và vitamin A, D, E, K"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Nhũ tương hóa mỡ, giúp hấp thu mỡ và vitamin A, D, E, K (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-169",
+    "subjectId": "gpsl",
+    "number": 169,
+    "type": "mcq",
+    "chapter": "Bài 8: Hệ Tiêu hóa",
+    "question": "Thành phần nào trong dịch tụy giúp trung hòa acid dạ dày?",
+    "options": {
+      "A": "HCO₃⁻",
+      "B": "Trypsin",
+      "C": "Lipase",
+      "D": "Amylase"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. HCO₃⁻ (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-170",
+    "subjectId": "gpsl",
+    "number": 170,
+    "type": "mcq",
+    "chapter": "Bài 8: Hệ Tiêu hóa",
+    "question": "Glucose và acid amin sau khi hấp thu ở ruột non theo đường nào về gan?",
+    "options": {
+      "A": "Ống ngực",
+      "B": "Tĩnh mạch chủ dưới",
+      "C": "Tĩnh mạch cửa",
+      "D": "Động mạch gan"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Tĩnh mạch cửa (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-171",
+    "subjectId": "gpsl",
+    "number": 171,
+    "type": "mcq",
+    "chapter": "Bài 8: Hệ Tiêu hóa",
+    "question": "Ruột già có chức năng chính nào?",
+    "options": {
+      "A": "Tiết dịch mật",
+      "B": "Tiêu hóa protein",
+      "C": "Hấp thu nước và điện giải, cô đặc chất bã thành phân",
+      "D": "Tiêu hóa tinh bột"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Hấp thu nước và điện giải, cô đặc chất bã thành phân (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-172",
+    "subjectId": "gpsl",
+    "number": 172,
+    "type": "mcq",
+    "chapter": "Bài 8: Hệ Tiêu hóa",
+    "question": "Vi khuẩn ở ruột già tổng hợp được những vitamin nào?",
+    "options": {
+      "A": "Vitamin E",
+      "B": "Vitamin C",
+      "C": "Vitamin K và vitamin nhóm B",
+      "D": "Vitamin A và vitamin D"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Vitamin K và vitamin nhóm B (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-173",
+    "subjectId": "gpsl",
+    "number": 173,
+    "type": "mcq",
+    "chapter": "Bài 8: Hệ Tiêu hóa",
+    "question": "Gan khử độc amoniac bằng cách biến đổi thành chất gì?",
+    "options": {
+      "A": "Glucose",
+      "B": "Ure",
+      "C": "Creatinin",
+      "D": "Acid uric"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Ure (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-174",
+    "subjectId": "gpsl",
+    "number": 174,
+    "type": "mcq",
+    "chapter": "Bài 9: Hệ Tiết niệu",
+    "question": "Hai thận nằm ở vị trí nào?",
+    "options": {
+      "A": "Sau phúc mạc, hai bên cột sống",
+      "B": "Trong ổ phúc mạc, trước dạ dày",
+      "C": "Trước cột sống, dưới rốn",
+      "D": "Trong chậu hông"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Sau phúc mạc, hai bên cột sống (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-175",
+    "subjectId": "gpsl",
+    "number": 175,
+    "type": "mcq",
+    "chapter": "Bài 9: Hệ Tiết niệu",
+    "question": "Vì sao thận phải nằm thấp hơn thận trái?",
+    "options": {
+      "A": "Do có lách ở phía trên",
+      "B": "Do có gan ở phía trên",
+      "C": "Do tim đè xuống",
+      "D": "Do có dạ dày ở phía trên"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Do có gan ở phía trên (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-176",
+    "subjectId": "gpsl",
+    "number": 176,
+    "type": "mcq",
+    "chapter": "Bài 9: Hệ Tiết niệu",
+    "question": "Rốn thận là nơi các thành phần nào đi qua?",
+    "options": {
+      "A": "Ống mật chủ",
+      "B": "Động mạch chủ bụng",
+      "C": "Động mạch thận, tĩnh mạch thận và niệu quản",
+      "D": "Niệu đạo"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Động mạch thận, tĩnh mạch thận và niệu quản (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-177",
+    "subjectId": "gpsl",
+    "number": 177,
+    "type": "mcq",
+    "chapter": "Bài 9: Hệ Tiết niệu",
+    "question": "Đường đi của nước tiểu trong thận theo thứ tự nào?",
+    "options": {
+      "A": "Niệu quản → bể thận → đài thận → bàng quang",
+      "B": "Đài thận nhỏ → đài thận lớn → bể thận → niệu quản",
+      "C": "Bể thận → đài thận lớn → đài thận nhỏ → niệu quản",
+      "D": "Đài thận lớn → đài thận nhỏ → bể thận → niệu quản"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Đài thận nhỏ → đài thận lớn → bể thận → niệu quản (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-178",
+    "subjectId": "gpsl",
+    "number": 178,
+    "type": "mcq",
+    "chapter": "Bài 9: Hệ Tiết niệu",
+    "question": "Tiểu cầu thận (búi mao mạch và bao Bowman) có chức năng gì?",
+    "options": {
+      "A": "Cô đặc nước tiểu",
+      "B": "Lọc máu",
+      "C": "Tái hấp thu nhiều nhất",
+      "D": "Đổ nước tiểu vào đài thận"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Lọc máu (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-179",
+    "subjectId": "gpsl",
+    "number": 179,
+    "type": "mcq",
+    "chapter": "Bài 9: Hệ Tiết niệu",
+    "question": "Đoạn nào của nephron tái hấp thu nhiều nhất?",
+    "options": {
+      "A": "Ống lượn gần",
+      "B": "Quai Henle",
+      "C": "Ống góp",
+      "D": "Ống lượn xa"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Ống lượn gần (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-180",
+    "subjectId": "gpsl",
+    "number": 180,
+    "type": "mcq",
+    "chapter": "Bài 9: Hệ Tiết niệu",
+    "question": "Mỗi thận có khoảng bao nhiêu nephron?",
+    "options": {
+      "A": "1 nghìn",
+      "B": "10 nghìn",
+      "C": "1 triệu",
+      "D": "100 triệu"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. 1 triệu (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-181",
+    "subjectId": "gpsl",
+    "number": 181,
+    "type": "mcq",
+    "chapter": "Bài 9: Hệ Tiết niệu",
+    "question": "Niệu quản có bao nhiêu chỗ hẹp sinh lý?",
+    "options": {
+      "A": "1 chỗ",
+      "B": "2 chỗ",
+      "C": "3 chỗ",
+      "D": "4 chỗ"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. 3 chỗ (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-182",
+    "subjectId": "gpsl",
+    "number": 182,
+    "type": "mcq",
+    "chapter": "Bài 9: Hệ Tiết niệu",
+    "question": "Bàng quang chứa khoảng bao nhiêu nước tiểu thì có cảm giác buồn tiểu?",
+    "options": {
+      "A": "50 ml",
+      "B": "300 ml",
+      "C": "1.000 ml",
+      "D": "2.000 ml"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. 300 ml (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-183",
+    "subjectId": "gpsl",
+    "number": 183,
+    "type": "mcq",
+    "chapter": "Bài 9: Hệ Tiết niệu",
+    "question": "Niệu đạo nữ dài khoảng bao nhiêu?",
+    "options": {
+      "A": "3–4 cm",
+      "B": "10–12 cm",
+      "C": "16–20 cm",
+      "D": "25–30 cm"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. 3–4 cm (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-184",
+    "subjectId": "gpsl",
+    "number": 184,
+    "type": "mcq",
+    "chapter": "Bài 9: Hệ Tiết niệu",
+    "question": "Vì sao nữ giới dễ bị nhiễm khuẩn tiết niệu ngược dòng?",
+    "options": {
+      "A": "Niệu đạo nữ dài và cong",
+      "B": "Niệu đạo nữ ngắn và thẳng",
+      "C": "Bàng quang nữ nhỏ",
+      "D": "Thận nữ nằm thấp"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Niệu đạo nữ ngắn và thẳng (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-185",
+    "subjectId": "gpsl",
+    "number": 185,
+    "type": "mcq",
+    "chapter": "Bài 9: Hệ Tiết niệu",
+    "question": "Thận tham gia điều hòa huyết áp thông qua hệ thống nào?",
+    "options": {
+      "A": "Giao cảm – phó giao cảm",
+      "B": "GH – prolactin",
+      "C": "Renin – angiotensin – aldosteron",
+      "D": "Insulin – glucagon"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Renin – angiotensin – aldosteron (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-186",
+    "subjectId": "gpsl",
+    "number": 186,
+    "type": "mcq",
+    "chapter": "Bài 9: Hệ Tiết niệu",
+    "question": "Dịch lọc ở cầu thận bình thường không có thành phần nào?",
+    "options": {
+      "A": "Muối khoáng",
+      "B": "Nước",
+      "C": "Glucose",
+      "D": "Protein và tế bào máu"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Protein và tế bào máu (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-187",
+    "subjectId": "gpsl",
+    "number": 187,
+    "type": "mcq",
+    "chapter": "Bài 9: Hệ Tiết niệu",
+    "question": "Ống thận tái hấp thu lại khoảng bao nhiêu phần trăm nước của dịch lọc?",
+    "options": {
+      "A": "50%",
+      "B": "70%",
+      "C": "80%",
+      "D": "99%"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. 99% (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-188",
+    "subjectId": "gpsl",
+    "number": 188,
+    "type": "mcq",
+    "chapter": "Bài 9: Hệ Tiết niệu",
+    "question": "Vì sao người bệnh đái tháo đường có glucose trong nước tiểu?",
+    "options": {
+      "A": "Đường huyết quá cao, ống thận không tái hấp thu hết glucose",
+      "B": "Cầu thận tăng lọc protein",
+      "C": "Gan thải glucose trực tiếp qua thận",
+      "D": "Ống thận tăng bài tiết glucose"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Đường huyết quá cao, ống thận không tái hấp thu hết glucose (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-189",
+    "subjectId": "gpsl",
+    "number": 189,
+    "type": "mcq",
+    "chapter": "Bài 9: Hệ Tiết niệu",
+    "question": "Aldosteron có tác dụng gì tại thận?",
+    "options": {
+      "A": "Tăng tái hấp thu K⁺",
+      "B": "Tăng thải Na⁺ và nước",
+      "C": "Tăng tái hấp thu Na⁺ và nước, tăng thải K⁺",
+      "D": "Giảm tái hấp thu nước"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Tăng tái hấp thu Na⁺ và nước, tăng thải K⁺ (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-190",
+    "subjectId": "gpsl",
+    "number": 190,
+    "type": "mcq",
+    "chapter": "Bài 9: Hệ Tiết niệu",
+    "question": "Vô niệu là khi lượng nước tiểu 24 giờ dưới bao nhiêu?",
+    "options": {
+      "A": "100 ml",
+      "B": "500 ml",
+      "C": "1.000 ml",
+      "D": "2.500 ml"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. 100 ml (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-191",
+    "subjectId": "gpsl",
+    "number": 191,
+    "type": "mcq",
+    "chapter": "Bài 9: Hệ Tiết niệu",
+    "question": "Đa niệu là khi lượng nước tiểu 24 giờ trên bao nhiêu?",
+    "options": {
+      "A": "500 ml",
+      "B": "1.000 ml",
+      "C": "1.500 ml",
+      "D": "2.500 ml"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. 2.500 ml (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-192",
+    "subjectId": "gpsl",
+    "number": 192,
+    "type": "mcq",
+    "chapter": "Bài 9: Hệ Tiết niệu",
+    "question": "Bí tiểu là tình trạng gì?",
+    "options": {
+      "A": "Thận không tạo ra nước tiểu",
+      "B": "Đi tiểu nhiều lần trong ngày",
+      "C": "Nước tiểu dưới 500 ml/24 giờ",
+      "D": "Có nước tiểu trong bàng quang nhưng không đi tiểu được"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Có nước tiểu trong bàng quang nhưng không đi tiểu được (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-193",
+    "subjectId": "gpsl",
+    "number": 193,
+    "type": "mcq",
+    "chapter": "Bài 9: Hệ Tiết niệu",
+    "question": "Khi uống ít nước hoặc bị mất nước, nước tiểu thay đổi như thế nào?",
+    "options": {
+      "A": "ADH giảm, nước tiểu nhiều",
+      "B": "ADH tăng, nước tiểu ít và sẫm màu",
+      "C": "Không thay đổi",
+      "D": "Nước tiểu nhiều và trong"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. ADH tăng, nước tiểu ít và sẫm màu (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-194",
+    "subjectId": "gpsl",
+    "number": 194,
+    "type": "mcq",
+    "chapter": "Bài 10: Hệ Sinh dục",
+    "question": "Tinh hoàn có chức năng gì?",
+    "options": {
+      "A": "Dự trữ nước tiểu",
+      "B": "Dẫn tinh trùng ra ngoài",
+      "C": "Sản xuất tinh trùng và hormon testosteron",
+      "D": "Tiết dịch nuôi tinh trùng"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Sản xuất tinh trùng và hormon testosteron (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-195",
+    "subjectId": "gpsl",
+    "number": 195,
+    "type": "mcq",
+    "chapter": "Bài 10: Hệ Sinh dục",
+    "question": "Tinh trùng trưởng thành và được dự trữ ở đâu?",
+    "options": {
+      "A": "Niệu đạo",
+      "B": "Tuyến tiền liệt",
+      "C": "Túi tinh",
+      "D": "Mào tinh hoàn"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Mào tinh hoàn (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-196",
+    "subjectId": "gpsl",
+    "number": 196,
+    "type": "mcq",
+    "chapter": "Bài 10: Hệ Sinh dục",
+    "question": "Phì đại tuyến tiền liệt ở nam giới lớn tuổi gây biểu hiện gì?",
+    "options": {
+      "A": "Tiểu khó, bí tiểu",
+      "B": "Đau thắt lưng",
+      "C": "Tiểu nhiều lần, nước tiểu trong",
+      "D": "Vô sinh"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Tiểu khó, bí tiểu (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-197",
+    "subjectId": "gpsl",
+    "number": 197,
+    "type": "mcq",
+    "chapter": "Bài 10: Hệ Sinh dục",
+    "question": "Quá trình sinh tinh cần nhiệt độ như thế nào?",
+    "options": {
+      "A": "Cao hơn thân nhiệt 2–3 °C",
+      "B": "Thấp hơn thân nhiệt 2–3 °C",
+      "C": "Thấp hơn thân nhiệt 10 °C",
+      "D": "Bằng thân nhiệt"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Thấp hơn thân nhiệt 2–3 °C (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-198",
+    "subjectId": "gpsl",
+    "number": 198,
+    "type": "mcq",
+    "chapter": "Bài 10: Hệ Sinh dục",
+    "question": "Ở nam giới, hormon LH của tuyến yên có tác dụng gì?",
+    "options": {
+      "A": "Kích thích tinh hoàn tiết testosteron",
+      "B": "Kích thích tiết sữa",
+      "C": "Gây co tử cung",
+      "D": "Tăng tái hấp thu nước ở thận"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Kích thích tinh hoàn tiết testosteron (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-199",
+    "subjectId": "gpsl",
+    "number": 199,
+    "type": "mcq",
+    "chapter": "Bài 10: Hệ Sinh dục",
+    "question": "Tinh hoàn ẩn (không xuống bìu) cần phát hiện, điều trị sớm vì có thể gây hậu quả gì?",
+    "options": {
+      "A": "Bí tiểu",
+      "B": "Suy thận",
+      "C": "Vô sinh",
+      "D": "Thiếu máu"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Vô sinh (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-200",
+    "subjectId": "gpsl",
+    "number": 200,
+    "type": "mcq",
+    "chapter": "Bài 10: Hệ Sinh dục",
+    "question": "Buồng trứng tiết ra những hormon nào?",
+    "options": {
+      "A": "Insulin và glucagon",
+      "B": "Testosteron và FSH",
+      "C": "Prolactin và oxytocin",
+      "D": "Estrogen và progesteron"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Estrogen và progesteron (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-201",
+    "subjectId": "gpsl",
+    "number": 201,
+    "type": "mcq",
+    "chapter": "Bài 10: Hệ Sinh dục",
+    "question": "Chửa ngoài tử cung thường gặp nhất ở vị trí nào?",
+    "options": {
+      "A": "Buồng trứng",
+      "B": "Vòi trứng",
+      "C": "Cổ tử cung",
+      "D": "Ổ bụng"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Vòi trứng (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-202",
+    "subjectId": "gpsl",
+    "number": 202,
+    "type": "mcq",
+    "chapter": "Bài 10: Hệ Sinh dục",
+    "question": "Tử cung nằm ở vị trí nào?",
+    "options": {
+      "A": "Sau trực tràng",
+      "B": "Trong chậu hông, giữa bàng quang ở trước và trực tràng ở sau",
+      "C": "Trước bàng quang",
+      "D": "Trong ổ bụng, trên rốn"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Trong chậu hông, giữa bàng quang ở trước và trực tràng ở sau (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-203",
+    "subjectId": "gpsl",
+    "number": 203,
+    "type": "mcq",
+    "chapter": "Bài 10: Hệ Sinh dục",
+    "question": "Tư thế bình thường của tử cung là gì?",
+    "options": {
+      "A": "Nằm ngang",
+      "B": "Gập trước, ngả trước",
+      "C": "Gập sau, ngả sau",
+      "D": "Thẳng đứng"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Gập trước, ngả trước (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-204",
+    "subjectId": "gpsl",
+    "number": 204,
+    "type": "mcq",
+    "chapter": "Bài 10: Hệ Sinh dục",
+    "question": "Hormon nào gây phóng sữa khi trẻ bú?",
+    "options": {
+      "A": "Prolactin",
+      "B": "Oxytocin",
+      "C": "Estrogen",
+      "D": "Progesteron"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Oxytocin (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-205",
+    "subjectId": "gpsl",
+    "number": 205,
+    "type": "mcq",
+    "chapter": "Bài 10: Hệ Sinh dục",
+    "question": "Estrogen có tác dụng gì đối với niêm mạc tử cung?",
+    "options": {
+      "A": "Làm teo niêm mạc tử cung",
+      "B": "Làm dày niêm mạc tử cung",
+      "C": "Làm bong niêm mạc tử cung",
+      "D": "Không có tác dụng"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Làm dày niêm mạc tử cung (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-206",
+    "subjectId": "gpsl",
+    "number": 206,
+    "type": "mcq",
+    "chapter": "Bài 10: Hệ Sinh dục",
+    "question": "Trong chu kỳ kinh nguyệt, hoàng thể tiết ra hormon chủ yếu nào?",
+    "options": {
+      "A": "Progesteron",
+      "B": "FSH",
+      "C": "Prolactin",
+      "D": "LH"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Progesteron (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-207",
+    "subjectId": "gpsl",
+    "number": 207,
+    "type": "mcq",
+    "chapter": "Bài 10: Hệ Sinh dục",
+    "question": "Ngày phóng noãn thường cách ngày hành kinh lần sau khoảng bao nhiêu ngày?",
+    "options": {
+      "A": "7 ngày",
+      "B": "14 ngày",
+      "C": "21 ngày",
+      "D": "28 ngày"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. 14 ngày (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-208",
+    "subjectId": "gpsl",
+    "number": 208,
+    "type": "mcq",
+    "chapter": "Bài 10: Hệ Sinh dục",
+    "question": "Trứng đã thụ tinh làm tổ ở niêm mạc tử cung vào khoảng ngày thứ mấy sau thụ tinh?",
+    "options": {
+      "A": "Ngày 1–2",
+      "B": "Ngày 6–7",
+      "C": "Ngày 14",
+      "D": "Ngày 28"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Ngày 6–7 (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-209",
+    "subjectId": "gpsl",
+    "number": 209,
+    "type": "mcq",
+    "chapter": "Bài 10: Hệ Sinh dục",
+    "question": "Hormon nào do rau thai tiết ra để duy trì hoàng thể và thai nghén?",
+    "options": {
+      "A": "FSH",
+      "B": "hCG",
+      "C": "Prolactin",
+      "D": "Oxytocin"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. hCG (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-210",
+    "subjectId": "gpsl",
+    "number": 210,
+    "type": "mcq",
+    "chapter": "Bài 10: Hệ Sinh dục",
+    "question": "Mãn kinh thường xảy ra ở độ tuổi nào?",
+    "options": {
+      "A": "25–30 tuổi",
+      "B": "30–35 tuổi",
+      "C": "45–55 tuổi",
+      "D": "60–70 tuổi"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. 45–55 tuổi (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-211",
+    "subjectId": "gpsl",
+    "number": 211,
+    "type": "mcq",
+    "chapter": "Bài 11: Nội tiết, Chuyển hóa & Thân nhiệt",
+    "question": "Tuyến nội tiết nào được gọi là \"tuyến chỉ huy\"?",
+    "options": {
+      "A": "Tuyến tụy",
+      "B": "Tuyến thượng thận",
+      "C": "Tuyến giáp",
+      "D": "Tuyến yên"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Tuyến yên (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-212",
+    "subjectId": "gpsl",
+    "number": 212,
+    "type": "mcq",
+    "chapter": "Bài 11: Nội tiết, Chuyển hóa & Thân nhiệt",
+    "question": "Thiếu hormon tăng trưởng (GH) ở trẻ em gây bệnh gì?",
+    "options": {
+      "A": "Đần độn",
+      "B": "Khổng lồ",
+      "C": "Đái tháo nhạt",
+      "D": "Lùn"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Lùn (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-213",
+    "subjectId": "gpsl",
+    "number": 213,
+    "type": "mcq",
+    "chapter": "Bài 11: Nội tiết, Chuyển hóa & Thân nhiệt",
+    "question": "Hormon TSH của tuyến yên kích thích tuyến nào?",
+    "options": {
+      "A": "Tuyến vú",
+      "B": "Tuyến sinh dục",
+      "C": "Vỏ thượng thận",
+      "D": "Tuyến giáp"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Tuyến giáp (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-214",
+    "subjectId": "gpsl",
+    "number": 214,
+    "type": "mcq",
+    "chapter": "Bài 11: Nội tiết, Chuyển hóa & Thân nhiệt",
+    "question": "Thiếu hormon ADH gây bệnh gì?",
+    "options": {
+      "A": "Đái tháo nhạt",
+      "B": "Đái tháo đường",
+      "C": "Bướu cổ đơn thuần",
+      "D": "Lùn tuyến yên"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Đái tháo nhạt (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-215",
+    "subjectId": "gpsl",
+    "number": 215,
+    "type": "mcq",
+    "chapter": "Bài 11: Nội tiết, Chuyển hóa & Thân nhiệt",
+    "question": "Biểu hiện của bệnh cường giáp (Basedow) là gì?",
+    "options": {
+      "A": "Lùn, đần độn",
+      "B": "Gầy sút, tim nhanh, run tay, mắt lồi",
+      "C": "Phù niêm, chậm chạp",
+      "D": "Tăng cân, tim chậm"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Gầy sút, tim nhanh, run tay, mắt lồi (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-216",
+    "subjectId": "gpsl",
+    "number": 216,
+    "type": "mcq",
+    "chapter": "Bài 11: Nội tiết, Chuyển hóa & Thân nhiệt",
+    "question": "Thiếu hormon tuyến giáp ở trẻ em gây hậu quả gì?",
+    "options": {
+      "A": "Đần độn, chậm lớn",
+      "B": "Khổng lồ",
+      "C": "Mắt lồi",
+      "D": "Gầy sút, tim nhanh"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Đần độn, chậm lớn (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-217",
+    "subjectId": "gpsl",
+    "number": 217,
+    "type": "mcq",
+    "chapter": "Bài 11: Nội tiết, Chuyển hóa & Thân nhiệt",
+    "question": "Glucagon do loại tế bào nào của đảo tụy tiết ra?",
+    "options": {
+      "A": "Tế bào β",
+      "B": "Tế bào α",
+      "C": "Tế bào nang tụy ngoại tiết",
+      "D": "Tế bào gan"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Tế bào α (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-218",
+    "subjectId": "gpsl",
+    "number": 218,
+    "type": "mcq",
+    "chapter": "Bài 11: Nội tiết, Chuyển hóa & Thân nhiệt",
+    "question": "Đường huyết lúc đói bình thường khoảng bao nhiêu?",
+    "options": {
+      "A": "1,0–2,0 mmol/L",
+      "B": "3,9–6,4 mmol/L",
+      "C": "7,5–10 mmol/L",
+      "D": "11–15 mmol/L"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. 3,9–6,4 mmol/L (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-219",
+    "subjectId": "gpsl",
+    "number": 219,
+    "type": "mcq",
+    "chapter": "Bài 11: Nội tiết, Chuyển hóa & Thân nhiệt",
+    "question": "Triệu chứng kinh điển của bệnh đái tháo đường là gì?",
+    "options": {
+      "A": "Ăn nhiều, uống nhiều, tiểu nhiều, gầy nhiều",
+      "B": "Đau bụng, tiêu chảy",
+      "C": "Sốt, ho, khó thở",
+      "D": "Phù, tiểu ít"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Ăn nhiều, uống nhiều, tiểu nhiều, gầy nhiều (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-220",
+    "subjectId": "gpsl",
+    "number": 220,
+    "type": "mcq",
+    "chapter": "Bài 11: Nội tiết, Chuyển hóa & Thân nhiệt",
+    "question": "Cortisol do bộ phận nào tiết ra?",
+    "options": {
+      "A": "Vỏ thượng thận",
+      "B": "Tuyến yên",
+      "C": "Tuyến giáp",
+      "D": "Tủy thượng thận"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Vỏ thượng thận (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-221",
+    "subjectId": "gpsl",
+    "number": 221,
+    "type": "mcq",
+    "chapter": "Bài 11: Nội tiết, Chuyển hóa & Thân nhiệt",
+    "question": "Adrenalin của tủy thượng thận có tác dụng giống hệ thần kinh nào?",
+    "options": {
+      "A": "Thần kinh động vật",
+      "B": "Phó giao cảm",
+      "C": "Giao cảm",
+      "D": "Thần kinh sọ"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Giao cảm (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-222",
+    "subjectId": "gpsl",
+    "number": 222,
+    "type": "mcq",
+    "chapter": "Bài 11: Nội tiết, Chuyển hóa & Thân nhiệt",
+    "question": "Tác dụng không mong muốn khi dùng corticoid kéo dài là gì?",
+    "options": {
+      "A": "Béo mặt, tăng đường huyết, loãng xương",
+      "B": "Gầy sút, hạ đường huyết",
+      "C": "Tăng chiều cao",
+      "D": "Hạ huyết áp, tăng thải nước"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Béo mặt, tăng đường huyết, loãng xương (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-223",
+    "subjectId": "gpsl",
+    "number": 223,
+    "type": "mcq",
+    "chapter": "Bài 11: Nội tiết, Chuyển hóa & Thân nhiệt",
+    "question": "1 gam glucid khi chuyển hóa cung cấp bao nhiêu năng lượng?",
+    "options": {
+      "A": "2 kcal",
+      "B": "4 kcal",
+      "C": "9 kcal",
+      "D": "12 kcal"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. 4 kcal (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-224",
+    "subjectId": "gpsl",
+    "number": 224,
+    "type": "mcq",
+    "chapter": "Bài 11: Nội tiết, Chuyển hóa & Thân nhiệt",
+    "question": "Chuyển hóa cơ sở là gì?",
+    "options": {
+      "A": "Năng lượng sinh ra khi tiêu hóa thức ăn",
+      "B": "Năng lượng tối thiểu để duy trì sự sống khi nghỉ ngơi hoàn toàn",
+      "C": "Năng lượng tiêu hao khi lao động nặng",
+      "D": "Năng lượng dự trữ trong mô mỡ"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Năng lượng tối thiểu để duy trì sự sống khi nghỉ ngơi hoàn toàn (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-225",
+    "subjectId": "gpsl",
+    "number": 225,
+    "type": "mcq",
+    "chapter": "Bài 11: Nội tiết, Chuyển hóa & Thân nhiệt",
+    "question": "Thân nhiệt đo ở nách bình thường khoảng bao nhiêu?",
+    "options": {
+      "A": "35–35,5 °C",
+      "B": "36,5–37 °C",
+      "C": "37,5–38 °C",
+      "D": "38,5–39 °C"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. 36,5–37 °C (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-226",
+    "subjectId": "gpsl",
+    "number": 226,
+    "type": "mcq",
+    "chapter": "Bài 11: Nội tiết, Chuyển hóa & Thân nhiệt",
+    "question": "Khi trời nóng, hình thức thải nhiệt quan trọng nhất là gì?",
+    "options": {
+      "A": "Đối lưu",
+      "B": "Bay hơi mồ hôi",
+      "C": "Truyền nhiệt",
+      "D": "Bức xạ"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Bay hơi mồ hôi (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-227",
+    "subjectId": "gpsl",
+    "number": 227,
+    "type": "mcq",
+    "chapter": "Bài 11: Nội tiết, Chuyển hóa & Thân nhiệt",
+    "question": "Trung tâm điều hòa thân nhiệt nằm ở đâu?",
+    "options": {
+      "A": "Hành não",
+      "B": "Tiểu não",
+      "C": "Vùng dưới đồi",
+      "D": "Tủy sống"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Vùng dưới đồi (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-228",
+    "subjectId": "gpsl",
+    "number": 228,
+    "type": "mcq",
+    "chapter": "Bài 11: Nội tiết, Chuyển hóa & Thân nhiệt",
+    "question": "Sốt được xác định khi thân nhiệt đo ở nách trên bao nhiêu?",
+    "options": {
+      "A": "36,5 °C",
+      "B": "37 °C",
+      "C": "37,5 °C",
+      "D": "39 °C"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. 37,5 °C (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-229",
+    "subjectId": "gpsl",
+    "number": 229,
+    "type": "mcq",
+    "chapter": "Bài 11: Nội tiết, Chuyển hóa & Thân nhiệt",
+    "question": "Cơ chế gây sốt là gì?",
+    "options": {
+      "A": "Tuyến mồ hôi ngừng hoạt động",
+      "B": "Cơ thể bị mất nước",
+      "C": "Tăng tiết insulin",
+      "D": "Chất gây sốt làm tăng \"điểm chuẩn\" nhiệt ở vùng dưới đồi"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Chất gây sốt làm tăng \"điểm chuẩn\" nhiệt ở vùng dưới đồi (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-230",
+    "subjectId": "gpsl",
+    "number": 230,
+    "type": "mcq",
+    "chapter": "Bài 12: Kính hiển vi, Hồng cầu & Bạch cầu",
+    "question": "Khi bắt đầu soi kính hiển vi, nên dùng vật kính nào trước?",
+    "options": {
+      "A": "Vật kính 100×",
+      "B": "Vật kính bất kỳ",
+      "C": "Vật kính 40×",
+      "D": "Vật kính 10×"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Vật kính 10× (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-231",
+    "subjectId": "gpsl",
+    "number": 231,
+    "type": "mcq",
+    "chapter": "Bài 12: Kính hiển vi, Hồng cầu & Bạch cầu",
+    "question": "Khi di chuyển kính hiển vi, cần cầm kính như thế nào?",
+    "options": {
+      "A": "Cầm ở bàn kính",
+      "B": "Cầm bằng một tay ở thị kính",
+      "C": "Một tay cầm thân kính, một tay đỡ chân kính",
+      "D": "Cầm ở mâm xoay vật kính"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Một tay cầm thân kính, một tay đỡ chân kính (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-232",
+    "subjectId": "gpsl",
+    "number": 232,
+    "type": "mcq",
+    "chapter": "Bài 12: Kính hiển vi, Hồng cầu & Bạch cầu",
+    "question": "Tiêu bản máu đàn đạt yêu cầu có đặc điểm nào?",
+    "options": {
+      "A": "Có lỗ thủng ở giữa tiêu bản",
+      "B": "Chỉ có phần đầu tiêu bản",
+      "C": "Dày, có nhiều lớp máu chồng lên nhau",
+      "D": "Mỏng, đều, có đầu, thân, đuôi rõ"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Mỏng, đều, có đầu, thân, đuôi rõ (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-233",
+    "subjectId": "gpsl",
+    "number": 233,
+    "type": "mcq",
+    "chapter": "Bài 12: Kính hiển vi, Hồng cầu & Bạch cầu",
+    "question": "Trên tiêu bản máu nhuộm Giemsa, hồng cầu có đặc điểm nào?",
+    "options": {
+      "A": "Có nhiều hạt màu đỏ cam",
+      "B": "Có nhân chia nhiều múi",
+      "C": "Bắt màu tím đen",
+      "D": "Tròn, không nhân, bắt màu hồng, giữa nhạt màu hơn"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Tròn, không nhân, bắt màu hồng, giữa nhạt màu hơn (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-234",
+    "subjectId": "gpsl",
+    "number": 234,
+    "type": "mcq",
+    "chapter": "Bài 12: Kính hiển vi, Hồng cầu & Bạch cầu",
+    "question": "Bạch cầu nào có nhân tròn, to, chiếm gần hết tế bào, viền bào tương mỏng màu xanh da trời?",
+    "options": {
+      "A": "Bạch cầu ưa acid",
+      "B": "Bạch cầu mono",
+      "C": "Bạch cầu trung tính",
+      "D": "Bạch cầu lympho"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Bạch cầu lympho (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-235",
+    "subjectId": "gpsl",
+    "number": 235,
+    "type": "mcq",
+    "chapter": "Bài 12: Kính hiển vi, Hồng cầu & Bạch cầu",
+    "question": "Trên tiêu bản nhuộm Giemsa, bạch cầu ưa acid có đặc điểm gì?",
+    "options": {
+      "A": "Nhân hình hạt đậu, móng ngựa",
+      "B": "Bào tương có hạt nhỏ mịn màu tím hồng",
+      "C": "Bào tương có nhiều hạt to, tròn, đều, màu đỏ cam",
+      "D": "Bào tương không có hạt, viền mỏng màu xanh"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Bào tương có nhiều hạt to, tròn, đều, màu đỏ cam (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-236",
+    "subjectId": "gpsl",
+    "number": 236,
+    "type": "mcq",
+    "chapter": "Bài 12: Kính hiển vi, Hồng cầu & Bạch cầu",
+    "question": "Huyết thanh người nhóm máu O có kháng thể nào?",
+    "options": {
+      "A": "Chỉ có anti-A",
+      "B": "Chỉ có anti-B",
+      "C": "Anti-A và anti-B",
+      "D": "Không có kháng thể"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Anti-A và anti-B (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-237",
+    "subjectId": "gpsl",
+    "number": 237,
+    "type": "mcq",
+    "chapter": "Bài 13: Định nhóm máu & Truyền máu",
+    "question": "Nhóm máu nào có huyết thanh không chứa kháng thể anti-A và anti-B?",
+    "options": {
+      "A": "Nhóm O",
+      "B": "Nhóm B",
+      "C": "Nhóm A",
+      "D": "Nhóm AB"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Nhóm AB (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-238",
+    "subjectId": "gpsl",
+    "number": 238,
+    "type": "mcq",
+    "chapter": "Bài 13: Định nhóm máu & Truyền máu",
+    "question": "Hiện tượng ngưng kết hồng cầu xảy ra khi nào?",
+    "options": {
+      "A": "Trộn máu với nước muối sinh lý",
+      "B": "Kháng nguyên trên hồng cầu gặp kháng thể tương ứng",
+      "C": "Hồng cầu gặp huyết tương cùng nhóm",
+      "D": "Máu tiếp xúc với không khí"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Kháng nguyên trên hồng cầu gặp kháng thể tương ứng (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-239",
+    "subjectId": "gpsl",
+    "number": 239,
+    "type": "mcq",
+    "chapter": "Bài 13: Định nhóm máu & Truyền máu",
+    "question": "Ngưng kết hồng cầu trong lòng mạch gây hậu quả gì?",
+    "options": {
+      "A": "Tăng đông máu có lợi",
+      "B": "Không gây hại",
+      "C": "Tắc mạch và vỡ hồng cầu (tan máu)",
+      "D": "Tăng sinh hồng cầu"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Tắc mạch và vỡ hồng cầu (tan máu) (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-240",
+    "subjectId": "gpsl",
+    "number": 240,
+    "type": "mcq",
+    "chapter": "Bài 13: Định nhóm máu & Truyền máu",
+    "question": "Ở Việt Nam, tỷ lệ người có nhóm máu Rh âm như thế nào?",
+    "options": {
+      "A": "Khoảng 15% dân số",
+      "B": "Chiếm đa số dân số",
+      "C": "Rất hiếm (dưới 0,1% dân số)",
+      "D": "Khoảng 50% dân số"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Rất hiếm (dưới 0,1% dân số) (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-241",
+    "subjectId": "gpsl",
+    "number": 241,
+    "type": "mcq",
+    "chapter": "Bài 13: Định nhóm máu & Truyền máu",
+    "question": "Kháng thể anti-D ở người Rh âm xuất hiện khi nào?",
+    "options": {
+      "A": "Sau khi bị nhiễm khuẩn",
+      "B": "Không bao giờ xuất hiện",
+      "C": "Sau khi tiếp xúc với hồng cầu Rh dương (truyền máu, mang thai)",
+      "D": "Có sẵn từ khi sinh ra"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Sau khi tiếp xúc với hồng cầu Rh dương (truyền máu, mang thai) (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-242",
+    "subjectId": "gpsl",
+    "number": 242,
+    "type": "mcq",
+    "chapter": "Bài 13: Định nhóm máu & Truyền máu",
+    "question": "Mẹ Rh âm mang thai con Rh dương, ở lần mang thai sau có thể gây hậu quả gì cho thai?",
+    "options": {
+      "A": "Vàng da tan máu, phù thai, có thể chết thai",
+      "B": "Thai bị đái tháo đường",
+      "C": "Thai phát triển to bất thường",
+      "D": "Không ảnh hưởng đến thai"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Vàng da tan máu, phù thai, có thể chết thai (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-243",
+    "subjectId": "gpsl",
+    "number": 243,
+    "type": "mcq",
+    "chapter": "Bài 13: Định nhóm máu & Truyền máu",
+    "question": "Nguyên tắc cơ bản của truyền máu là gì?",
+    "options": {
+      "A": "Không để kháng nguyên trên hồng cầu người cho bị ngưng kết bởi kháng thể trong huyết thanh người nhận",
+      "B": "Truyền càng nhiều máu càng tốt",
+      "C": "Không cần định nhóm máu người cho",
+      "D": "Chỉ cần cùng nhóm Rh"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Không để kháng nguyên trên hồng cầu người cho bị ngưng kết bởi kháng thể trong huyết thanh người nhận (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-244",
+    "subjectId": "gpsl",
+    "number": 244,
+    "type": "mcq",
+    "chapter": "Bài 13: Định nhóm máu & Truyền máu",
+    "question": "Người có nhóm máu A có thể nhận hồng cầu từ nhóm máu nào?",
+    "options": {
+      "A": "Nhóm A và nhóm B",
+      "B": "Nhóm B và nhóm O",
+      "C": "Nhóm A và nhóm O",
+      "D": "Chỉ nhóm AB"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Nhóm A và nhóm O (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-245",
+    "subjectId": "gpsl",
+    "number": 245,
+    "type": "mcq",
+    "chapter": "Bài 13: Định nhóm máu & Truyền máu",
+    "question": "Nhóm máu nào được gọi là \"nhận phổ thông\"?",
+    "options": {
+      "A": "Nhóm O",
+      "B": "Nhóm B",
+      "C": "Nhóm AB",
+      "D": "Nhóm A"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Nhóm AB (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-246",
+    "subjectId": "gpsl",
+    "number": 246,
+    "type": "mcq",
+    "chapter": "Bài 13: Định nhóm máu & Truyền máu",
+    "question": "Dấu hiệu nào gợi ý tai biến do truyền nhầm nhóm máu?",
+    "options": {
+      "A": "Ngủ ngon, mạch chậm",
+      "B": "Đi tiểu nhiều, nước tiểu trong",
+      "C": "Rét run, sốt, đau lưng, nước tiểu đỏ sẫm",
+      "D": "Huyết áp tăng nhẹ, da hồng hào"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Rét run, sốt, đau lưng, nước tiểu đỏ sẫm (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-247",
+    "subjectId": "gpsl",
+    "number": 247,
+    "type": "mcq",
+    "chapter": "Bài 13: Định nhóm máu & Truyền máu",
+    "question": "Khi nghi ngờ truyền nhầm nhóm máu, việc đầu tiên cần làm là gì?",
+    "options": {
+      "A": "Tăng tốc độ truyền",
+      "B": "Ngừng truyền máu ngay",
+      "C": "Hủy bỏ túi máu ngay",
+      "D": "Truyền thêm túi máu khác"
+    },
+    "answer": "B",
+    "explanation": "Đáp án chính xác là B. Ngừng truyền máu ngay (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-248",
+    "subjectId": "gpsl",
+    "number": 248,
+    "type": "mcq",
+    "chapter": "Bài 13: Định nhóm máu & Truyền máu",
+    "question": "Định nhóm máu bằng huyết thanh mẫu: ngưng kết ở cả ô anti-A, anti-B và anti-AB. Kết luận nhóm máu gì?",
+    "options": {
+      "A": "Nhóm A",
+      "B": "Nhóm B",
+      "C": "Nhóm AB",
+      "D": "Nhóm O"
+    },
+    "answer": "C",
+    "explanation": "Đáp án chính xác là C. Nhóm AB (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-249",
+    "subjectId": "gpsl",
+    "number": 249,
+    "type": "mcq",
+    "chapter": "Bài 13: Định nhóm máu & Truyền máu",
+    "question": "Định nhóm máu bằng huyết thanh mẫu: không ngưng kết ở cả ba ô anti-A, anti-B và anti- AB. Kết luận nhóm máu gì?",
+    "options": {
+      "A": "Nhóm A",
+      "B": "Nhóm B",
+      "C": "Nhóm AB",
+      "D": "Nhóm O"
+    },
+    "answer": "D",
+    "explanation": "Đáp án chính xác là D. Nhóm O (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  },
+  {
+    "id": "gpsl-250",
+    "subjectId": "gpsl",
+    "number": 250,
+    "type": "mcq",
+    "chapter": "Bài 13: Định nhóm máu & Truyền máu",
+    "question": "Nguyên nhân nào có thể gây sai kết quả định nhóm máu?",
+    "options": {
+      "A": "Huyết thanh mẫu hết hạn, dùng chung que trộn giữa các ô",
+      "B": "Phiến đá sạch, khô",
+      "C": "Đọc kết quả đúng thời gian quy định",
+      "D": "Dùng que trộn riêng cho từng ô ----------------------HẾT-------------------"
+    },
+    "answer": "A",
+    "explanation": "Đáp án chính xác là A. Huyết thanh mẫu hết hạn, dùng chung que trộn giữa các ô (theo Ngân hàng câu hỏi GPSL TCYS26E1–TCCT26E1)."
+  }
+]

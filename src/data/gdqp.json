@@ -1,0 +1,1804 @@
+[
+  {
+    "id": "gdqp-1",
+    "subjectId": "gdqp",
+    "number": 1,
+    "type": "mcq",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "Diễn biến hòa bình là:",
+    "options": {
+      "A": "Phương thức tiến hành của chủ nghĩa đế quốc nhằm lật đổ chế độ chính trị của các nước",
+      "B": "Chiến lược cơ bản nhằm lật đổ chế độ chính trị các nước tiến bộ, trước hết là các nước XHCN từ bên trong bằng các biện pháp phi quân sự",
+      "C": "Thủ đoạn của chủ nghĩa đế quốc nhằm lật đổ chế độ chính trị các nước tiến bộ",
+      "D": "Âm mưu lật đổ các nước XHCN từ bên trong bằng các biện pháp phi quân sự"
+    },
+    "answer": "B",
+    "explanation": "Theo giáo trình GDQP-AN, 'Diễn biến hòa bình' là chiến lược cơ bản nhằm lật đổ chế độ chính trị các nước tiến bộ, trước hết là các nước XHCN từ bên trong bằng các biện pháp phi quân sự."
+  },
+  {
+    "id": "gdqp-2",
+    "subjectId": "gdqp",
+    "number": 2,
+    "type": "mcq",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "Biểu hiện của chiến lược “diễn biến hòa bình” là:",
+    "options": {
+      "A": "Kết hợp răn đe quân sự với việc xây dựng các lực lượng chính trị đối lập",
+      "B": "Kích động mâu thuẫn tôn giáo, dân tộc, sắc tộc",
+      "C": "Lợi dụng triệt để những khó khăn, sai sót của Đảng, Nhà nước để tạo sức ép",
+      "D": "Cả A,B,C"
+    },
+    "answer": "D",
+    "explanation": "Chiến lược 'diễn biến hòa bình' kết hợp nhiều biểu hiện: răn đe quân sự gắn với xây dựng lực lượng đối lập, kích động mâu thuẫn tôn giáo - dân tộc, và lợi dụng khó khăn, sai sót để tạo sức ép."
+  },
+  {
+    "id": "gdqp-3",
+    "subjectId": "gdqp",
+    "number": 3,
+    "type": "mcq",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "Bạo loạn lật đổ là:",
+    "options": {
+      "A": "Hành động chống phá của lực lượng phản động hay lực lượng ly khai, đối lập trong nước hoặc câu kết với lực lượng phản động nước ngoài gây rối loạn an ninh chính trị",
+      "B": "Hành động chống phá bằng bạo lực của lực lượng phản động hay lực lượng ly khai, đối lập trong nước hoặc câu kết với lực lượng phản động nước ngoài gây rối loạn an ninh chính trị, trật tự an toàn xã hội nhằm lật đổ chính quyền cách mạng",
+      "C": "Hành động chống phá bằng bạo lực có tổ chức của lực lượng phản động hay lực lượng ly khai, đối lập trong nước hoặc câu kết với lực lượng phản động nước ngoài gây rối loạn an ninh chính trị, trật tự an toàn xã hội nhằm lật đổ chính quyền cách mạng để thiết lập chính quyền phản động ở địa phương hoặc trung ương",
+      "D": "Thủ đoạn của lực lượng phản động gây rối loạn an ninh chính trị, trật tự an toàn xã hội nhằm lật đổ chính quyền cách mạng để thiết lập chính quyền phản động ở địa phương"
+    },
+    "answer": "C",
+    "explanation": "Bạo loạn lật đổ là hành động chống phá bằng bạo lực có tổ chức của lực lượng phản động, ly khai, đối lập trong nước hoặc câu kết với nước ngoài nhằm lật đổ chính quyền cách mạng ở địa phương hoặc trung ương."
+  },
+  {
+    "id": "gdqp-4",
+    "subjectId": "gdqp",
+    "number": 4,
+    "type": "mcq",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "Những thủ đoạn của chiến lược “diễn biến hòa bình” mà các thế lực thù địch chống phá cách mạng Việt Nam hiện nay là:",
+    "options": {
+      "A": "Chống phá về kinh tế, chính trị, tư tưởng - văn hóa, dân tộc - tôn giáo, quốc phòng-an ninh, và đối ngoại.",
+      "B": "Chống phá về kinh tế, chính trị, tư tưởng - văn hóa, quốc phòng - an ninh, đối ngoại.",
+      "C": "Chống phá về kinh tế, chính trị, dân tộc - tôn giáo, quốc phòng - an ninh, đối ngoại.",
+      "D": "Chống phá về chính trị, tư tưởng - văn hóa, dân tộc - tôn giáo, quốc phòng-an ninh, đối ngoại."
+    },
+    "answer": "A",
+    "explanation": "Các thế lực thù địch chống phá toàn diện trên cả 6 lĩnh vực: kinh tế, chính trị, tư tưởng - văn hóa, dân tộc - tôn giáo, quốc phòng - an ninh và đối ngoại."
+  },
+  {
+    "id": "gdqp-5",
+    "subjectId": "gdqp",
+    "number": 5,
+    "type": "mcq",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "Lý do nào mà kẻ thù đặt ra mục tiêu nhất quán là xóa bỏ chủ nghĩa xã hội ở Việt Nam:",
+    "options": {
+      "A": "Việt Nam là ngọn cờ đấu tranh cho độc lập dân tộc & đang kiên quyết nhất trong việc chống chủ nghĩa đế quốc",
+      "B": "Nếu xóa bỏ được chủ nghĩa xã hội ở Việt Nam sẽ có thêm nhiều thuận lợi để xóa bỏ chủ nghĩa xã hội ở các nước còn lại & uy hiếp độc lập dân tộc của các nước khác",
+      "C": "Nếu xóa bỏ được chủ nghĩa xã hội ở Việt Nam, thì mới xóa bỏ được “Hội chứng Việt Nam” trên đất Mĩ",
+      "D": "Cả A, B, C"
+    },
+    "answer": "D",
+    "explanation": "Cả ba lý do A, B, C đều giải thích vì sao các thế lực thù địch đặt mục tiêu nhất quán xóa bỏ CNXH ở Việt Nam."
+  },
+  {
+    "id": "gdqp-6",
+    "subjectId": "gdqp",
+    "number": 6,
+    "type": "mcq",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "Một trong những mục tiêu phòng chống chiến lược “diễn biến hòa bình”, bạo loạn lật đổ của Đảng, Nhà nước ta hiện nay là:",
+    "options": {
+      "A": "Bảo vệ an ninh trật tự an toàn xã hội, bảo vệ nền kinh tế nhiều thành phần của đất nước",
+      "B": "Bảo vệ sự nghiệp CNH - HĐH đất nước và lợi ích quốc gia dân tộc",
+      "C": "Bảo vệ vững chắc độc lập chủ quyền, thống nhất toàn vẹn lãnh thổ của Tổ quốc",
+      "D": "Bảo vệ nền văn hóa, bảo vệ sự nghiệp đổi mới của đất nước và lợi ích quốc gia dân tộc"
+    },
+    "answer": "C",
+    "explanation": "Mục tiêu cốt lõi là bảo vệ vững chắc độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ của Tổ quốc, bảo vệ Đảng, Nhà nước, nhân dân và chế độ XHCN."
+  },
+  {
+    "id": "gdqp-7",
+    "subjectId": "gdqp",
+    "number": 7,
+    "type": "mcq",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "Đảng ta đề ra mấy quan điểm phòng chống chiến lược “diễn biến hòa bình”, bạo loạn lật đổ:",
+    "options": {
+      "A": "Hai",
+      "B": "Ba",
+      "C": "Bốn",
+      "D": "Năm"
+    },
+    "answer": "B",
+    "explanation": "Đảng ta đề ra 3 quan điểm chỉ đạo trong phòng chống chiến lược 'diễn biến hòa bình', bạo loạn lật đổ (Mục 3.1 Giáo trình)."
+  },
+  {
+    "id": "gdqp-8",
+    "subjectId": "gdqp",
+    "number": 8,
+    "type": "mcq",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "Đảng và Nhà nước đề ra mấy nhiệm vụ phòng chống chiến lược “diễn biến hòa bình”, bạo loạn lật đổ:",
+    "options": {
+      "A": "Hai",
+      "B": "Ba",
+      "C": "Bốn",
+      "D": "Năm"
+    },
+    "answer": "A",
+    "explanation": "Đảng và Nhà nước đề ra 2 nhiệm vụ cơ bản trong phòng chống chiến lược 'diễn biến hòa bình', bạo loạn lật đổ (phòng ngừa và chủ động đấu tranh làm thất bại mọi âm mưu, thủ đoạn)."
+  },
+  {
+    "id": "gdqp-9",
+    "subjectId": "gdqp",
+    "number": 9,
+    "type": "mcq",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "Trọng tâm của thủ đoạn chống phá về chính trị trong chiến lược “diễn biến hòa bình”, bạo loạn lật đổ của các thế lực thù địch đối với cách mạng Việt Nam là:",
+    "options": {
+      "A": "Xóa bỏ Chủ nghĩa Mác-Lênin, tư tưởng Hồ Chí Minh, quan điểm đường lối của Đảng",
+      "B": "Nói xấu các đồng chí lãnh đạo của Đảng trong các tầng lớp nhân dân",
+      "C": "Gieo rắc văn hóa phản động, đồi trụy nhằm chuyển đổi văn hóa Việt Nam",
+      "D": "Kích động lối sống tư sản trong nhân dân nhất là đối với thanh niên"
+    },
+    "answer": "A",
+    "explanation": "Trọng tâm chống phá về chính trị - tư tưởng là xóa bỏ nền tảng Chủ nghĩa Mác-Lênin, tư tưởng Hồ Chí Minh và vai trò lãnh đạo của Đảng."
+  },
+  {
+    "id": "gdqp-10",
+    "subjectId": "gdqp",
+    "number": 10,
+    "type": "mcq",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "Đảng và Nhà nước ta đề ra mấy giải pháp phòng chống chiến lược“diễn biến hòa bình”, bạo loạn lật đổ:",
+    "options": {
+      "A": "Ba giải pháp",
+      "B": "Bốn giải pháp",
+      "C": "Năm giải pháp",
+      "D": "Bảy giải pháp"
+    },
+    "answer": "D",
+    "explanation": "Đảng và Nhà nước ta đề ra 7 giải pháp cơ bản (từ mục 4.1 đến 4.7 trong Giáo trình GDQP-AN)."
+  },
+  {
+    "id": "gdqp-11",
+    "subjectId": "gdqp",
+    "number": 11,
+    "type": "mcq",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "Địch thực hiện thủ đoạn “diễn biến hòa bình” chống phá ta về kinh tế nhằm mục đích:",
+    "options": {
+      "A": "Làm cho kinh tế Việt Nam rơi vào tình trạng khủng hoảng đói nghèo",
+      "B": "Tạo khó khăn về vật chất và tinh thần để kích động nhân dân biểu tình",
+      "C": "Tạo ra khó khăn về vật chất trên cơ sở đó làm chuyển hóa về chính trị",
+      "D": "Lôi kéo nhân dân khiếu kiện để chúng can thiệp bằng vũ trang"
+    },
+    "answer": "C",
+    "explanation": "Chống phá về kinh tế nhằm gây khó khăn về vật chất, làm suy yếu kinh tế, từ đó từng bước chuyển hóa về chính trị."
+  },
+  {
+    "id": "gdqp-12",
+    "subjectId": "gdqp",
+    "number": 12,
+    "type": "mcq",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "Nội dung chính của chiến lược “diễn biến hòa bình” là:",
+    "options": {
+      "A": "Sử dụng mọi thủ đoạn để ngầm phá từ bên trong.",
+      "B": "Kích động các mâu thuẫn tôn giáo, dân tộc, sắc tộc.",
+      "C": "Khai thác, lợi dụng các khó khăn, sai sót của ta để tạo bước chuyển hóa.",
+      "D": "Cả A,B,C"
+    },
+    "answer": "D",
+    "explanation": "Nội dung chính của 'diễn biến hòa bình' bao gồm cả ngầm phá từ bên trong, kích động mâu thuẫn dân tộc - tôn giáo và lợi dụng khó khăn, sai sót để chuyển hóa."
+  },
+  {
+    "id": "gdqp-13",
+    "subjectId": "gdqp",
+    "number": 13,
+    "type": "mcq",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "Một trong những đặc trưng chủ yếu của bạo loạn lật đổ là:",
+    "options": {
+      "A": "Hành động can thiệp vũ trang của địch cả trong và ngoài nước.",
+      "B": "Hoạt động quân sự thuần túy của các thế lực thù địch.",
+      "C": "Nhằm lật đổ chính quyền cách mạng để thiết lập chính quyền phản động",
+      "D": "Chống phá bằng tập kích hỏa lực của các lực lượng phản động nước ngoài"
+    },
+    "answer": "C",
+    "explanation": "Đặc trưng chủ yếu của bạo loạn lật đổ là hành động bạo lực có tổ chức nhằm lật đổ chính quyền cách mạng, thiết lập chính quyền phản động."
+  },
+  {
+    "id": "gdqp-14",
+    "subjectId": "gdqp",
+    "number": 14,
+    "type": "mcq",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "Mục tiêu của diễn biến hòa bình là:",
+    "options": {
+      "A": "Tạo ra sự sụp đổ từ bên trong.",
+      "B": "Gây rối loạn trật tự trị an.",
+      "C": "Tạo điều kiện cho các lực lượng bên ngoài can thiệp.",
+      "D": "Tạo sự xâm lăng văn hóa ."
+    },
+    "answer": "A",
+    "explanation": "Mục tiêu của 'diễn biến hòa bình' là tạo ra sự tự diễn biến, tự chuyển hóa và sụp đổ từ bên trong."
+  },
+  {
+    "id": "gdqp-15",
+    "subjectId": "gdqp",
+    "number": 15,
+    "type": "true_false",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "“Diễn biến hòa bình” là chiến lược cơ bản nhằm lật đổ chế độ chính trị các nước tiến bộ, trước hết là các nước XHCN từ bên trong bằng biện pháp phi quân sự",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Đây là định nghĩa chính xác về chiến lược 'Diễn biến hòa bình' trong giáo trình."
+  },
+  {
+    "id": "gdqp-16",
+    "subjectId": "gdqp",
+    "number": 16,
+    "type": "true_false",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "Biểu hiện của biện pháp phi quân sự trong “diễn biến hòa bình” mà các thế lực thù địch tiến hành là kêu gọi đoàn kết tôn giáo, dân tộc, sắc tộc.",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. Các thế lực thù địch kích động chia rẽ, mâu thuẫn tôn giáo, dân tộc, sắc tộc chứ không kêu gọi đoàn kết."
+  },
+  {
+    "id": "gdqp-17",
+    "subjectId": "gdqp",
+    "number": 17,
+    "type": "true_false",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "Bạo loạn lật đổ là hành động chống phá bằng bạo lực, có tổ chức của lực lượng phản động hay lực lượng li khai, đối lập trong nước",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Bạo loạn lật đổ là hành động chống phá bằng bạo lực, có tổ chức của lực lượng phản động, ly khai, đối lập."
+  },
+  {
+    "id": "gdqp-18",
+    "subjectId": "gdqp",
+    "number": 18,
+    "type": "true_false",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "Bạo loạn lật đổ là hành động gây rối, quá khích của một số người làm mất ổn định, mất trật tự an toàn xã hội ở một số khu vực trong một thời gian nhất định",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. Hành động gây rối tự phát, quá khích của một số người chưa phải bạo loạn lật đổ (bạo loạn lật đổ có tổ chức và nhằm mục tiêu lật đổ chính quyền)."
+  },
+  {
+    "id": "gdqp-19",
+    "subjectId": "gdqp",
+    "number": 19,
+    "type": "true_false",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "Hình thức của bạo loạn lật đổ chỉ có bạo loạn vũ trang",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. Bạo loạn lật đổ gồm các hình thức: bạo loạn chính trị, bạo loạn vũ trang, và bạo loạn chính trị kết hợp vũ trang."
+  },
+  {
+    "id": "gdqp-20",
+    "subjectId": "gdqp",
+    "number": 20,
+    "type": "true_false",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "Phương châm của “diễn biến hòa bình” là “dính líu, mềm, ngầm, sâu và hiểm”",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Phương châm tiến hành của chiến lược 'diễn biến hòa bình' là 'dính líu, mềm, ngầm, sâu và hiểm'."
+  },
+  {
+    "id": "gdqp-21",
+    "subjectId": "gdqp",
+    "number": 21,
+    "type": "true_false",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "Các thế lực thù địch chủ trương vô hiệu hóa sự lãnh đạo của Đảng đối với quân đội và công an với luận điểm “phi chính trị hóa” làm cho lực lượng này mất phương hướng",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Thủ đoạn trên lĩnh vực quốc phòng - an ninh là đòi 'phi chính trị hóa' quân đội và công an nhằm vô hiệu hóa sự lãnh đạo của Đảng."
+  },
+  {
+    "id": "gdqp-22",
+    "subjectId": "gdqp",
+    "number": 22,
+    "type": "true_false",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "Thực hiện “diễn biến hòa bình” trên lĩnh vực đối ngoại chúng kêu gọi đoàn kết hữu nghị giữa các nước trong khu vực (nhất là Việt Nam, Lào và Campuchia)",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. Trên lĩnh vực đối ngoại, các thế lực thù địch tìm cách chia rẽ, phá hoại tình đoàn kết hữu nghị giữa Việt Nam, Lào và Campuchia."
+  },
+  {
+    "id": "gdqp-23",
+    "subjectId": "gdqp",
+    "number": 23,
+    "type": "true_false",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "Một trong những mục tiêu phòng chống “diễn biến hòa bình”, bạo loạn lật đổ là: Nếu có bạo loạn cứ để kẻ thù tạo cớ can thiệp vũ trang sau đó ta mới dập tắt",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. Phương châm của ta là chủ động ngăn chặn, xử lý kịp thời từ khi mới manh nha, không để kẻ thù tạo cớ can thiệp."
+  },
+  {
+    "id": "gdqp-24",
+    "subjectId": "gdqp",
+    "number": 24,
+    "type": "true_false",
+    "chapter": "Chương 1: Phòng chống 'Diễn biến hòa bình', bạo loạn lật đổ",
+    "question": "Nếu có bạo loạn, phải dập tắt nhanh không để lan rộng, kéo dài",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Khi xảy ra bạo loạn phải chủ động, kiên quyết, khôn khéo dập tắt nhanh, không để lan rộng, kéo dài."
+  },
+  {
+    "id": "gdqp-25",
+    "subjectId": "gdqp",
+    "number": 25,
+    "type": "mcq",
+    "chapter": "Chương 2: Dân quân tự vệ & Dự bị động viên",
+    "question": "Dân quân tự vệ là:",
+    "options": {
+      "A": "LLVT nhân dân công tác ở nông thôn",
+      "B": "LLVT nhân dân công tác ở các doanh nghiệp",
+      "C": "LLVT quần chúng thoát ly sản xuất, công tác",
+      "D": "LLVT quần chúng không thoát ly sản xuất, công tác"
+    },
+    "answer": "D",
+    "explanation": "Dân quân tự vệ là lực lượng vũ trang quần chúng không thoát ly sản xuất, công tác (Luật DQTV)."
+  },
+  {
+    "id": "gdqp-26",
+    "subjectId": "gdqp",
+    "number": 26,
+    "type": "mcq",
+    "chapter": "Chương 2: Dân quân tự vệ & Dự bị động viên",
+    "question": "Một trong những nhiệm vụ của dân quân tự vệ ở nước ta hiện nay là:",
+    "options": {
+      "A": "Sẵn sàng chiến đấu, phục vụ chiến đấu, làm nòng cốt cho phong trào toàn dân đánh giặc",
+      "B": "Phục vụ chiến đấu, làm nòng cốt cho phong trào toàn dân đánh giặc bảo vệ địa phương",
+      "C": "Sẵn sàng chiến đấu xây dựng bản làng và bảo vệ địa phương, cơ sở.",
+      "D": "Sẵn sàng chiến đấu và sản xuất bảo vệ địa phương, cơ sở và khu phố"
+    },
+    "answer": "A",
+    "explanation": "Nhiệm vụ hàng đầu của DQTV là sẵn sàng chiến đấu, chiến đấu và phục vụ chiến đấu, làm nòng cốt cho phong trào toàn dân đánh giặc bảo vệ địa phương, cơ sở."
+  },
+  {
+    "id": "gdqp-27",
+    "subjectId": "gdqp",
+    "number": 27,
+    "type": "mcq",
+    "chapter": "Chương 2: Dân quân tự vệ & Dự bị động viên",
+    "question": "Một trong những vai trò của lực lượng dân quân tự vệ là:",
+    "options": {
+      "A": "Là lực lượng dự bị chuẩn bị cho các chiến dịch tiến công địch",
+      "B": "Là lực lượng chiến lược trong sự nghiệp xây dựng và bảo vệ Tổ quốc.",
+      "C": "Là đội quân chuyên trách làm nhiệm vụ chiến đấu bảo vệ Tổ quốc.",
+      "D": "Là những thanh niên 16 đến 25 tuổi chuyên trách vận chuyển thương binh"
+    },
+    "answer": "B",
+    "explanation": "Dân quân tự vệ là lực lượng chiến lược trong sự nghiệp xây dựng và bảo vệ Tổ quốc."
+  },
+  {
+    "id": "gdqp-28",
+    "subjectId": "gdqp",
+    "number": 28,
+    "type": "mcq",
+    "chapter": "Chương 2: Dân quân tự vệ & Dự bị động viên",
+    "question": "Phương châm xây dựng dân quân tự vệ là:",
+    "options": {
+      "A": "Đủ số lượng, rộng khắp, coi trọng số lượng là chính",
+      "B": "Vững mạnh, rộng khắp, chất lượng , số lượng",
+      "C": "Vững mạnh, rộng khắp, coi trọng chất lượng là chính",
+      "D": "Vững mạnh, rộng khắp, coi trọng số lượng là chính"
+    },
+    "answer": "C",
+    "explanation": "Phương châm xây dựng DQTV là 'vững mạnh, rộng khắp, coi trọng chất lượng là chính'."
+  },
+  {
+    "id": "gdqp-29",
+    "subjectId": "gdqp",
+    "number": 29,
+    "type": "mcq",
+    "chapter": "Chương 2: Dân quân tự vệ & Dự bị động viên",
+    "question": "Độ tuổi của công dân tham gia dân quân, tự vệ rộng rãi là:",
+    "options": {
+      "A": "Nam từ 18 đến 45 tuổi, nữ từ 18 đến 40 tuổi, phẩm chất chính trị tốt.",
+      "B": "Nam từ 18 đến 50 tuổi, nữ từ 18 đến 45 tuổi, phẩm chất chính trị tốt.",
+      "C": "Nam từ 18 đến 40 tuổi, nữ từ 18 đến 40 tuổi, phẩm chất chính trị tốt.",
+      "D": "Mọi công dân của nước Cộng hoà xã hội chủ nghĩa Việt Nam."
+    },
+    "answer": "A",
+    "explanation": "Độ tuổi thực hiện nghĩa vụ tham gia DQTV: công dân nam từ đủ 18 đến hết 45 tuổi, nữ từ đủ 18 đến hết 40 tuổi."
+  },
+  {
+    "id": "gdqp-30",
+    "subjectId": "gdqp",
+    "number": 30,
+    "type": "mcq",
+    "chapter": "Chương 2: Dân quân tự vệ & Dự bị động viên",
+    "question": "Ai lãnh đạo lực lượng dân quân, tự vệ:",
+    "options": {
+      "A": "Đảng bộ các cấp.",
+      "B": "Giám đốc các doanh nghiệp, thủ trưởng các cơ quan.",
+      "C": "Chỉ huy trưởng quân sự các cấp.",
+      "D": "Chủ tịch Uỷ ban nhân dân các cấp."
+    },
+    "answer": "A",
+    "explanation": "Lực lượng dân quân tự vệ đặt dưới sự lãnh đạo trực tiếp, tuyệt đối về mọi mặt của Đảng (Đảng bộ các cấp)."
+  },
+  {
+    "id": "gdqp-31",
+    "subjectId": "gdqp",
+    "number": 31,
+    "type": "mcq",
+    "chapter": "Chương 2: Dân quân tự vệ & Dự bị động viên",
+    "question": "Lực lượng dự bị động viên là:",
+    "options": {
+      "A": "Lực lượng dự bị động viên gồm sĩ quan nghỉ hưu và phương tiện kỹ thuật",
+      "B": "Lực lượng dự bị động viên gồm quân nhân dự bị và phương tiện kỹ thuật",
+      "C": "Lực lượng dự bị động viên gồm sĩ quan dự bị và phương tiện kỹ thuật",
+      "D": "Lực lượng dự bị động viên gồm dân quân tự vệ và phương tiện kỹ thuật"
+    },
+    "answer": "B",
+    "explanation": "Lực lượng dự bị động viên gồm quân nhân dự bị và phương tiện kỹ thuật xếp trong kế hoạch bổ sung cho lực lượng thường trực của quân đội."
+  },
+  {
+    "id": "gdqp-32",
+    "subjectId": "gdqp",
+    "number": 32,
+    "type": "mcq",
+    "chapter": "Chương 2: Dân quân tự vệ & Dự bị động viên",
+    "question": "Quan điểm, nguyên tắc xây dựng lực lượng dự bị động viên ở nước ta hiện nay là:",
+    "options": {
+      "A": "Bảo đảm số lượng, chất lượng, xây dựng toàn diện nhưng có trọng tâm, trọng điểm",
+      "B": "Phải phát huy sức mạnh tổng hợp của cả hệ thống chính trị",
+      "C": "Phải đặt dưới sự lãnh đạo của Đảng ở các cấp, bộ, ngành",
+      "D": "Cả A,B,C"
+    },
+    "answer": "D",
+    "explanation": "Cả 3 quan điểm, nguyên tắc A, B, C đều đúng theo mục 2.2 Giáo trình GDQP-AN."
+  },
+  {
+    "id": "gdqp-33",
+    "subjectId": "gdqp",
+    "number": 33,
+    "type": "mcq",
+    "chapter": "Chương 2: Dân quân tự vệ & Dự bị động viên",
+    "question": "Một trong những biện pháp xây dựng lực lượng dự bị động viên ở nước ta hiện nay là:",
+    "options": {
+      "A": "Thường xuyên quán triệt về vị trí, nhiệm vụ, những quan điểm của Đảng, Nhà nước",
+      "B": "Thường xuyên giáo dục sâu rộng trong toàn Đảng, toàn dân, toàn quân về vị trí, nhiệm vụ, những quan điểm của Đảng, Nhà nước",
+      "C": "Thường xuyên giáo dục trong toàn Đảng, toàn quân về những quan điểm của Đảng, Nhà nước",
+      "D": "Thường xuyên giáo dục sâu rộng trong toàn quân về vị trí, nhiệm vụ của dân quân tự vệ"
+    },
+    "answer": "B",
+    "explanation": "Một trong những biện pháp cơ bản là thường xuyên giáo dục sâu rộng trong toàn Đảng, toàn dân, toàn quân về vị trí, nhiệm vụ và quan điểm của Đảng, Nhà nước đối với LLDBĐV."
+  },
+  {
+    "id": "gdqp-34",
+    "subjectId": "gdqp",
+    "number": 34,
+    "type": "true_false",
+    "chapter": "Chương 2: Dân quân tự vệ & Dự bị động viên",
+    "question": "Dân quân tự vệ là Lực lượng vũ trang quần chúng thoát ly sản xuất, công tác",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. Dân quân tự vệ là lực lượng vũ trang quần chúng KHÔNG thoát ly sản xuất, công tác."
+  },
+  {
+    "id": "gdqp-35",
+    "subjectId": "gdqp",
+    "number": 35,
+    "type": "true_false",
+    "chapter": "Chương 2: Dân quân tự vệ & Dự bị động viên",
+    "question": "Dân quân tự vệ là lực lượng chiến lược trong sự nghiệp xây dựng và bảo vệ Tổ quốc",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Dân quân tự vệ giữ vai trò là lực lượng chiến lược trong sự nghiệp xây dựng và bảo vệ Tổ quốc."
+  },
+  {
+    "id": "gdqp-36",
+    "subjectId": "gdqp",
+    "number": 36,
+    "type": "true_false",
+    "chapter": "Chương 2: Dân quân tự vệ & Dự bị động viên",
+    "question": "Một trong những nhiệm vụ của dân quân tự vệ là sẵn sàng chiến đấu, phục vụ chiến đấu làm nòng cốt cho phong trào toàn dân đánh giặc bảo vệ địa phương cơ sở",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Đây là nhiệm vụ trọng tâm của dân quân tự vệ theo Luật DQTV."
+  },
+  {
+    "id": "gdqp-37",
+    "subjectId": "gdqp",
+    "number": 37,
+    "type": "true_false",
+    "chapter": "Chương 2: Dân quân tự vệ & Dự bị động viên",
+    "question": "Dân quân tự vệ không tham gia sản xuất, phòng chống, khắc phục hậu quả thiên tai",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. DQTV có nhiệm vụ tham gia phòng, chống, khắc phục hậu quả thiên tai, dịch bệnh, tìm kiếm cứu nạn."
+  },
+  {
+    "id": "gdqp-38",
+    "subjectId": "gdqp",
+    "number": 38,
+    "type": "true_false",
+    "chapter": "Chương 2: Dân quân tự vệ & Dự bị động viên",
+    "question": "Một trong những nhiệm vụ của dân quân tự vệ là thực hiện các nhiệm vụ khác theo qui định của pháp luật",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Theo Điều 8 Luật DQTV, DQTV thực hiện các nhiệm vụ khác theo quy định của pháp luật."
+  },
+  {
+    "id": "gdqp-39",
+    "subjectId": "gdqp",
+    "number": 39,
+    "type": "true_false",
+    "chapter": "Chương 2: Dân quân tự vệ & Dự bị động viên",
+    "question": "Phương châm xây dựng dân quân tự vệ là “vững mạnh, rộng khắp, coi trọng chất lượng là chính”",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Phương châm xây dựng DQTV là 'vững mạnh, rộng khắp, coi trọng chất lượng là chính'."
+  },
+  {
+    "id": "gdqp-40",
+    "subjectId": "gdqp",
+    "number": 40,
+    "type": "true_false",
+    "chapter": "Chương 2: Dân quân tự vệ & Dự bị động viên",
+    "question": "Về tổ chức dân quân tự vệ chỉ có một lực lượng là dân quân tự vệ nòng cốt",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. Về tổ chức, DQTV gồm lực lượng nòng cốt và lực lượng rộng rãi."
+  },
+  {
+    "id": "gdqp-41",
+    "subjectId": "gdqp",
+    "number": 41,
+    "type": "true_false",
+    "chapter": "Chương 2: Dân quân tự vệ & Dự bị động viên",
+    "question": "Vũ khí trang bị cho dân quân tự vệ chỉ có một nguồn duy nhất là tự chế tạo",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. Vũ khí trang bị cho DQTV chủ yếu do Nhà nước cấp phát, trang bị theo quy định của pháp luật, kết hợp nguồn tự tạo hợp pháp."
+  },
+  {
+    "id": "gdqp-42",
+    "subjectId": "gdqp",
+    "number": 42,
+    "type": "true_false",
+    "chapter": "Chương 2: Dân quân tự vệ & Dự bị động viên",
+    "question": "Một trong những quan điểm xây dựng lực lượng dự bị động viên là bảo đảm số lượng đủ, chất lượng cao, xây dựng toàn diện nhưng có trọng tâm, trọng điểm",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Đây là quan điểm 2.2.1 trong xây dựng lực lượng dự bị động viên."
+  },
+  {
+    "id": "gdqp-43",
+    "subjectId": "gdqp",
+    "number": 43,
+    "type": "true_false",
+    "chapter": "Chương 2: Dân quân tự vệ & Dự bị động viên",
+    "question": "Lực lượng dự bị động viên bao gồm những thanh niên vừa đủ 17 tuổi trở lên",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. Lực lượng dự bị động viên gồm quân nhân dự bị và phương tiện kỹ thuật, không phải mọi thanh niên vừa đủ 17 tuổi."
+  },
+  {
+    "id": "gdqp-44",
+    "subjectId": "gdqp",
+    "number": 44,
+    "type": "mcq",
+    "chapter": "Chương 3: Chủ quyền lãnh thổ & Biên giới quốc gia",
+    "question": "Lãnh thổ quốc gia Việt Nam bao gồm:",
+    "options": {
+      "A": "Vùng đất quốc gia, vùng biển quốc gia, vùng trời quốc gia",
+      "B": "Vùng đất, vùng biển, vùng trời quốc gia và lãnh thổ quốc gia đặc biệt",
+      "C": "Vùng đất quốc gia, vùng trời quốc gia, lãnh thổ quốc gia đặc biệt",
+      "D": "Vùng đất quốc gia, vùng lãnh hải quốc gia, vùng trời quốc gia"
+    },
+    "answer": "B",
+    "explanation": "Lãnh thổ quốc gia Việt Nam bao gồm: vùng đất, vùng biển, vùng trời quốc gia và lãnh thổ quốc gia đặc biệt."
+  },
+  {
+    "id": "gdqp-45",
+    "subjectId": "gdqp",
+    "number": 45,
+    "type": "mcq",
+    "chapter": "Chương 3: Chủ quyền lãnh thổ & Biên giới quốc gia",
+    "question": "Đường cơ sở là:",
+    "options": {
+      "A": "Đường gãy khúc nối liền các điểm được lựa chọn tại ngấn nước thủy triều thấp nhất dọc theo bờ biển và các đảo gần bờ",
+      "B": "Là đường gãy khúc nối liền các đảo gần bờ",
+      "C": "Là đường thẳng nối liền bờ biển khi thủy triều thấp nhất",
+      "D": "Là đường gãy khúc nối liền từ bờ biển ra tới các đảo gần bờ"
+    },
+    "answer": "A",
+    "explanation": "Đường cơ sở là đường gãy khúc nối liền các điểm được lựa chọn tại ngấn nước thủy triều thấp nhất dọc theo bờ biển và các đảo gần bờ."
+  },
+  {
+    "id": "gdqp-46",
+    "subjectId": "gdqp",
+    "number": 46,
+    "type": "mcq",
+    "chapter": "Chương 3: Chủ quyền lãnh thổ & Biên giới quốc gia",
+    "question": "Vùng nội thủy là:",
+    "options": {
+      "A": "Là vùng biển nằm phía ngoài đường cơ sở để tính chiều rộng lãnh hải",
+      "B": "Là vùng biển nằm phía trong của đường cơ sở để tính chiều rộng lãnh hải",
+      "C": "Là vùng biển nằm tiếp giáp phía ngoài của vùng lãnh hải",
+      "D": "Là vùng biển nằm trong vùng lãnh hải"
+    },
+    "answer": "B",
+    "explanation": "Nội thủy là vùng biển nằm ở phía trong đường cơ sở để tính chiều rộng lãnh hải, có chế độ pháp lý như đất liền."
+  },
+  {
+    "id": "gdqp-47",
+    "subjectId": "gdqp",
+    "number": 47,
+    "type": "mcq",
+    "chapter": "Chương 3: Chủ quyền lãnh thổ & Biên giới quốc gia",
+    "question": "Lãnh hải là:",
+    "options": {
+      "A": "Là vùng biển có chiều rộng 20 hải lý tính từ đường cơ sở, có chế độ pháp lý như đất liền",
+      "B": "Là vùng biển có chiều rộng 12 hải lý tính từ biên giới trên biển",
+      "C": "Là vùng biển có chiều rộng 12 hải lý tính từ đường cơ sở, có chế độ pháp lý như đất liền",
+      "D": "Là vùng biển có chiều rộng 24 hải lý tính từ đường cơ sở, có chế độ pháp lý như đất liền"
+    },
+    "answer": "C",
+    "explanation": "Lãnh hải là vùng biển có chiều rộng 12 hải lý tính từ đường cơ sở, có chế độ pháp lý như lãnh thổ đất liền."
+  },
+  {
+    "id": "gdqp-48",
+    "subjectId": "gdqp",
+    "number": 48,
+    "type": "mcq",
+    "chapter": "Chương 3: Chủ quyền lãnh thổ & Biên giới quốc gia",
+    "question": "Chiều rộng 01 hải lý qui đổi ra được bao nhiêu mét:",
+    "options": {
+      "A": "1.832",
+      "B": "1.852",
+      "C": "1.652",
+      "D": "1.642"
+    },
+    "answer": "B",
+    "explanation": "1 hải lý quốc tế quy đổi bằng 1.852 mét."
+  },
+  {
+    "id": "gdqp-49",
+    "subjectId": "gdqp",
+    "number": 49,
+    "type": "mcq",
+    "chapter": "Chương 3: Chủ quyền lãnh thổ & Biên giới quốc gia",
+    "question": "Chủ quyền quốc gia là quyền làm chủ về:",
+    "options": {
+      "A": "Mặt tư pháp của quốc gia đó",
+      "B": "Mặt kinh tế và ngoại giao của quốc gia đó.",
+      "C": "Mặt lập pháp, hành pháp, tư pháp của quốc gia đó.",
+      "D": "Mặt lập pháp cuả quốc gia đó."
+    },
+    "answer": "C",
+    "explanation": "Chủ quyền quốc gia là quyền làm chủ độc lập, toàn vẹn, đầy đủ về lập pháp, hành pháp và tư pháp trong phạm vi lãnh thổ."
+  },
+  {
+    "id": "gdqp-50",
+    "subjectId": "gdqp",
+    "number": 50,
+    "type": "mcq",
+    "chapter": "Chương 3: Chủ quyền lãnh thổ & Biên giới quốc gia",
+    "question": "Biên giới quốc gia của Nước Cộng hòa xã hội chủ nghĩa Việt Nam là:",
+    "options": {
+      "A": "Đường thẳng để xác định giới hạn lãnh thổ đất liền, các đảo, các quần đảo trong đó có quần đảo Hoàng Sa và quần đảo Trường Sa, vùng biển, lòng đất, vùng trời của nước ta",
+      "B": "Đường và mặt phẳng thẳng đứng theo đường đó để xác định giới hạn lãnh thổ đất liền, các đảo, các quần đảo trong đó có quần đảo Hoàng Sa và quần đảo Trường Sa, vùng biển, lòng đất, vùng trời của nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+      "C": "Đường và mặt phẳng thẳng đứng theo đường đó để xác định giới hạn lãnh thổ đất liền, vùng biển, lòng đất, vùng trời của nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+      "D": "Đường và mặt phẳng thẳng đứng theo đường đó để xác định giới hạn lãnh thổ đất liền, các đảo, các quần đảo trong đó có quần đảo Hoàng Sa và quần đảo Trường Sa, vùng biển, vùng trời của nước Cộng hòa xã hội chủ nghĩa Việt Nam"
+    },
+    "answer": "B",
+    "explanation": "Theo Luật Biên giới quốc gia 2003, biên giới quốc gia là đường và mặt phẳng thẳng đứng theo đường đó xác định giới hạn đất liền, các đảo, quần đảo (Hoàng Sa, Trường Sa), vùng biển, lòng đất, vùng trời."
+  },
+  {
+    "id": "gdqp-51",
+    "subjectId": "gdqp",
+    "number": 51,
+    "type": "true_false",
+    "chapter": "Chương 3: Chủ quyền lãnh thổ & Biên giới quốc gia",
+    "question": "Lãnh thổ quốc gia Việt Nam gồm vùng đất, vùng trời, vùng biển và lãnh thổ đặc biệt",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Lãnh thổ quốc gia Việt Nam gồm 4 bộ phận: vùng đất, vùng biển, vùng trời và lãnh thổ đặc biệt."
+  },
+  {
+    "id": "gdqp-52",
+    "subjectId": "gdqp",
+    "number": 52,
+    "type": "true_false",
+    "chapter": "Chương 3: Chủ quyền lãnh thổ & Biên giới quốc gia",
+    "question": "Lãnh hải là vùng biển có chiều rộng 20 hải lý tính từ đường cơ sở",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. Chiều rộng lãnh hải là 12 hải lý tính từ đường cơ sở, không phải 20 hải lý."
+  },
+  {
+    "id": "gdqp-53",
+    "subjectId": "gdqp",
+    "number": 53,
+    "type": "true_false",
+    "chapter": "Chương 3: Chủ quyền lãnh thổ & Biên giới quốc gia",
+    "question": "Một hải lý = 1.582 mét",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. 1 hải lý = 1.852 mét (không phải 1.582 mét)."
+  },
+  {
+    "id": "gdqp-54",
+    "subjectId": "gdqp",
+    "number": 54,
+    "type": "true_false",
+    "chapter": "Chương 3: Chủ quyền lãnh thổ & Biên giới quốc gia",
+    "question": "Biên giới quốc gia Việt Nam gồm biên giới trên đất liền, trên biển, trên không và trong lòng đất",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Biên giới quốc gia gồm 4 bộ phận: trên đất liền, trên biển, trên không và trong lòng đất."
+  },
+  {
+    "id": "gdqp-55",
+    "subjectId": "gdqp",
+    "number": 55,
+    "type": "true_false",
+    "chapter": "Chương 3: Chủ quyền lãnh thổ & Biên giới quốc gia",
+    "question": "Vùng nội thủy là vùng biển nằm trong đường cơ sở trở vào",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Nội thủy nằm ở phía trong đường cơ sở trở vào đất liền."
+  },
+  {
+    "id": "gdqp-56",
+    "subjectId": "gdqp",
+    "number": 56,
+    "type": "true_false",
+    "chapter": "Chương 3: Chủ quyền lãnh thổ & Biên giới quốc gia",
+    "question": "Khu vực biên giới quốc gia trên đất liền gồm toàn bộ địa giới các tỉnh sát biên giới",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. Khu vực biên giới trên đất liền chỉ gồm xã, phường, thị trấn có một phần địa giới trùng với biên giới quốc gia, không phải toàn bộ các tỉnh."
+  },
+  {
+    "id": "gdqp-57",
+    "subjectId": "gdqp",
+    "number": 57,
+    "type": "true_false",
+    "chapter": "Chương 3: Chủ quyền lãnh thổ & Biên giới quốc gia",
+    "question": "Khu vực biên giới quốc gia trên biển được tính từ biên giới quốc gia trên biển vào hết địa giới hành chính xã, phường, thị trấn giáp biển, đảo và quần đảo",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Khu vực biên giới trên biển tính từ biên giới quốc gia trên biển vào hết địa giới hành chính xã, phường, thị trấn giáp biển, đảo và quần đảo."
+  },
+  {
+    "id": "gdqp-58",
+    "subjectId": "gdqp",
+    "number": 58,
+    "type": "true_false",
+    "chapter": "Chương 3: Chủ quyền lãnh thổ & Biên giới quốc gia",
+    "question": "Biên giới quốc gia trên biển của Việt Nam là ranh giới phía ngoài lãnh hải",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Ranh giới phía ngoài của lãnh hải chính là biên giới quốc gia trên biển."
+  },
+  {
+    "id": "gdqp-59",
+    "subjectId": "gdqp",
+    "number": 59,
+    "type": "true_false",
+    "chapter": "Chương 3: Chủ quyền lãnh thổ & Biên giới quốc gia",
+    "question": "Biên giới quốc gia trên biển của Việt Nam là đường cơ sở để tính chiều rộng lãnh hải",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. Đường cơ sở chỉ dùng để tính chiều rộng lãnh hải; biên giới quốc gia trên biển là ranh giới phía ngoài lãnh hải."
+  },
+  {
+    "id": "gdqp-60",
+    "subjectId": "gdqp",
+    "number": 60,
+    "type": "true_false",
+    "chapter": "Chương 3: Chủ quyền lãnh thổ & Biên giới quốc gia",
+    "question": "Thềm lục địa nước ta là vùng đất và lòng đất đáy biển kéo dài tự nhiên từ lãnh thổ đất liền ra đến bờ ngoài của rìa lục địa, giới hạn là 200 hải lý tính từ đường cơ sở",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Theo Công ước Luật Biển 1982 và Luật Biển Việt Nam, thềm lục địa kéo dài tự nhiên ra bờ ngoài rìa lục địa hoặc giới hạn 200 hải lý tính từ đường cơ sở."
+  },
+  {
+    "id": "gdqp-61",
+    "subjectId": "gdqp",
+    "number": 61,
+    "type": "mcq",
+    "chapter": "Chương 4: Vấn đề dân tộc & Tôn giáo",
+    "question": "Nội dung chống phá về tôn giáo, dân tộc của chiến lược “diễn biến hòa bình” của các thế lực thù địch là:",
+    "options": {
+      "A": "Khai thác mâu thuẫn giữa các dân tộc để kích động, mua chuộc, xúi dục.",
+      "B": "Triệt để lợi dụng chính sách tự do tín ngưỡng để truyền bá tư tưởng phản động.",
+      "C": "Tạo dựng lực lượng đối trọng với Nhà nước; nhen nhóm, cài cắm lực lượng và xây dựng tổ chức phản động.",
+      "D": "Cả A,B,C."
+    },
+    "answer": "D",
+    "explanation": "Cả ba thủ đoạn A, B, C đều là nội dung chống phá về dân tộc, tôn giáo của các thế lực thù địch."
+  },
+  {
+    "id": "gdqp-62",
+    "subjectId": "gdqp",
+    "number": 62,
+    "type": "mcq",
+    "chapter": "Chương 4: Vấn đề dân tộc & Tôn giáo",
+    "question": "Quan điểm nhất quán của Đảng ta trong công tác dân tộc là:",
+    "options": {
+      "A": "Thực hiện tương trợ giữa các dân tộc, tạo mọi điều để các dân tộc phát triển",
+      "B": "Thực hiện chính sách giúp các dân tộc phát triển của cộng đồng các dân tộc",
+      "C": "Thực hiện xây dựng các công trình ở các vùng đồng bào dân tộc.",
+      "D": "Thực hiện chính sách bình đẳng, đoàn kết, tương trợ giữa các dân tộc"
+    },
+    "answer": "D",
+    "explanation": "Quan điểm nhất quán của Đảng ta là thực hiện chính sách bình đẳng, đoàn kết, tương trợ giữa các dân tộc."
+  },
+  {
+    "id": "gdqp-63",
+    "subjectId": "gdqp",
+    "number": 63,
+    "type": "mcq",
+    "chapter": "Chương 4: Vấn đề dân tộc & Tôn giáo",
+    "question": "Biểu hiện của thủ đoạn lợi dụng vấn đề dân tộc, tôn giáo để chống phá:",
+    "options": {
+      "A": "Kích động tư tưởng dân tộc hẹp hòi, cực đoan, li khai, chia rẽ lương, giáo và giữa các tôn giáo hòng làm suy yếu khối đại đoàn kết toàn dân tộc.",
+      "B": "Kích động đồng bào li khai hòng làm suy yếu khối đại đoàn kết toàn dân tộc.",
+      "C": "Kích động tư tưởng hẹp hòi, cực đoan, hòng làm suy yếu khối đại đoàn kết",
+      "D": "Kích động tư tưởng chống đối hòng làm suy yếu khối đại đoàn kết toàn dân tộc."
+    },
+    "answer": "A",
+    "explanation": "Đáp án A nêu đầy đủ nhất biểu hiện thủ đoạn lợi dụng dân tộc, tôn giáo nhằm chia rẽ, làm suy yếu khối đại đoàn kết toàn dân tộc."
+  },
+  {
+    "id": "gdqp-64",
+    "subjectId": "gdqp",
+    "number": 64,
+    "type": "mcq",
+    "chapter": "Chương 4: Vấn đề dân tộc & Tôn giáo",
+    "question": "Một trong những giải pháp đấu tranh phòng chống địch lợi dụng vấn đề dân tộc, tôn giáo chống phá cách mạng Việt Nam là:",
+    "options": {
+      "A": "Bẻ gãy âm mưu đàn áp đồng bào dân tộc và tôn giáo của các thế lực thù địch",
+      "B": "Tuyên truyền, quán triệt quan điểm, chính sách dân tộc của Đảng và Nhà nước",
+      "C": "Ra sức giúp đồng bào dân tộc, tôn giáo xây dựng bản làng, cơ sở thờ tự",
+      "D": "Đập tan âm mưu phá hoại các cơ sở kinh tế của đồng bào dân tộc, tôn giáo"
+    },
+    "answer": "B",
+    "explanation": "Giải pháp hàng đầu là ra sức tuyên truyền, quán triệt quan điểm, chính sách dân tộc, tôn giáo của Đảng và Nhà nước."
+  },
+  {
+    "id": "gdqp-65",
+    "subjectId": "gdqp",
+    "number": 65,
+    "type": "true_false",
+    "chapter": "Chương 4: Vấn đề dân tộc & Tôn giáo",
+    "question": "Vấn đề dân tộc còn tồn tại lâu dài",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Vấn đề dân tộc là vấn đề chiến lược cơ bản, lâu dài."
+  },
+  {
+    "id": "gdqp-66",
+    "subjectId": "gdqp",
+    "number": 66,
+    "type": "true_false",
+    "chapter": "Chương 4: Vấn đề dân tộc & Tôn giáo",
+    "question": "Các dân tộc thiểu số ở Việt Nam cư trú phân bố đều ở các tỉnh, thành phố",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. Các dân tộc thiểu số ở Việt Nam cư trú phân tán và xen kẽ, chủ yếu ở miền núi, biên giới, hải đảo."
+  },
+  {
+    "id": "gdqp-67",
+    "subjectId": "gdqp",
+    "number": 67,
+    "type": "true_false",
+    "chapter": "Chương 4: Vấn đề dân tộc & Tôn giáo",
+    "question": "Các dân tộc Việt Nam có truyền thống đoàn kết gắn bó xây dựng quốc gia",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Truyền thống đoàn kết gắn bó dựng nước và giữ nước là đặc điểm nổi bật của các dân tộc Việt Nam."
+  },
+  {
+    "id": "gdqp-68",
+    "subjectId": "gdqp",
+    "number": 68,
+    "type": "true_false",
+    "chapter": "Chương 4: Vấn đề dân tộc & Tôn giáo",
+    "question": "Các dân tộc Việt Nam có qui mô dân số và trình độ phát triển đồng đều",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. Các dân tộc ở Việt Nam có quy mô dân số và trình độ phát triển không đều."
+  },
+  {
+    "id": "gdqp-69",
+    "subjectId": "gdqp",
+    "number": 69,
+    "type": "true_false",
+    "chapter": "Chương 4: Vấn đề dân tộc & Tôn giáo",
+    "question": "Mỗi dân tộc ở Việt Nam đều có sắc thái văn hóa riêng",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Mỗi dân tộc có bản sắc văn hóa riêng, tạo nên sự thống nhất trong đa dạng của văn hóa Việt Nam."
+  },
+  {
+    "id": "gdqp-70",
+    "subjectId": "gdqp",
+    "number": 70,
+    "type": "true_false",
+    "chapter": "Chương 4: Vấn đề dân tộc & Tôn giáo",
+    "question": "Tôn giáo có tính lịch sử, tính quần chúng, tính chính trị",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Tôn giáo mang 3 tính chất: tính lịch sử, tính quần chúng và tính chính trị."
+  },
+  {
+    "id": "gdqp-71",
+    "subjectId": "gdqp",
+    "number": 71,
+    "type": "true_false",
+    "chapter": "Chương 4: Vấn đề dân tộc & Tôn giáo",
+    "question": "Giải quyết vấn đề tôn giáo không gắn với cải tạo xã hội cũ, xây dựng xã hội mới",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. Giải quyết vấn đề tôn giáo PHẢI gắn liền với quá trình cải tạo xã hội cũ, xây dựng xã hội mới XHCN."
+  },
+  {
+    "id": "gdqp-72",
+    "subjectId": "gdqp",
+    "number": 72,
+    "type": "true_false",
+    "chapter": "Chương 4: Vấn đề dân tộc & Tôn giáo",
+    "question": "Tôn giáo ở nước ta còn phức tạp, tiềm ẩn những nhân tố gây mất ổn định",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Tình hình tôn giáo ở nước ta vẫn còn những diễn biến phức tạp, tiềm ẩn nhân tố gây mất ổn định."
+  },
+  {
+    "id": "gdqp-73",
+    "subjectId": "gdqp",
+    "number": 73,
+    "type": "true_false",
+    "chapter": "Chương 4: Vấn đề dân tộc & Tôn giáo",
+    "question": "Kẻ địch lợi dụng những vấn đề dân tộc, tôn giáo kích động tư tưởng dân tộc hẹp hòi, cực đoan, ly khai, chia rẽ lương, giáo",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Đây là thủ đoạn phổ biến của các thế lực thù địch lợi dụng vấn đề dân tộc, tôn giáo."
+  },
+  {
+    "id": "gdqp-74",
+    "subjectId": "gdqp",
+    "number": 74,
+    "type": "true_false",
+    "chapter": "Chương 4: Vấn đề dân tộc & Tôn giáo",
+    "question": "Một trong những giải pháp chống địch lợi dụng vấn đề dân tộc, tôn giáo là tăng cường xây dựng khối đại đoàn kết toàn dân tộc",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Củng cố, tăng cường khối đại đoàn kết toàn dân tộc là giải pháp cơ bản, cốt lõi."
+  },
+  {
+    "id": "gdqp-75",
+    "subjectId": "gdqp",
+    "number": 75,
+    "type": "mcq",
+    "chapter": "Chương 5: Phòng chống tội phạm & Tệ nạn xã hội",
+    "question": "Trách nhiệm của học sinh trong đấu tranh phòng ngừa tội phạm là:",
+    "options": {
+      "A": "Không ngừng học tập nâng cao kiến thức, ý thức pháp luật. Chấp hành nghiêm chỉnh nội qui, qui định của trường trong lĩnh vực học tập, sinh hoạt tập thể.",
+      "B": "Tham gia các hoạt động phòng ngừa tội phạm và tham gia các tổ chức thanh niên xung kích tuần tra, kiểm soát bảo vệ an toàn xã hội trong khu vực trường, lớp.",
+      "C": "Nhiệm vụ là học tập nâng cao kiến thức chuyên môn, còn đấu tranh phòng ngừa tội phạm là trách nhiệm của công an",
+      "D": "A và B"
+    },
+    "answer": "D",
+    "explanation": "Học sinh cần vừa nâng cao ý thức pháp luật, chấp hành nội quy (A) vừa tích cực tham gia các hoạt động phòng ngừa tội phạm tại trường, lớp (B)."
+  },
+  {
+    "id": "gdqp-76",
+    "subjectId": "gdqp",
+    "number": 76,
+    "type": "mcq",
+    "chapter": "Chương 5: Phòng chống tội phạm & Tệ nạn xã hội",
+    "question": "Mục đích công tác phòng chống tệ nạn xã hội là:",
+    "options": {
+      "A": "Ngăn ngừa chặn đứng không để cho TNXH phát sinh, phát triển, lan rộng",
+      "B": "Từng bước xóa bỏ dần những nguyên nhân điều kiện của TNXH, góp phần xây dựng đời sống văn hóa lành mạnh, bảo vệ thuần phong mỹ tục của dân tộc",
+      "C": "Phát hiện, đấu tranh, xử lí nghiêm minh những hành vi hoạt động TNXH góp phần giữ gìn an ninh quốc gia và trật tự an toàn xã hội.",
+      "D": "Tất cả đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Mục đích công tác phòng chống tệ nạn xã hội bao gồm đầy đủ cả 3 nội dung A, B, C."
+  },
+  {
+    "id": "gdqp-77",
+    "subjectId": "gdqp",
+    "number": 77,
+    "type": "true_false",
+    "chapter": "Chương 5: Phòng chống tội phạm & Tệ nạn xã hội",
+    "question": "Một trong những trách nhiệm của học sinh là tự giác chấp hành các qui định về bảo đảm an ninh trật tự của nhà trường và địa phương",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Tự giác chấp hành quy định bảo đảm an ninh trật tự là trách nhiệm thiết thực của học sinh."
+  },
+  {
+    "id": "gdqp-78",
+    "subjectId": "gdqp",
+    "number": 78,
+    "type": "true_false",
+    "chapter": "Chương 5: Phòng chống tội phạm & Tệ nạn xã hội",
+    "question": "Phòng ngừa tội phạm thể hiện bản chất nhân đạo của chế độ xã hội mới",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Phòng ngừa không để tội phạm xảy ra thể hiện tính nhân văn, nhân đạo sâu sắc của chế độ XHCN."
+  },
+  {
+    "id": "gdqp-79",
+    "subjectId": "gdqp",
+    "number": 79,
+    "type": "true_false",
+    "chapter": "Chương 5: Phòng chống tội phạm & Tệ nạn xã hội",
+    "question": "Phòng ngừa tội phạm không để người dân bị xử lý trước pháp luật",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Phòng ngừa tốt giúp ngăn chặn hành vi phạm tội từ sớm, không để người dân vi phạm và bị xử lý trước pháp luật."
+  },
+  {
+    "id": "gdqp-80",
+    "subjectId": "gdqp",
+    "number": 80,
+    "type": "true_false",
+    "chapter": "Chương 5: Phòng chống tội phạm & Tệ nạn xã hội",
+    "question": "Phòng ngừa tội phạm không mang ý nghĩa kinh tế",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. Phòng ngừa tội phạm mang ý nghĩa kinh tế to lớn vì giảm thiểu thiệt hại do tội phạm gây ra và chi phí điều tra, xét xử, cải tạo."
+  },
+  {
+    "id": "gdqp-81",
+    "subjectId": "gdqp",
+    "number": 81,
+    "type": "true_false",
+    "chapter": "Chương 5: Phòng chống tội phạm & Tệ nạn xã hội",
+    "question": "Mục đích của công tác phòng ngừa tội phạm là khắc phục, thủ tiêu các nguyên nhân, điều kiện của tình trạng phạm tội",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Phòng ngừa tội phạm nhằm khắc phục, từng bước thủ tiêu các nguyên nhân và điều kiện làm phát sinh tội phạm."
+  },
+  {
+    "id": "gdqp-82",
+    "subjectId": "gdqp",
+    "number": 82,
+    "type": "true_false",
+    "chapter": "Chương 5: Phòng chống tội phạm & Tệ nạn xã hội",
+    "question": "Chủ thể hoạt động phòng chống tội phạm là các tổ chức Đảng",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. Chủ thể phòng chống tội phạm gồm toàn bộ hệ thống chính trị (Quốc hội, Chính phủ, cơ quan bảo vệ pháp luật, tổ chức xã hội và mọi công dân), không chỉ riêng tổ chức Đảng."
+  },
+  {
+    "id": "gdqp-83",
+    "subjectId": "gdqp",
+    "number": 83,
+    "type": "true_false",
+    "chapter": "Chương 5: Phòng chống tội phạm & Tệ nạn xã hội",
+    "question": "Một trong những chủ thể phòng chống tội phạm là các cơ quan bảo vệ pháp luật",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Các cơ quan bảo vệ pháp luật (Công an, Viện kiểm sát, Tòa án) là chủ thể nòng cốt."
+  },
+  {
+    "id": "gdqp-84",
+    "subjectId": "gdqp",
+    "number": 84,
+    "type": "true_false",
+    "chapter": "Chương 5: Phòng chống tội phạm & Tệ nạn xã hội",
+    "question": "Công dân không phải là chủ thể hoạt động phòng chống tội phạm",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. Mọi công dân đều là chủ thể quan trọng trong hoạt động phòng chống tội phạm."
+  },
+  {
+    "id": "gdqp-85",
+    "subjectId": "gdqp",
+    "number": 85,
+    "type": "true_false",
+    "chapter": "Chương 5: Phòng chống tội phạm & Tệ nạn xã hội",
+    "question": "Tệ nạn xã hội có tính lây lan nhanh",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Tệ nạn xã hội có tính lây lan nhanh nếu không được ngăn chặn kịp thời."
+  },
+  {
+    "id": "gdqp-86",
+    "subjectId": "gdqp",
+    "number": 86,
+    "type": "true_false",
+    "chapter": "Chương 5: Phòng chống tội phạm & Tệ nạn xã hội",
+    "question": "Tệ nạn xã hội thường không quan hệ chặt chẽ với tội phạm hình sự",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. Tệ nạn xã hội thường có mối quan hệ chặt chẽ và chuyển hóa lẫn nhau với tội phạm hình sự."
+  },
+  {
+    "id": "gdqp-87",
+    "subjectId": "gdqp",
+    "number": 87,
+    "type": "true_false",
+    "chapter": "Chương 5: Phòng chống tội phạm & Tệ nạn xã hội",
+    "question": "Công tác phòng chống tệ nạn xã hội là trách nhiệm của nhà nước cùng các ngành, các cấp, các đoàn thể, tổ chức xã hội và mọi công dân",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Phòng chống tệ nạn xã hội là trách nhiệm của Nhà nước, các cấp, các ngành, đoàn thể và mọi công dân."
+  },
+  {
+    "id": "gdqp-88",
+    "subjectId": "gdqp",
+    "number": 88,
+    "type": "mcq",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Khi đầu đạn ra khỏi nòng súng AK bao nhiêu mét thì dần tách ra khỏi đường phóng",
+    "options": {
+      "A": "45",
+      "B": "50",
+      "C": "55",
+      "D": "60"
+    },
+    "answer": "B",
+    "explanation": "Đối với súng tiểu liên AK, ở cự ly 50m đầu đạn dần tách ra khỏi đường phóng."
+  },
+  {
+    "id": "gdqp-89",
+    "subjectId": "gdqp",
+    "number": 89,
+    "type": "mcq",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Tư thế, động tác nằm chuẩn bị bắn gồm có mấy cử động:",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5"
+    },
+    "answer": "B",
+    "explanation": "Động tác nằm chuẩn bị bắn gồm 3 cử động (Cử động 1, 2, 3 theo mục 2.2.1 Giáo trình)."
+  },
+  {
+    "id": "gdqp-90",
+    "subjectId": "gdqp",
+    "number": 90,
+    "type": "mcq",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Khi giương súng phải đạt 4 yếu tố là:",
+    "options": {
+      "A": "Bằng, chắc, đều, bền",
+      "B": "Bằng, chắc, đều, ghì",
+      "C": "Bằng, chắc, mạnh, bền",
+      "D": "Bằng, kéo, đều, bền"
+    },
+    "answer": "A",
+    "explanation": "4 yếu tố khi giương súng gồm: Bằng, chắc, đều, bền."
+  },
+  {
+    "id": "gdqp-91",
+    "subjectId": "gdqp",
+    "number": 91,
+    "type": "mcq",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Khi bóp cò súng tiểu liên AK dùng cuối đốt thứ nhất đầu đốt thứ 2 ngón tay nào:",
+    "options": {
+      "A": "Ngón trỏ",
+      "B": "Ngón cái",
+      "C": "Ngón đeo nhẫn",
+      "D": "Ngón giữa"
+    },
+    "answer": "A",
+    "explanation": "Khi bóp cò súng AK, đặt cuối đốt thứ nhất đầu đốt thứ 2 của ngón trỏ tay phải vào tay cò."
+  },
+  {
+    "id": "gdqp-92",
+    "subjectId": "gdqp",
+    "number": 92,
+    "type": "mcq",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Khi ngắm bắn nếu đầu ngắm thấp hơn khe ngắm, đường đạn sẽ:",
+    "options": {
+      "A": "Ăn xuống",
+      "B": "Ăn lên",
+      "C": "Trúng mục tiêu",
+      "D": "lệch trái"
+    },
+    "answer": "A",
+    "explanation": "Đầu ngắm thấp hơn khe ngắm thì điểm chạm trên mục tiêu thấp hơn (đường đạn ăn xuống)."
+  },
+  {
+    "id": "gdqp-93",
+    "subjectId": "gdqp",
+    "number": 93,
+    "type": "mcq",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Khi ngắm bắn nếu đầu ngắm cao hơn khe ngắm, đường đạn sẽ:",
+    "options": {
+      "A": "Ăn xuống",
+      "B": "Ăn lên",
+      "C": "Trúng mục tiêu",
+      "D": "lệch trái"
+    },
+    "answer": "B",
+    "explanation": "Đầu ngắm cao hơn khe ngắm thì điểm chạm trên mục tiêu cao hơn (đường đạn ăn lên)."
+  },
+  {
+    "id": "gdqp-94",
+    "subjectId": "gdqp",
+    "number": 94,
+    "type": "mcq",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Khi ngắm bắn nếu đầu ngắm cao hơn khe ngắm và lệch phải, đường đạn:",
+    "options": {
+      "A": "Ăn xuống",
+      "B": "Ăn lên và lệch phải",
+      "C": "Trúng mục tiêu",
+      "D": "lệch phải"
+    },
+    "answer": "B",
+    "explanation": "Đầu ngắm cao hơn khe ngắm và lệch phải thì đường đạn ăn lên và lệch phải."
+  },
+  {
+    "id": "gdqp-95",
+    "subjectId": "gdqp",
+    "number": 95,
+    "type": "mcq",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Khi ngắm bắn nếu đầu ngắm thấp hơn khe ngắm và lệch phải, đường đạn:",
+    "options": {
+      "A": "Ăn xuống, lệch phải",
+      "B": "Ăn lên, lệch phải",
+      "C": "Trúng mục tiêu",
+      "D": "lệch phải"
+    },
+    "answer": "A",
+    "explanation": "Đầu ngắm thấp hơn khe ngắm và lệch phải thì đường đạn ăn xuống và lệch phải."
+  },
+  {
+    "id": "gdqp-96",
+    "subjectId": "gdqp",
+    "number": 96,
+    "type": "mcq",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Khi ngắm bắn nếu đầu ngắm cao hơn khe ngắm và lệch trái, đường đạn:",
+    "options": {
+      "A": "Ăn xuống",
+      "B": "Ăn lên, lệch phải",
+      "C": "Ăn lên, lệch trái",
+      "D": "Ăn xuống,lệch phải"
+    },
+    "answer": "C",
+    "explanation": "Đầu ngắm cao hơn khe ngắm và lệch trái thì đường đạn ăn lên và lệch trái."
+  },
+  {
+    "id": "gdqp-97",
+    "subjectId": "gdqp",
+    "number": 97,
+    "type": "mcq",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Khi ngắm bắn nếu đầu ngắm thấp hơn khe ngắm và lệch trái, đường đạn:",
+    "options": {
+      "A": "Ăn xuống, lệch",
+      "B": "Ăn lên, lệch phải",
+      "C": "Trúng mục tiêu",
+      "D": "Ăn xuống, lệch trái"
+    },
+    "answer": "D",
+    "explanation": "Đầu ngắm thấp hơn khe ngắm và lệch trái thì đường đạn ăn xuống và lệch trái."
+  },
+  {
+    "id": "gdqp-98",
+    "subjectId": "gdqp",
+    "number": 98,
+    "type": "mcq",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Khi bắn súng nếu gió thổi dọc ngược theo hướng bắn thì đầu đạn sẽ:",
+    "options": {
+      "A": "Ăn lên",
+      "B": "Ăn xuống",
+      "C": "Không thay đổi",
+      "D": "Lệch sang phải"
+    },
+    "answer": "B",
+    "explanation": "Gió thổi dọc ngược chiều hướng bắn làm cản đầu đạn khiến đạn bay thấp và gần hơn (ăn xuống)."
+  },
+  {
+    "id": "gdqp-99",
+    "subjectId": "gdqp",
+    "number": 99,
+    "type": "mcq",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Khi bắn súng nếu mặt súng nghiêng sang phải thì đầu đạn sẽ:",
+    "options": {
+      "A": "Ăn lên",
+      "B": "Lệch phải và thấp",
+      "C": "Không thay đổi",
+      "D": "Lệch sang trái"
+    },
+    "answer": "B",
+    "explanation": "Mặt súng nghiêng về bên nào thì đạn lệch về bên đó và thấp xuống -> nghiêng phải thì lệch phải và thấp."
+  },
+  {
+    "id": "gdqp-100",
+    "subjectId": "gdqp",
+    "number": 100,
+    "type": "mcq",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Khi bắn súng nếu mặt súng nghiêng sang trái thì đầu đạn sẽ:",
+    "options": {
+      "A": "Ăn lên",
+      "B": "Lệch phải và thấp",
+      "C": "Không thay đổi",
+      "D": "Lệch trái và thấp"
+    },
+    "answer": "D",
+    "explanation": "Mặt súng nghiêng sang trái thì đầu đạn lệch trái và thấp."
+  },
+  {
+    "id": "gdqp-101",
+    "subjectId": "gdqp",
+    "number": 101,
+    "type": "mcq",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Khi bắn súng AK vào bia số 4, cự ly 100m; nếu lấy thước ngắm 3 thì điểm ngắm trên mục tiêu chỗ nào:",
+    "options": {
+      "A": "Chính giữa",
+      "B": "Mép dưới",
+      "C": "Chính giữa mép dưới",
+      "D": "Ngang vai"
+    },
+    "answer": "C",
+    "explanation": "Bắn bia số 4 cự ly 100m, chọn thước ngắm 3 thì điểm ngắm là chính giữa mép dưới mục tiêu."
+  },
+  {
+    "id": "gdqp-102",
+    "subjectId": "gdqp",
+    "number": 102,
+    "type": "mcq",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Khi bắn súng nếu đang bóp cò ta thấy đường ngắm bị sai lệch thì:",
+    "options": {
+      "A": "Tiếp tục bóp cò",
+      "B": "Giữ nguyên áp lực tay cò, lấy lại đường ngắm rồi tiếp tục bóp cò",
+      "C": "Thả tay cò",
+      "D": "Thả tay cò, lấy lại đường ngắm rồi tiếp tục bóp cò"
+    },
+    "answer": "B",
+    "explanation": "Nếu đang bóp cò thấy đường ngắm sai lệch, phải giữ nguyên áp lực tay cò (không thả cũng không tăng), lấy lại đường ngắm đúng rồi tiếp tục bóp cò."
+  },
+  {
+    "id": "gdqp-103",
+    "subjectId": "gdqp",
+    "number": 103,
+    "type": "mcq",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Khi nằm bắn súng không có bệ tì thì tay trái nắm chỗ nào trên súng:",
+    "options": {
+      "A": "Nắm ốp lót tay hoặc hộp tiếp đạn",
+      "B": "Nắm báng súng",
+      "C": "Nắm tay cầm",
+      "D": "Cả A, B, C"
+    },
+    "answer": "A",
+    "explanation": "Khi nằm bắn không tì, tay trái ngửa nắm ốp lót tay dưới hoặc nắm hộp tiếp đạn."
+  },
+  {
+    "id": "gdqp-104",
+    "subjectId": "gdqp",
+    "number": 104,
+    "type": "mcq",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Khi nằm bắn súng không có bệ tì, tay phải nắm chỗ nào trên súng:",
+    "options": {
+      "A": "Nắm ốp lót tay hoặc hộp tiếp đạn",
+      "B": "Nắm báng súng",
+      "C": "Nắm tay cầm",
+      "D": "Cả A, B, C"
+    },
+    "answer": "C",
+    "explanation": "Khi nằm bắn, tay phải nắm tay cầm, ngón trỏ đặt vào tay cò."
+  },
+  {
+    "id": "gdqp-105",
+    "subjectId": "gdqp",
+    "number": 105,
+    "type": "mcq",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Khi tập bắn mục tiêu cố định ban ngày bắng súng AK, mục tiêu bia số 4 có đặc điểm:",
+    "options": {
+      "A": "Mục tiêu cố định, quan sát và ngắm bắn tốt",
+      "B": "Khu vực vòng 9,10 nằm ở đầu mục tiêu có diện tích nhỏ, xác suất không cao",
+      "C": "Mục tiêu luôn thay đổi, khó quan sát",
+      "D": "Cả A, B, C"
+    },
+    "answer": "A",
+    "explanation": "Mục tiêu bia số 4 là mục tiêu cố định ban ngày, cự ly gần nên quan sát và ngắm bắn tốt."
+  },
+  {
+    "id": "gdqp-106",
+    "subjectId": "gdqp",
+    "number": 106,
+    "type": "mcq",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Khi tập bắn mục tiêu cố định ban ngày bắng súng tiểu liên AK vào mục tiêu bia số 4, người bắn có đặc điểm là:",
+    "options": {
+      "A": "Thời gian bắn không hạn chế, có điều kiện chuẩn bị và thực hành bắn",
+      "B": "Bắn có bệ tì nên chủ quan",
+      "C": "Là bài bắn đầu tiên nên tâm lý sợ tiếng nổ, lo lắng thành tích",
+      "D": "Cả A, B, C"
+    },
+    "answer": "D",
+    "explanation": "Cả 3 đặc điểm A, B, C đều đúng với người tập bắn bài 1 vào bia số 4."
+  },
+  {
+    "id": "gdqp-107",
+    "subjectId": "gdqp",
+    "number": 107,
+    "type": "mcq",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Khi bắn súng tiểu liên AK, nếu ngắm sai so với điểm ngắm 05 cm thì điểm chạm sai so với điểm định bắn trúng là:",
+    "options": {
+      "A": "03 cm",
+      "B": "05 cm",
+      "C": "07 cm",
+      "D": "10 cm"
+    },
+    "answer": "B",
+    "explanation": "Nguyên tắc: ngắm sai điểm ngắm bao nhiêu thì điểm chạm sai lệch bấy nhiêu -> sai 5 cm thì điểm chạm sai 5 cm."
+  },
+  {
+    "id": "gdqp-108",
+    "subjectId": "gdqp",
+    "number": 108,
+    "type": "mcq",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Đang ở tư thế nằm chuẩn bị bắn, để thực hành bắn trúng mục tiêu, người bắn phải thực hiện động tác:",
+    "options": {
+      "A": "Giương súng",
+      "B": "Ngắm",
+      "C": "Bóp cò",
+      "D": "Cả A, B, C"
+    },
+    "answer": "D",
+    "explanation": "Để thực hành bắn trúng mục tiêu từ tư thế nằm chuẩn bị bắn, người bắn thực hiện đủ 3 động tác: Giương súng, ngắm, bóp cò."
+  },
+  {
+    "id": "gdqp-109",
+    "subjectId": "gdqp",
+    "number": 109,
+    "type": "true_false",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Ngắm là dóng súng vào mục tiêu, lấy góc bắn và hướng bắn để đưa quĩ đạo dường đạn vào điểm định bắn",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Đây là khái niệm chính xác về ngắm bắn trong giáo trình."
+  },
+  {
+    "id": "gdqp-110",
+    "subjectId": "gdqp",
+    "number": 110,
+    "type": "true_false",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Đường ngắm cơ bản là đường thẳng từ mắt người ngắm đến đỉnh đầu ngắm",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. Thiếu yếu tố 'đi qua chính giữa mép trên khe ngắm'."
+  },
+  {
+    "id": "gdqp-111",
+    "subjectId": "gdqp",
+    "number": 111,
+    "type": "true_false",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Đường ngắm cơ bản là đường thẳng từ mắt người ngắm đi qua chính giữa mép trên khe ngắm đến điểm chính giữa mép trên đầu ngắm",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Đường ngắm cơ bản là đường thẳng từ mắt người ngắm đi qua chính giữa mép trên khe ngắm đến chính giữa đỉnh đầu ngắm."
+  },
+  {
+    "id": "gdqp-112",
+    "subjectId": "gdqp",
+    "number": 112,
+    "type": "true_false",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Đường ngắm đúng là đường ngắm cơ bản được dóng vào điểm ngắm đã xác định với điều kiện mặt súng phải thăng bằng",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Đường ngắm đúng là đường ngắm cơ bản được dóng vào điểm định ngắm trên mục tiêu với mặt súng thăng bằng."
+  },
+  {
+    "id": "gdqp-113",
+    "subjectId": "gdqp",
+    "number": 113,
+    "type": "true_false",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Khi bắn nếu gió thổi dọc theo hướng bắn thì đầu đạn sẽ ăn thấp xuống",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. Gió thổi dọc xuôi theo hướng bắn làm đầu đạn bay cao và xa hơn (ăn cao lên); gió ngược chiều mới ăn thấp xuống."
+  },
+  {
+    "id": "gdqp-114",
+    "subjectId": "gdqp",
+    "number": 114,
+    "type": "true_false",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Kết quả ngắm chụm đạt Giỏi khi 3 dấu chấm nằm trong vòng tròn đường kính 05 mm",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. Trong tập ngắm chụm, đạt loại Giỏi khi 3 điểm ngắm lọt vào vòng tròn đường kính 2 mm (5 mm là loại Khá)."
+  },
+  {
+    "id": "gdqp-115",
+    "subjectId": "gdqp",
+    "number": 115,
+    "type": "true_false",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Khi bắn bia số 4 ở cự ly 100 m, thước ngắm 3, điểm ngắm chính giữa mép dưới mục tiêu",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "A",
+    "explanation": "Đúng. Thước ngắm 3 cự ly 100m đường đạn cao hơn điểm ngắm khoảng 25–28 cm nên ngắm chính giữa mép dưới mục tiêu sẽ trúng vòng 10."
+  },
+  {
+    "id": "gdqp-116",
+    "subjectId": "gdqp",
+    "number": 116,
+    "type": "true_false",
+    "chapter": "Chương 6: Kỹ thuật bắn súng tiểu liên AK",
+    "question": "Khi bóp cò dùng cuối đốt thứ nhất đầu đốt thứ 2 của ngón giữa để bóp cò",
+    "options": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "answer": "B",
+    "explanation": "Sai. Dùng cuối đốt thứ nhất đầu đốt thứ 2 của ngón TRỎ (không phải ngón giữa) để bóp cò."
+  },
+  {
+    "id": "gdqp-117",
+    "subjectId": "gdqp",
+    "number": 117,
+    "type": "mcq",
+    "chapter": "Chương 7: Cấp cứu ban đầu vết thương",
+    "question": "Nguyên tắc cầm máu tạm thời:",
+    "options": {
+      "A": "Phải khẩn trương, nhanh chóng làm ngừng chảy máu",
+      "B": "Phải sử lý đúng chỉ định theo tính chất của vết thương",
+      "C": "Phải đúng quy trình kỹ thuật",
+      "D": "Tất cả đều đúng"
+    },
+    "answer": "D",
+    "explanation": "Nguyên tắc cầm máu tạm thời gồm cả 3 yêu cầu: khẩn trương làm ngừng chảy máu, xử trí đúng chỉ định và đúng quy trình kỹ thuật."
+  },
+  {
+    "id": "gdqp-118",
+    "subjectId": "gdqp",
+    "number": 118,
+    "type": "mcq",
+    "chapter": "Chương 7: Cấp cứu ban đầu vết thương",
+    "question": "Chảy máu có thể chia thành mấy loại:",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5"
+    },
+    "answer": "B",
+    "explanation": "Căn cứ mạch máu tổn thương, chia thành 3 loại chảy máu: mao mạch, tĩnh mạch và động mạch."
+  },
+  {
+    "id": "gdqp-119",
+    "subjectId": "gdqp",
+    "number": 119,
+    "type": "mcq",
+    "chapter": "Chương 7: Cấp cứu ban đầu vết thương",
+    "question": "Các loại nẹp thường dùng cố định tạm thời xương gãy:",
+    "options": {
+      "A": "Nẹp tre hoặc gỗ",
+      "B": "Nẹp sắt Crame",
+      "C": "Nẹp nhựa",
+      "D": "Cả A và B đúng."
+    },
+    "answer": "D",
+    "explanation": "Các loại nẹp thường dùng cố định tạm thời xương gãy là nẹp tre/gỗ và nẹp sắt Crame (Cả A và B đúng)."
+  },
+  {
+    "id": "gdqp-120",
+    "subjectId": "gdqp",
+    "number": 120,
+    "type": "mcq",
+    "chapter": "Chương 7: Cấp cứu ban đầu vết thương",
+    "question": "Hô hấp nhân tạo bao gồm các phương pháp nào ?:",
+    "options": {
+      "A": "Thổi ngạt.",
+      "B": "Ép tim ngoài lồng ngực.",
+      "C": "Phương pháp Ninsen (Nielsen)",
+      "D": "Tất cả A, B,C"
+    },
+    "answer": "D",
+    "explanation": "Hô hấp nhân tạo gồm thổi ngạt, ép tim ngoài lồng ngực và các phương pháp thủ công như Ninsen (Nielsen)."
+  }
+]
