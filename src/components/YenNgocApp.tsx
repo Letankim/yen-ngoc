@@ -137,7 +137,7 @@ export default function YenNgocApp() {
           color: "#64748B",
         }}
       >
-        <strong>Yến Ngọc</strong> · Hệ thống Ôn thi Trắc nghiệm
+        <strong>🐝 Ong dò dẽ</strong> · Hệ thống Ôn thi Trắc nghiệm
       </footer>
     </div>
   );

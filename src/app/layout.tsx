@@ -13,7 +13,7 @@ const beVietnamPro = Be_Vietnam_Pro({
 });
 
 export const metadata: Metadata = {
-  title: "Yến Ngọc — Ôn thi Trắc nghiệm",
+  title: "Ong dò dẽ 🐝 — Ôn thi Trắc nghiệm",
   description:
     "Hệ thống ôn luyện trắc nghiệm các môn Giải phẫu – Sinh lý và Giáo dục Quốc phòng – An ninh.",
 };

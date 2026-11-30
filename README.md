@@ -1,4 +1,4 @@
-# Yến Ngọc — Hệ thống Ôn thi Trắc nghiệm
+# 🐝 Ong dò dẽ — Hệ thống Ôn thi Trắc nghiệm
 
 Website học và luyện thi trắc nghiệm xây dựng bằng **Next.js 15** và **Ant Design 5**, hỗ trợ responsive trên Desktop, Tablet và Mobile.
 

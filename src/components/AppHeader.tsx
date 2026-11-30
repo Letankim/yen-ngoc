@@ -82,9 +82,11 @@ export default function AppHeader({
     <header className="yn-header">
       <div className="yn-header-inner">
         <button type="button" className="yn-brand" onClick={onNavigateDashboard}>
-          <div className="yn-brand-mark">YN</div>
+          <div className="yn-brand-mark" aria-hidden="true">
+            🐝
+          </div>
           <div>
-            <div className="yn-brand-title">Yến Ngọc</div>
+            <div className="yn-brand-title">Ong dò dẽ</div>
             <div className="yn-brand-sub">Ôn thi Trắc nghiệm</div>
           </div>
         </button>
@@ -146,10 +148,14 @@ export default function AppHeader({
       <Drawer
         title={
           <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-            <div className="yn-brand-mark" style={{ width: 26, height: 26, fontSize: 11 }}>
-              YN
+            <div
+              className="yn-brand-mark"
+              style={{ width: 28, height: 28, fontSize: 15 }}
+              aria-hidden="true"
+            >
+              🐝
             </div>
-            <span style={{ fontWeight: 700, fontSize: 15, color: "#0F172A" }}>Yến Ngọc</span>
+            <span style={{ fontWeight: 700, fontSize: 15, color: "#0F172A" }}>Ong dò dẽ</span>
           </div>
         }
         closeIcon={<CloseOutlined style={{ color: "#334155", fontSize: 15 }} />}

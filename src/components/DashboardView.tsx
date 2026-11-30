@@ -78,7 +78,7 @@ export default function DashboardView({
       {/* Top Compact Header */}
       <div className="yn-panel yn-page-header">
         <div>
-          <h1 className="yn-page-title">Chào Yến Ngọc</h1>
+          <h1 className="yn-page-title">Chào Ong dò dẽ 🐝</h1>
           <p className="yn-page-subtitle">
             Theo dõi tiến độ học, ôn tập câu làm sai và thi thử theo từng môn học.
           </p>

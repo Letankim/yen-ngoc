@@ -85,17 +85,17 @@ body {
 }
 
 .yn-brand-mark {
-  width: 32px;
-  height: 32px;
-  border-radius: 3px;
-  background: var(--yn-primary);
-  color: #ffffff;
+  width: 34px;
+  height: 34px;
+  border-radius: 4px;
+  background: #fef3c7;
+  border: 1px solid #f59e0b;
+  color: #0f172a;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-weight: 700;
-  font-size: 13px;
-  letter-spacing: 0.02em;
+  font-size: 18px;
+  line-height: 1;
   flex-shrink: 0;
 }
 
