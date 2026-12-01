@@ -55,7 +55,7 @@ export function verifyPassword(password: string, storedHash: string): boolean {
   return crypto.timingSafeEqual(derived, expected);
 }
 
-const SEED_USERS = [
+export const SEED_USERS = [
   { username: "ongdodecute", displayName: "Ong dò dẽ", password: "123456789" },
   { username: "tankim", displayName: "Tấn Kim", password: "123456789" },
 ];
@@ -71,9 +71,7 @@ async function initSchemaAndSeed(): Promise<void> {
       password_hash TEXT NOT NULL,
       created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
     );
-  `);
 
-  await pool.query(`
     CREATE TABLE IF NOT EXISTS user_question_progress (
       user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
       question_id VARCHAR(32) NOT NULL,
@@ -88,14 +86,10 @@ async function initSchemaAndSeed(): Promise<void> {
       updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
       PRIMARY KEY (user_id, question_id)
     );
-  `);
 
-  await pool.query(`
     CREATE INDEX IF NOT EXISTS idx_uqp_user_subject
     ON user_question_progress (user_id, subject_id);
-  `);
 
-  await pool.query(`
     CREATE TABLE IF NOT EXISTS user_exam_history (
       user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
       exam_id VARCHAR(64) NOT NULL,
@@ -111,14 +105,10 @@ async function initSchemaAndSeed(): Promise<void> {
       created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
       PRIMARY KEY (user_id, exam_id)
     );
-  `);
 
-  await pool.query(`
     CREATE INDEX IF NOT EXISTS idx_ueh_user_completed
     ON user_exam_history (user_id, completed_at DESC);
-  `);
 
-  await pool.query(`
     CREATE TABLE IF NOT EXISTS user_subject_state (
       user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
       subject_id VARCHAR(16) NOT NULL,
@@ -153,4 +143,17 @@ export async function ensureDbReady(): Promise<void> {
     });
   }
   return globalThis.__ongdodeDbInitPromise;
+}
+
+export async function withAutoInit<T>(fn: () => Promise<T>): Promise<T> {
+  try {
+    return await fn();
+  } catch (err) {
+    const pgErr = err as { code?: string } | null;
+    if (pgErr?.code === "42P01") {
+      await ensureDbReady();
+      return fn();
+    }
+    throw err;
+  }
 }

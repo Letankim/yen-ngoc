@@ -1,9 +1,12 @@
 import { NextResponse } from "next/server";
-import { ensureDbReady, getPool, verifyPassword } from "@/lib/db";
+import { ensureDbReady, getPool, SEED_USERS, verifyPassword, withAutoInit } from "@/lib/db";
 import { setSessionCookie } from "@/lib/auth";
+import { getUserProgress } from "@/lib/progress-repo";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
+
+const SEEDED_USERNAMES = new Set(SEED_USERS.map((u) => u.username.toLowerCase()));
 
 export async function POST(req: Request) {
   try {
@@ -18,17 +21,31 @@ export async function POST(req: Request) {
       );
     }
 
-    await ensureDbReady();
     const pool = getPool();
-    const res = await pool.query<{
-      id: number;
-      username: string;
-      display_name: string;
-      password_hash: string;
-    }>(
-      "SELECT id, username, display_name, password_hash FROM users WHERE LOWER(username) = $1 LIMIT 1",
-      [username]
+    let res = await withAutoInit(() =>
+      pool.query<{
+        id: number;
+        username: string;
+        display_name: string;
+        password_hash: string;
+      }>(
+        "SELECT id, username, display_name, password_hash FROM users WHERE LOWER(username) = $1 LIMIT 1",
+        [username]
+      )
     );
+
+    if (res.rowCount === 0 && SEEDED_USERNAMES.has(username)) {
+      await ensureDbReady();
+      res = await pool.query<{
+        id: number;
+        username: string;
+        display_name: string;
+        password_hash: string;
+      }>(
+        "SELECT id, username, display_name, password_hash FROM users WHERE LOWER(username) = $1 LIMIT 1",
+        [username]
+      );
+    }
 
     if (res.rowCount === 0) {
       return NextResponse.json(
@@ -45,7 +62,13 @@ export async function POST(req: Request) {
       );
     }
 
-    await setSessionCookie({ id: user.id, username: user.username });
+    await setSessionCookie({
+      id: user.id,
+      username: user.username,
+      displayName: user.display_name,
+    });
+
+    const progress = await getUserProgress(user.id);
 
     return NextResponse.json({
       user: {
@@ -53,6 +76,7 @@ export async function POST(req: Request) {
         username: user.username,
         displayName: user.display_name,
       },
+      progress,
     });
   } catch (err) {
     console.error("[POST /api/auth/login]", err);
