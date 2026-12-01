@@ -44,7 +44,7 @@ export default function LoginView({ onLoginSuccess }: LoginViewProps) {
       }
       onLoginSuccess(data.user);
     } catch {
-      setErrorMsg("Không thể kết nối máy chủ. Vui lòng thử lại.");
+      setErrorMsg("Không thể kết nối. Vui lòng kiểm tra mạng và thử lại.");
     } finally {
       setSubmitting(false);
     }
@@ -185,7 +185,7 @@ export default function LoginView({ onLoginSuccess }: LoginViewProps) {
       </div>
 
       <div style={{ marginTop: 16, fontSize: 12, color: "#64748B", textAlign: "center" }}>
-        🐝 Ong dò dẽ · Dữ liệu được đồng bộ an toàn qua PostgreSQL
+        🐝 Ong dò dẽ · Hệ thống Ôn thi Trắc nghiệm
       </div>
     </div>
   );

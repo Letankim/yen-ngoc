@@ -98,11 +98,11 @@ export default function DashboardView({
                 fontWeight: 600,
               }}
             >
-              Đã đồng bộ
+              Đã lưu tự động
             </Tag>
           </div>
           <p className="yn-page-subtitle">
-            Tiến độ học và lịch sử thi thử được lưu tự động trên cơ sở dữ liệu.
+            Tiến độ học và lịch sử thi thử được lưu tự động theo tài khoản của bạn.
           </p>
         </div>
         <div
