@@ -61,16 +61,19 @@ async function postJson(url: string, body: unknown): Promise<void> {
 
 export function useQuizProgress(
   user: AuthUser | null,
+  initialProgress: ProgressStore | null,
   onSyncCompleted?: (info: { mergedQuestions: number; mergedExams: number }) => void,
   onSaveError?: (msg: string) => void
 ) {
-  const [store, setStore] = useState<ProgressStore>(DEFAULT_STORE);
-  const [loading, setLoading] = useState(false);
+  const [store, setStore] = useState<ProgressStore>(() => initialProgress ?? DEFAULT_STORE);
+  const [loading, setLoading] = useState<boolean>(() => Boolean(user && !initialProgress));
 
   const onSyncRef = useRef(onSyncCompleted);
   const onErrRef = useRef(onSaveError);
+  const initialProgressRef = useRef(initialProgress);
   onSyncRef.current = onSyncCompleted;
   onErrRef.current = onSaveError;
+  initialProgressRef.current = initialProgress;
 
   const userId = user?.id ?? null;
 
@@ -82,7 +85,14 @@ export function useQuizProgress(
     }
 
     let cancelled = false;
-    setLoading(true);
+    const seed = initialProgressRef.current;
+
+    if (seed) {
+      setStore(seed);
+      setLoading(false);
+    } else {
+      setLoading(true);
+    }
 
     (async () => {
       try {
@@ -122,6 +132,11 @@ export function useQuizProgress(
           }
         }
 
+        // Skip redundant GET /api/progress if server/login already provided initialProgress
+        if (seed) {
+          return;
+        }
+
         const res = await fetch("/api/progress", { cache: "no-store" });
         if (res.ok) {
           const payload = (await res.json()) as { progress: ProgressStore };
@@ -130,7 +145,7 @@ export function useQuizProgress(
           }
         }
       } catch {
-        if (!cancelled) {
+        if (!cancelled && !seed) {
           onErrRef.current?.("Không thể tải tiến độ học. Vui lòng kiểm tra kết nối mạng.");
         }
       } finally {
@@ -317,7 +332,7 @@ export function useQuizProgress(
       });
 
       postJson("/api/progress/reset", { subjectId }).catch(() => {
-        onSaveError?.("Không thể đặt lại tiến độ trên cơ sở dữ liệu.");
+        onSaveError?.("Không thể đặt lại tiến độ. Vui lòng thử lại.");
       });
     },
     [onSaveError]

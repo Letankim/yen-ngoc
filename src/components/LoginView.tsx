@@ -10,10 +10,10 @@ import {
   UserOutlined,
 } from "@ant-design/icons";
 import { readUnsyncedLocalData, type LocalDataSummary } from "@/lib/storage";
-import type { AuthUser } from "@/types/quiz";
+import type { AuthUser, ProgressStore } from "@/types/quiz";
 
 interface LoginViewProps {
-  onLoginSuccess: (user: AuthUser) => void;
+  onLoginSuccess: (user: AuthUser, initialProgress?: ProgressStore) => void;
 }
 
 export default function LoginView({ onLoginSuccess }: LoginViewProps) {
@@ -37,12 +37,16 @@ export default function LoginView({ onLoginSuccess }: LoginViewProps) {
           password: values.password,
         }),
       });
-      const data = (await res.json()) as { user?: AuthUser; error?: string };
+      const data = (await res.json()) as {
+        user?: AuthUser;
+        progress?: ProgressStore;
+        error?: string;
+      };
       if (!res.ok || !data.user) {
         setErrorMsg(data.error ?? "Đăng nhập thất bại. Vui lòng kiểm tra lại.");
         return;
       }
-      onLoginSuccess(data.user);
+      onLoginSuccess(data.user, data.progress);
     } catch {
       setErrorMsg("Không thể kết nối. Vui lòng kiểm tra mạng và thử lại.");
     } finally {

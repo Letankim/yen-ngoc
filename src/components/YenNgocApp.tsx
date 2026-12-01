@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useCallback, useEffect, useMemo, useState } from "react";
+import React, { useCallback, useMemo, useState } from "react";
 import { App as AntdApp, Spin } from "antd";
 import AppHeader from "@/components/AppHeader";
 import DashboardView from "@/components/DashboardView";
@@ -11,43 +11,31 @@ import WrongReviewView from "@/components/WrongReviewView";
 import LoginView from "@/components/LoginView";
 import { ALL_QUESTIONS } from "@/data/subjects";
 import { computeStats, useQuizProgress } from "@/lib/storage";
-import type { AppView, AuthUser, ExamRecord, FilterStatus, SubjectId } from "@/types/quiz";
+import type {
+  AppView,
+  AuthUser,
+  ExamRecord,
+  FilterStatus,
+  ProgressStore,
+  SubjectId,
+} from "@/types/quiz";
 
-export default function YenNgocApp() {
+interface YenNgocAppProps {
+  initialUser: AuthUser | null;
+  initialProgress: ProgressStore | null;
+}
+
+export default function YenNgocApp({ initialUser, initialProgress }: YenNgocAppProps) {
   const { message } = AntdApp.useApp();
 
-  const [authChecked, setAuthChecked] = useState(false);
-  const [user, setUser] = useState<AuthUser | null>(null);
+  const [user, setUser] = useState<AuthUser | null>(initialUser);
+  const [seedProgress, setSeedProgress] = useState<ProgressStore | null>(initialProgress);
 
   const [activeView, setActiveView] = useState<AppView>("dashboard");
   const [activeSubject, setActiveSubject] = useState<SubjectId>("gpsl");
   const [studyStatus, setStudyStatus] = useState<FilterStatus>("all");
   const [studyChapter, setStudyChapter] = useState<string>("ALL");
   const [selectedExamRecord, setSelectedExamRecord] = useState<ExamRecord | null>(null);
-
-  useEffect(() => {
-    let cancelled = false;
-    (async () => {
-      try {
-        const res = await fetch("/api/auth/me", { cache: "no-store" });
-        if (res.ok) {
-          const data = (await res.json()) as { user: AuthUser | null };
-          if (!cancelled) {
-            setUser(data.user ?? null);
-          }
-        }
-      } catch {
-        // Stay logged out on network failure
-      } finally {
-        if (!cancelled) {
-          setAuthChecked(true);
-        }
-      }
-    })();
-    return () => {
-      cancelled = true;
-    };
-  }, []);
 
   const handleSyncCompleted = useCallback(
     ({ mergedQuestions, mergedExams }: { mergedQuestions: number; mergedExams: number }) => {
@@ -76,7 +64,7 @@ export default function YenNgocApp() {
     clearQuestionAttempt,
     saveExamResult,
     resetSubjectProgress,
-  } = useQuizProgress(user, handleSyncCompleted, handleSaveError);
+  } = useQuizProgress(user, seedProgress, handleSyncCompleted, handleSaveError);
 
   const totalWrong = useMemo(
     () => computeStats(ALL_QUESTIONS, store.questions).wrong,
@@ -118,13 +106,27 @@ export default function YenNgocApp() {
     } catch {
       // Ignore network errors on logout
     }
+    setSeedProgress(null);
     setUser(null);
     setActiveView("dashboard");
     setSelectedExamRecord(null);
     message.info("Đã đăng xuất khỏi tài khoản.");
   };
 
-  if (!authChecked || (user && progressLoading)) {
+  if (!user) {
+    return (
+      <LoginView
+        onLoginSuccess={(loggedInUser, loginProgress) => {
+          setSeedProgress(loginProgress ?? null);
+          setUser(loggedInUser);
+          setActiveView("dashboard");
+          message.success(`Xin chào ${loggedInUser.displayName}!`);
+        }}
+      />
+    );
+  }
+
+  if (progressLoading) {
     return (
       <div
         style={{
@@ -139,21 +141,9 @@ export default function YenNgocApp() {
       >
         <Spin size="large" />
         <span style={{ fontSize: 13, color: "#64748B" }}>
-          {user ? "Đang đồng bộ dữ liệu học tập..." : "Đang kiểm tra phiên đăng nhập..."}
+          Đang tải tiến độ học tập...
         </span>
       </div>
-    );
-  }
-
-  if (!user) {
-    return (
-      <LoginView
-        onLoginSuccess={(loggedInUser) => {
-          setUser(loggedInUser);
-          setActiveView("dashboard");
-          message.success(`Xin chào ${loggedInUser.displayName}!`);
-        }}
-      />
     );
   }
 

@@ -1,6 +1,6 @@
 import crypto from "crypto";
 import { cookies } from "next/headers";
-import { ensureDbReady, getPool } from "@/lib/db";
+import { getPool, withAutoInit } from "@/lib/db";
 
 export const SESSION_COOKIE_NAME = "ongdode_session";
 const SESSION_TTL_SECONDS = 60 * 60 * 24 * 30; // 30 days
@@ -14,6 +14,7 @@ export interface SessionUser {
 interface TokenPayload {
   uid: number;
   u: string;
+  d?: string;
   exp: number;
 }
 
@@ -32,10 +33,15 @@ function sign(data: string): string {
     .digest("base64url");
 }
 
-export function createSessionToken(user: { id: number; username: string }): string {
+export function createSessionToken(user: {
+  id: number;
+  username: string;
+  displayName: string;
+}): string {
   const payload: TokenPayload = {
     uid: user.id,
     u: user.username,
+    d: user.displayName,
     exp: Math.floor(Date.now() / 1000) + SESSION_TTL_SECONDS,
   };
   const encoded = Buffer.from(JSON.stringify(payload), "utf8").toString("base64url");
@@ -73,7 +79,11 @@ export function verifySessionToken(token: string): TokenPayload | null {
   }
 }
 
-export async function setSessionCookie(user: { id: number; username: string }): Promise<void> {
+export async function setSessionCookie(user: {
+  id: number;
+  username: string;
+  displayName: string;
+}): Promise<void> {
   const token = createSessionToken(user);
   const cookieStore = await cookies();
   cookieStore.set(SESSION_COOKIE_NAME, token, {
@@ -104,21 +114,31 @@ export async function getCurrentUser(): Promise<SessionUser | null> {
   const payload = verifySessionToken(token);
   if (!payload) return null;
 
-  await ensureDbReady();
-  const pool = getPool();
-  const res = await pool.query<{
-    id: number;
-    username: string;
-    display_name: string;
-  }>("SELECT id, username, display_name FROM users WHERE id = $1 LIMIT 1", [
-    payload.uid,
-  ]);
+  if (typeof payload.d === "string" && payload.d.length > 0) {
+    return {
+      id: payload.uid,
+      username: payload.u,
+      displayName: payload.d,
+    };
+  }
 
-  if (res.rowCount === 0) return null;
-  const row = res.rows[0];
-  return {
-    id: row.id,
-    username: row.username,
-    displayName: row.display_name,
-  };
+  // Legacy cookie fallback without embedded displayName
+  return withAutoInit(async () => {
+    const pool = getPool();
+    const res = await pool.query<{
+      id: number;
+      username: string;
+      display_name: string;
+    }>("SELECT id, username, display_name FROM users WHERE id = $1 LIMIT 1", [
+      payload.uid,
+    ]);
+
+    if (res.rowCount === 0) return null;
+    const row = res.rows[0];
+    return {
+      id: row.id,
+      username: row.username,
+      displayName: row.display_name,
+    };
+  });
 }
