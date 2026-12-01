@@ -57,7 +57,7 @@ export async function POST(req: Request) {
   } catch (err) {
     console.error("[POST /api/auth/login]", err);
     return NextResponse.json(
-      { error: "Không thể kết nối cơ sở dữ liệu. Vui lòng thử lại." },
+      { error: "Hệ thống đang bận. Vui lòng thử lại sau ít phút." },
       { status: 500 }
     );
   }

@@ -28,7 +28,7 @@ export async function POST(req: Request) {
   } catch (err) {
     console.error("[POST /api/progress/sync]", err);
     return NextResponse.json(
-      { error: "Không thể đồng bộ dữ liệu local lên cơ sở dữ liệu." },
+      { error: "Không thể cập nhật dữ liệu học cũ. Vui lòng thử lại." },
       { status: 500 }
     );
   }

@@ -131,7 +131,7 @@ export function useQuizProgress(
         }
       } catch {
         if (!cancelled) {
-          onErrRef.current?.("Không thể tải tiến độ từ máy chủ. Vui lòng kiểm tra kết nối.");
+          onErrRef.current?.("Không thể tải tiến độ học. Vui lòng kiểm tra kết nối mạng.");
         }
       } finally {
         if (!cancelled) {
@@ -186,7 +186,7 @@ export function useQuizProgress(
         isCorrect,
         answeredAt,
       }).catch(() => {
-        onSaveError?.("Không thể lưu đáp án lên cơ sở dữ liệu.");
+        onSaveError?.("Không thể lưu đáp án. Vui lòng kiểm tra kết nối mạng.");
       });
     },
     [onSaveError]
@@ -219,7 +219,7 @@ export function useQuizProgress(
         questionId,
         bookmarked: nextBookmarked,
       }).catch(() => {
-        onSaveError?.("Không thể cập nhật đánh dấu lên cơ sở dữ liệu.");
+        onSaveError?.("Không thể cập nhật đánh dấu. Vui lòng thử lại.");
       });
     },
     [onSaveError]
@@ -292,7 +292,7 @@ export function useQuizProgress(
           isCorrect: a.selected === a.question.answer,
         })),
       }).catch(() => {
-        onSaveError?.("Không thể lưu kết quả bài thi lên cơ sở dữ liệu.");
+        onSaveError?.("Không thể lưu kết quả bài thi. Vui lòng kiểm tra kết nối mạng.");
       });
     },
     [onSaveError]
