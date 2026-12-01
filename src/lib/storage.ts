@@ -1,7 +1,8 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import type {
+  AuthUser,
   ExamRecord,
   OptionKey,
   ProgressStore,
@@ -10,7 +11,8 @@ import type {
   SubjectId,
 } from "@/types/quiz";
 
-const STORAGE_KEY = "yenngoc_quiz_progress_v1";
+export const LEGACY_STORAGE_KEY = "yenngoc_quiz_progress_v1";
+const BACKUP_STORAGE_KEY = "yenngoc_quiz_progress_v1_synced_backup";
 
 const DEFAULT_STORE: ProgressStore = {
   questions: {},
@@ -18,44 +20,137 @@ const DEFAULT_STORE: ProgressStore = {
   lastVisitedBySubject: {},
 };
 
-export function useQuizProgress() {
+export interface LocalDataSummary {
+  questionCount: number;
+  examCount: number;
+  rawStore: Partial<ProgressStore>;
+}
+
+export function readUnsyncedLocalData(): LocalDataSummary | null {
+  if (typeof window === "undefined") return null;
+  try {
+    const raw = window.localStorage.getItem(LEGACY_STORAGE_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as Partial<ProgressStore>;
+    const qEntries = Object.values(parsed.questions ?? {}).filter(
+      (q) => q && (q.attempts > 0 || q.bookmarked)
+    );
+    const exams = Array.isArray(parsed.examHistory) ? parsed.examHistory : [];
+    if (qEntries.length === 0 && exams.length === 0) return null;
+    return {
+      questionCount: qEntries.length,
+      examCount: exams.length,
+      rawStore: parsed,
+    };
+  } catch {
+    return null;
+  }
+}
+
+async function postJson(url: string, body: unknown): Promise<void> {
+  const res = await fetch(url, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(body),
+    keepalive: true,
+  });
+  if (!res.ok) {
+    throw new Error(`HTTP ${res.status}`);
+  }
+}
+
+export function useQuizProgress(
+  user: AuthUser | null,
+  onSyncCompleted?: (info: { mergedQuestions: number; mergedExams: number }) => void,
+  onSaveError?: (msg: string) => void
+) {
   const [store, setStore] = useState<ProgressStore>(DEFAULT_STORE);
-  const [hydrated, setHydrated] = useState(false);
+  const [loading, setLoading] = useState(false);
+
+  const onSyncRef = useRef(onSyncCompleted);
+  const onErrRef = useRef(onSaveError);
+  onSyncRef.current = onSyncCompleted;
+  onErrRef.current = onSaveError;
+
+  const userId = user?.id ?? null;
 
   useEffect(() => {
-    try {
-      const raw = window.localStorage.getItem(STORAGE_KEY);
-      if (raw) {
-        const parsed = JSON.parse(raw) as Partial<ProgressStore>;
-        setStore({
-          questions: parsed.questions ?? {},
-          examHistory: parsed.examHistory ?? [],
-          lastVisitedBySubject: parsed.lastVisitedBySubject ?? {},
-        });
-      }
-    } catch {
-      // Ignore corrupted localStorage
-    } finally {
-      setHydrated(true);
+    if (!userId) {
+      setStore(DEFAULT_STORE);
+      setLoading(false);
+      return;
     }
-  }, []);
 
-  const persist = useCallback((updater: (prev: ProgressStore) => ProgressStore) => {
-    setStore((prev) => {
-      const next = updater(prev);
+    let cancelled = false;
+    setLoading(true);
+
+    (async () => {
       try {
-        window.localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+        const localData = readUnsyncedLocalData();
+        if (localData) {
+          const syncRes = await fetch("/api/progress/sync", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ localStore: localData.rawStore }),
+          });
+          if (syncRes.ok) {
+            const payload = (await syncRes.json()) as {
+              progress: ProgressStore;
+              mergedQuestions: number;
+              mergedExams: number;
+            };
+            if (!cancelled) {
+              setStore(payload.progress);
+              // Keep backup copy and remove legacy key so switching users on the same browser won't re-import
+              try {
+                window.localStorage.setItem(
+                  BACKUP_STORAGE_KEY,
+                  window.localStorage.getItem(LEGACY_STORAGE_KEY) ?? ""
+                );
+                window.localStorage.removeItem(LEGACY_STORAGE_KEY);
+              } catch {
+                // ignore storage errors
+              }
+              if (payload.mergedQuestions > 0 || payload.mergedExams > 0) {
+                onSyncRef.current?.({
+                  mergedQuestions: payload.mergedQuestions,
+                  mergedExams: payload.mergedExams,
+                });
+              }
+            }
+            return;
+          }
+        }
+
+        const res = await fetch("/api/progress", { cache: "no-store" });
+        if (res.ok) {
+          const payload = (await res.json()) as { progress: ProgressStore };
+          if (!cancelled) {
+            setStore(payload.progress);
+          }
+        }
       } catch {
-        // Ignore storage quota errors
+        if (!cancelled) {
+          onErrRef.current?.("Không thể tải tiến độ từ máy chủ. Vui lòng kiểm tra kết nối.");
+        }
+      } finally {
+        if (!cancelled) {
+          setLoading(false);
+        }
       }
-      return next;
-    });
-  }, []);
+    })();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [userId]);
 
   const recordAnswer = useCallback(
     (question: Question, selected: OptionKey) => {
       const isCorrect = selected === question.answer;
-      persist((prev) => {
+      const answeredAt = Date.now();
+
+      setStore((prev) => {
         const existing: QuestionProgress = prev.questions[question.id] ?? {
           attempts: 0,
           correctCount: 0,
@@ -73,7 +168,7 @@ export function useQuizProgress() {
               wrongCount: existing.wrongCount + (isCorrect ? 0 : 1),
               lastSelected: selected,
               lastIsCorrect: isCorrect,
-              lastAnsweredAt: Date.now(),
+              lastAnsweredAt: answeredAt,
             },
           },
           lastVisitedBySubject: {
@@ -82,37 +177,57 @@ export function useQuizProgress() {
           },
         };
       });
+
+      postJson("/api/progress/answer", {
+        questionId: question.id,
+        subjectId: question.subjectId,
+        questionNumber: question.number,
+        selected,
+        isCorrect,
+        answeredAt,
+      }).catch(() => {
+        onSaveError?.("Không thể lưu đáp án lên cơ sở dữ liệu.");
+      });
     },
-    [persist]
+    [onSaveError]
   );
 
   const toggleBookmark = useCallback(
     (questionId: string) => {
-      persist((prev) => {
+      let nextBookmarked = true;
+      setStore((prev) => {
         const existing: QuestionProgress = prev.questions[questionId] ?? {
           attempts: 0,
           correctCount: 0,
           wrongCount: 0,
           bookmarked: false,
         };
+        nextBookmarked = !existing.bookmarked;
         return {
           ...prev,
           questions: {
             ...prev.questions,
             [questionId]: {
               ...existing,
-              bookmarked: !existing.bookmarked,
+              bookmarked: nextBookmarked,
             },
           },
         };
       });
+
+      postJson("/api/progress/bookmark", {
+        questionId,
+        bookmarked: nextBookmarked,
+      }).catch(() => {
+        onSaveError?.("Không thể cập nhật đánh dấu lên cơ sở dữ liệu.");
+      });
     },
-    [persist]
+    [onSaveError]
   );
 
   const clearQuestionAttempt = useCallback(
     (questionId: string) => {
-      persist((prev) => {
+      setStore((prev) => {
         const existing = prev.questions[questionId];
         if (!existing) return prev;
         return {
@@ -126,8 +241,12 @@ export function useQuizProgress() {
           },
         };
       });
+
+      postJson("/api/progress/clear-attempt", { questionId }).catch(() => {
+        // Non-critical retry UI clear
+      });
     },
-    [persist]
+    []
   );
 
   const saveExamResult = useCallback(
@@ -135,7 +254,8 @@ export function useQuizProgress() {
       record: ExamRecord,
       answers: Array<{ question: Question; selected?: OptionKey }>
     ) => {
-      persist((prev) => {
+      const nowTs = Date.now();
+      setStore((prev) => {
         const updatedQuestions = { ...prev.questions };
         for (const item of answers) {
           if (!item.selected) continue;
@@ -153,22 +273,34 @@ export function useQuizProgress() {
             wrongCount: existing.wrongCount + (isCorrect ? 0 : 1),
             lastSelected: item.selected,
             lastIsCorrect: isCorrect,
-            lastAnsweredAt: Date.now(),
+            lastAnsweredAt: nowTs,
           };
         }
         return {
           ...prev,
           questions: updatedQuestions,
-          examHistory: [record, ...prev.examHistory].slice(0, 30),
+          examHistory: [record, ...prev.examHistory].slice(0, 50),
         };
       });
+
+      postJson("/api/progress/exam", {
+        record,
+        answers: answers.map((a) => ({
+          questionId: a.question.id,
+          subjectId: a.question.subjectId,
+          selected: a.selected,
+          isCorrect: a.selected === a.question.answer,
+        })),
+      }).catch(() => {
+        onSaveError?.("Không thể lưu kết quả bài thi lên cơ sở dữ liệu.");
+      });
     },
-    [persist]
+    [onSaveError]
   );
 
   const resetSubjectProgress = useCallback(
     (subjectId: SubjectId) => {
-      persist((prev) => {
+      setStore((prev) => {
         const nextQuestions: Record<string, QuestionProgress> = {};
         for (const [key, val] of Object.entries(prev.questions)) {
           if (!key.startsWith(`${subjectId}-`)) {
@@ -183,13 +315,17 @@ export function useQuizProgress() {
           lastVisitedBySubject: nextVisited,
         };
       });
+
+      postJson("/api/progress/reset", { subjectId }).catch(() => {
+        onSaveError?.("Không thể đặt lại tiến độ trên cơ sở dữ liệu.");
+      });
     },
-    [persist]
+    [onSaveError]
   );
 
   return {
     store,
-    hydrated,
+    loading,
     recordAnswer,
     toggleBookmark,
     clearQuestionAttempt,

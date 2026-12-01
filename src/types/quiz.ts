@@ -60,3 +60,9 @@ export interface ProgressStore {
 export type FilterStatus = "all" | "unlearned" | "learned" | "wrong" | "bookmarked";
 
 export type AppView = "dashboard" | "study" | "exam" | "exam-review" | "wrong-review";
+
+export interface AuthUser {
+  id: number;
+  username: string;
+  displayName: string;
+}
