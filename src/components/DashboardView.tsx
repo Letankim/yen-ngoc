@@ -7,6 +7,7 @@ import {
   BookOutlined,
   CheckCircleOutlined,
   ClockCircleOutlined,
+  CloudOutlined,
   ExclamationCircleOutlined,
   EyeOutlined,
   FileDoneOutlined,
@@ -18,11 +19,12 @@ import {
 } from "@ant-design/icons";
 import { ALL_QUESTIONS, ALL_QUESTIONS_BY_SUBJECT, SUBJECTS } from "@/data/subjects";
 import { computeStats } from "@/lib/storage";
-import type { ExamRecord, FilterStatus, ProgressStore, SubjectId } from "@/types/quiz";
+import type { AuthUser, ExamRecord, FilterStatus, ProgressStore, SubjectId } from "@/types/quiz";
 
 const { Text } = Typography;
 
 interface DashboardViewProps {
+  user: AuthUser;
   store: ProgressStore;
   onOpenStudy: (
     subjectId: SubjectId,
@@ -33,6 +35,7 @@ interface DashboardViewProps {
 }
 
 export default function DashboardView({
+  user,
   store,
   onOpenStudy,
   onOpenExam,
@@ -82,9 +85,24 @@ export default function DashboardView({
       {/* Top Compact Header */}
       <div className="yn-panel yn-page-header">
         <div>
-          <h1 className="yn-page-title">Chào Ong dò dẽ 🐝</h1>
+          <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
+            <h1 className="yn-page-title">Chào {user.displayName} 🐝</h1>
+            <Tag
+              icon={<CloudOutlined />}
+              style={{
+                margin: 0,
+                background: "#F0FDF4",
+                borderColor: "#BBF7D0",
+                color: "#166534",
+                fontSize: 11.5,
+                fontWeight: 600,
+              }}
+            >
+              Đã đồng bộ
+            </Tag>
+          </div>
           <p className="yn-page-subtitle">
-            Theo dõi tiến độ học, ôn tập câu làm sai và thi thử theo từng môn học.
+            Tiến độ học và lịch sử thi thử được lưu tự động trên cơ sở dữ liệu.
           </p>
         </div>
         <div
