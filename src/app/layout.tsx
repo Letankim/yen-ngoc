@@ -14,7 +14,7 @@ const beVietnamPro = Be_Vietnam_Pro({
 export const metadata: Metadata = {
   title: "Ong dò dẽ 🐝 — Ôn thi Trắc nghiệm",
   description:
-    "Hệ thống ôn luyện trắc nghiệm các môn Giải phẫu – Sinh lý và Giáo dục Quốc phòng – An ninh.",
+    "Hệ thống ôn luyện trắc nghiệm các môn Giải phẫu – Sinh lý, Giáo dục Quốc phòng – An ninh và Vi sinh – Ký sinh trùng.",
 };
 
 export const viewport: Viewport = {

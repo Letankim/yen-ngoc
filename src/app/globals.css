@@ -617,7 +617,7 @@ body {
   }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1080px) {
   .yn-desktop-nav {
     display: none !important;
   }
@@ -661,6 +661,9 @@ body {
     grid-template-columns: 1fr 1fr;
     gap: 8px !important;
     width: 100%;
+  }
+  .yn-page-header-actions > .ant-btn:nth-child(3):last-child {
+    grid-column: 1 / -1;
   }
   .yn-page-header-actions .ant-btn {
     padding-inline: 8px;

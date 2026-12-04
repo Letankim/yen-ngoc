@@ -9,6 +9,7 @@ import {
   ClockCircleOutlined,
   CloudOutlined,
   ExclamationCircleOutlined,
+  ExperimentOutlined,
   EyeOutlined,
   FileDoneOutlined,
   MedicineBoxOutlined,
@@ -17,7 +18,12 @@ import {
   StarOutlined,
   TrophyOutlined,
 } from "@ant-design/icons";
-import { ALL_QUESTIONS, ALL_QUESTIONS_BY_SUBJECT, SUBJECTS } from "@/data/subjects";
+import {
+  ALL_QUESTIONS,
+  ALL_QUESTIONS_BY_SUBJECT,
+  SUBJECTS,
+  SUBJECT_MAP,
+} from "@/data/subjects";
 import { computeStats } from "@/lib/storage";
 import type { AuthUser, ExamRecord, FilterStatus, ProgressStore, SubjectId } from "@/types/quiz";
 
@@ -52,6 +58,7 @@ export default function DashboardView({
     () => ({
       gpsl: computeStats(ALL_QUESTIONS_BY_SUBJECT.gpsl, store.questions),
       gdqp: computeStats(ALL_QUESTIONS_BY_SUBJECT.gdqp, store.questions),
+      vskst: computeStats(ALL_QUESTIONS_BY_SUBJECT.vskst, store.questions),
     }),
     [store.questions]
   );
@@ -107,7 +114,7 @@ export default function DashboardView({
         </div>
         <div
           className="yn-page-header-actions"
-          style={{ display: "flex", gap: 8, flexShrink: 0 }}
+          style={{ display: "flex", gap: 8, flexWrap: "wrap", flexShrink: 0 }}
         >
           <Button
             type="primary"
@@ -123,6 +130,14 @@ export default function DashboardView({
             onClick={() => onOpenStudy("gdqp", { status: "all" })}
           >
             GDQP – An ninh
+          </Button>
+          <Button
+            type="primary"
+            icon={<ExperimentOutlined />}
+            onClick={() => onOpenStudy("vskst", { status: "all" })}
+            style={{ background: "#4338CA", borderColor: "#4338CA" }}
+          >
+            Vi sinh – KST
           </Button>
         </div>
       </div>
@@ -287,9 +302,13 @@ export default function DashboardView({
         {SUBJECTS.map((subj) => {
           const st = subjectStats[subj.id];
           const Icon =
-            subj.id === "gpsl" ? MedicineBoxOutlined : SafetyCertificateOutlined;
+            subj.id === "gpsl"
+              ? MedicineBoxOutlined
+              : subj.id === "gdqp"
+              ? SafetyCertificateOutlined
+              : ExperimentOutlined;
           return (
-            <Col xs={24} lg={12} key={subj.id}>
+            <Col xs={24} md={12} xl={8} key={subj.id}>
               <div
                 className="yn-panel"
                 style={{
@@ -448,9 +467,11 @@ export default function DashboardView({
               <span style={{ fontWeight: 700, fontSize: 14.5, color: "#0F172A" }}>
                 Tiến độ theo chuyên đề
               </span>
-              <div style={{ display: "flex", gap: 6 }}>
+              <div className="yn-filter-tabs" role="tablist">
                 <button
                   type="button"
+                  role="tab"
+                  aria-selected={chapterTab === "gpsl"}
                   className={`yn-filter-tab ${chapterTab === "gpsl" ? "is-active" : ""}`}
                   onClick={() => setChapterTab("gpsl")}
                 >
@@ -459,11 +480,23 @@ export default function DashboardView({
                 </button>
                 <button
                   type="button"
+                  role="tab"
+                  aria-selected={chapterTab === "gdqp"}
                   className={`yn-filter-tab ${chapterTab === "gdqp" ? "is-active" : ""}`}
                   onClick={() => setChapterTab("gdqp")}
                 >
                   <SafetyCertificateOutlined />
                   <span>GDQP – An ninh</span>
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={chapterTab === "vskst"}
+                  className={`yn-filter-tab ${chapterTab === "vskst" ? "is-active" : ""}`}
+                  onClick={() => setChapterTab("vskst")}
+                >
+                  <ExperimentOutlined />
+                  <span>Vi sinh – KST</span>
                 </button>
               </div>
             </div>
@@ -494,7 +527,7 @@ export default function DashboardView({
                         percent={r.completion}
                         size="small"
                         showInfo={false}
-                        strokeColor={chapterTab === "gpsl" ? "#0E745E" : "#143D60"}
+                        strokeColor={SUBJECT_MAP[chapterTab].accentColor}
                         style={{ margin: 0, width: 58 }}
                       />
                       <span
@@ -537,8 +570,8 @@ export default function DashboardView({
                       style={{
                         fontSize: 12.5,
                         height: 28,
-                        borderColor: chapterTab === "gpsl" ? "#0E745E" : "#143D60",
-                        color: chapterTab === "gpsl" ? "#0E745E" : "#143D60",
+                        borderColor: SUBJECT_MAP[chapterTab].accentColor,
+                        color: SUBJECT_MAP[chapterTab].accentColor,
                       }}
                     >
                       Ôn bài

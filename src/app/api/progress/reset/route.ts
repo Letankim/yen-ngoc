@@ -14,7 +14,11 @@ export async function POST(req: Request) {
     }
 
     const body = (await req.json()) as { subjectId?: SubjectId };
-    if (body.subjectId !== "gpsl" && body.subjectId !== "gdqp") {
+    if (
+      body.subjectId !== "gpsl" &&
+      body.subjectId !== "gdqp" &&
+      body.subjectId !== "vskst"
+    ) {
       return NextResponse.json({ error: "Môn học không hợp lệ." }, { status: 400 });
     }
 

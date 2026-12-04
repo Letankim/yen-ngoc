@@ -1,0 +1,642 @@
+[
+  {
+    "id": "vskst-1",
+    "subjectId": "vskst",
+    "number": 1,
+    "type": "mcq",
+    "chapter": "Bài 1: Tụ cầu khuẩn & Liên cầu khuẩn",
+    "question": "Khi nhuộm Gram bệnh phẩm mủ, thấy cầu khuẩn màu tím xếp thành chùm. Nhóm vi khuẩn được nghĩ đến là:",
+    "options": {
+      "A": "Liên cầu khuẩn",
+      "B": "Tụ cầu khuẩn",
+      "C": "Lậu cầu khuẩn",
+      "D": "Não mô cầu"
+    },
+    "answer": "B",
+    "explanation": "Tụ cầu khuẩn (Staphylococcus) là cầu khuẩn Gram dương (bắt màu tím khi nhuộm Gram), đứng tụ thành từng đám giống chùm nho."
+  },
+  {
+    "id": "vskst-2",
+    "subjectId": "vskst",
+    "number": 2,
+    "type": "mcq",
+    "chapter": "Bài 1: Tụ cầu khuẩn & Liên cầu khuẩn",
+    "question": "Thử nghiệm nào giúp phân biệt tụ cầu với liên cầu dựa trên khả năng phân giải hydrogen peroxide?",
+    "options": {
+      "A": "Coagulase",
+      "B": "Catalase",
+      "C": "Oxidase",
+      "D": "Urease"
+    },
+    "answer": "B",
+    "explanation": "Thử nghiệm Catalase (phân giải H₂O₂) giúp phân biệt tụ cầu (Catalase dương tính) với liên cầu (Catalase âm tính)."
+  },
+  {
+    "id": "vskst-3",
+    "subjectId": "vskst",
+    "number": 3,
+    "type": "mcq",
+    "chapter": "Bài 1: Tụ cầu khuẩn & Liên cầu khuẩn",
+    "question": "Huyết tương đã chống đông bị đông lại khi thử với tụ cầu vàng. Enzyme liên quan là:",
+    "options": {
+      "A": "Fibrinolysin",
+      "B": "Hyaluronidase",
+      "C": "Coagulase",
+      "D": "Beta-lactamase"
+    },
+    "answer": "C",
+    "explanation": "Tụ cầu vàng có enzyme Coagulase (+) giúp làm đông huyết tương đã chống đông quanh ổ nhiễm."
+  },
+  {
+    "id": "vskst-4",
+    "subjectId": "vskst",
+    "number": 4,
+    "type": "mcq",
+    "chapter": "Bài 1: Tụ cầu khuẩn & Liên cầu khuẩn",
+    "question": "Protein A của tụ cầu vàng giúp vi khuẩn né tránh miễn dịch chủ yếu bằng cách:",
+    "options": {
+      "A": "Giảm hiệu quả thực bào",
+      "B": "Phá hủy các cục máu đông",
+      "C": "Tăng tiết độc tố đường ruột",
+      "D": "Tăng phân giải mô liên kết"
+    },
+    "answer": "A",
+    "explanation": "Protein A gắn vào phần Fc của kháng thể IgG, làm giảm hiệu quả opsonin hóa và giảm khả năng thực bào của cơ thể."
+  },
+  {
+    "id": "vskst-5",
+    "subjectId": "vskst",
+    "number": 5,
+    "type": "mcq",
+    "chapter": "Bài 1: Tụ cầu khuẩn & Liên cầu khuẩn",
+    "question": "Nhiều người nôn và tiêu chảy sau khi ăn thực phẩm chứa độc tố tụ cầu vàng. Độc tố phù hợp nhất là:",
+    "options": {
+      "A": "Leucocidin",
+      "B": "Exfoliative toxin",
+      "C": "Alpha toxin",
+      "D": "Enterotoxin"
+    },
+    "answer": "D",
+    "explanation": "Độc tố ruột Enterotoxin của tụ cầu vàng chịu nhiệt tương đối tốt, là nguyên nhân gây ngộ độc thức ăn và viêm ruột cấp (nôn, tiêu chảy)."
+  },
+  {
+    "id": "vskst-6",
+    "subjectId": "vskst",
+    "number": 6,
+    "type": "mcq",
+    "chapter": "Bài 1: Tụ cầu khuẩn & Liên cầu khuẩn",
+    "question": "Nhiễm tụ cầu liên quan đến catheter khó kiểm soát do vi khuẩn tạo cấu trúc nào?",
+    "options": {
+      "A": "Màng sinh học (biofilm)",
+      "B": "Lớp lông quanh thân",
+      "C": "Màng ngoài chứa LPS",
+      "D": "Lớp nha bào bảo vệ"
+    },
+    "answer": "A",
+    "explanation": "Tụ cầu tạo màng sinh học (biofilm) bám trên bề mặt dụng cụ y tế như catheter, giúp vi khuẩn chống lại kháng sinh và đáp ứng miễn dịch."
+  },
+  {
+    "id": "vskst-7",
+    "subjectId": "vskst",
+    "number": 7,
+    "type": "mcq",
+    "chapter": "Bài 1: Tụ cầu khuẩn & Liên cầu khuẩn",
+    "question": "Khi cần xác định căn nguyên vi khuẩn của một ổ áp xe kín, bệnh phẩm ưu tiên là:",
+    "options": {
+      "A": "Nước tiểu lấy giữa dòng",
+      "B": "Dịch tiết ở vùng mũi họng",
+      "C": "Mủ hút trực tiếp từ ổ áp xe",
+      "D": "Dịch quệt trên vùng da lành"
+    },
+    "answer": "C",
+    "explanation": "Đối với ổ áp xe kín, ưu tiên chọc hút mủ trực tiếp từ ổ áp xe bằng dụng cụ vô khuẩn để tránh tạp nhiễm vi khuẩn thường trú trên da."
+  },
+  {
+    "id": "vskst-8",
+    "subjectId": "vskst",
+    "number": 8,
+    "type": "mcq",
+    "chapter": "Bài 1: Tụ cầu khuẩn & Liên cầu khuẩn",
+    "question": "Chọn đặc điểm phù hợp với liên cầu khuẩn:",
+    "options": {
+      "A": "Gram dương, xếp chuỗi",
+      "B": "Gram âm, hình dấu phẩy",
+      "C": "Gram âm, xếp từng đôi",
+      "D": "Gram dương, xếp chùm"
+    },
+    "answer": "A",
+    "explanation": "Liên cầu khuẩn (Streptococcus) là cầu khuẩn Gram dương, xếp liên tiếp với nhau thành từng chuỗi dài ngắn khác nhau."
+  },
+  {
+    "id": "vskst-9",
+    "subjectId": "vskst",
+    "number": 9,
+    "type": "mcq",
+    "chapter": "Bài 1: Tụ cầu khuẩn & Liên cầu khuẩn",
+    "question": "Trên thạch máu, khuẩn lạc liên cầu có vòng tan máu hoàn toàn. Đây là kiểu tan máu nào?",
+    "options": {
+      "A": "Không gây tan máu",
+      "B": "Tan máu gamma (γ)",
+      "C": "Tan máu beta (β)",
+      "D": "Tan máu alpha (α)"
+    },
+    "answer": "C",
+    "explanation": "Trên thạch máu, vòng tan máu hoàn toàn xung quanh khuẩn lạc liên cầu là kiểu tan máu beta (β)."
+  },
+  {
+    "id": "vskst-10",
+    "subjectId": "vskst",
+    "number": 10,
+    "type": "mcq",
+    "chapter": "Bài 1: Tụ cầu khuẩn & Liên cầu khuẩn",
+    "question": "Xét nghiệm ASO tăng ở bệnh nhân nghi thấp tim có ý nghĩa gì?",
+    "options": {
+      "A": "Xác định trực tiếp vi khuẩn sống",
+      "B": "Đánh giá độ nhạy với kháng sinh",
+      "C": "Gợi ý nhiễm liên cầu trước đó",
+      "D": "Khẳng định đang nhiễm khuẩn huyết"
+    },
+    "answer": "C",
+    "explanation": "Xét nghiệm ASO định lượng kháng thể kháng streptolysin O của cơ thể, giúp gợi ý tình trạng đã nhiễm liên cầu trước đó."
+  },
+  {
+    "id": "vskst-11",
+    "subjectId": "vskst",
+    "number": 11,
+    "type": "mcq",
+    "chapter": "Bài 2: Virus đường hô hấp (Cúm & Sởi)",
+    "question": "Vì sao kháng sinh tác động lên vách peptidoglycan không điều trị được nhiễm virus đơn thuần?",
+    "options": {
+      "A": "Virus có vách peptidoglycan mỏng.",
+      "B": "Virus có vách peptidoglycan biến đổi.",
+      "C": "Virus có vách peptidoglycan dày.",
+      "D": "Virus không có vách peptidoglycan."
+    },
+    "answer": "D",
+    "explanation": "Virus không có cấu trúc vách tế bào peptidoglycan nên các kháng sinh tác động vào vách peptidoglycan không có tác dụng với nhiễm virus đơn thuần."
+  },
+  {
+    "id": "vskst-12",
+    "subjectId": "vskst",
+    "number": 12,
+    "type": "mcq",
+    "chapter": "Bài 2: Virus đường hô hấp (Cúm & Sởi)",
+    "question": "Gai HA của virus cúm có vai trò chủ yếu nào?",
+    "options": {
+      "A": "Lắp ráp protein của virus.",
+      "B": "Giải phóng hạt virus mới.",
+      "C": "Sao chép vật liệu di truyền.",
+      "D": "Bám vào tế bào cảm thụ."
+    },
+    "answer": "D",
+    "explanation": "Gai HA (Hemagglutinin) trên bề mặt virus cúm giúp virus nhận diện và bám vào tế bào niêm mạc hô hấp cảm thụ để khởi đầu xâm nhập."
+  },
+  {
+    "id": "vskst-13",
+    "subjectId": "vskst",
+    "number": 13,
+    "type": "mcq",
+    "chapter": "Bài 2: Virus đường hô hấp (Cúm & Sởi)",
+    "question": "Khi neuraminidase của virus cúm bị ức chế, quá trình nào bị ảnh hưởng trực tiếp?",
+    "options": {
+      "A": "Giải phóng các hạt virus mới.",
+      "B": "Tổng hợp ARN của virus.",
+      "C": "Bám vào niêm mạc hô hấp.",
+      "D": "Tổng hợp protein của virus."
+    },
+    "answer": "A",
+    "explanation": "NA (Neuraminidase) tham gia giải phóng các hạt virus mới khỏi tế bào chủ; khi bị ức chế, quá trình giải phóng virion mới bị cản trở trực tiếp."
+  },
+  {
+    "id": "vskst-14",
+    "subjectId": "vskst",
+    "number": 14,
+    "type": "mcq",
+    "chapter": "Bài 2: Virus đường hô hấp (Cúm & Sởi)",
+    "question": "Vaccine cúm mùa cần cập nhật định kỳ chủ yếu vì:",
+    "options": {
+      "A": "Virus chuyển sang mang ADN.",
+      "B": "Virus thay đổi kháng nguyên.",
+      "C": "Virus thay đổi loại tế bào chủ.",
+      "D": "Virus thay đổi đường lây truyền."
+    },
+    "answer": "B",
+    "explanation": "Virus cúm (đặc biệt cúm A) thường xuyên biến đổi kháng nguyên bề mặt H và N nên vaccine cúm mùa cần được cập nhật định kỳ."
+  },
+  {
+    "id": "vskst-15",
+    "subjectId": "vskst",
+    "number": 15,
+    "type": "mcq",
+    "chapter": "Bài 2: Virus đường hô hấp (Cúm & Sởi)",
+    "question": "Hai chủng cúm A cùng nhiễm một tế bào và tái sắp xếp các đoạn gene. Hiện tượng này liên quan đến:",
+    "options": {
+      "A": "Biến đổi kháng nguyên lớn (shift).",
+      "B": "Tổn thương biểu mô hô hấp.",
+      "C": "Sự hình thành miễn dịch thụ động.",
+      "D": "Biến đổi kháng nguyên nhỏ (drift)."
+    },
+    "answer": "A",
+    "explanation": "Hệ gene phân đoạn của virus cúm A cho phép tái sắp xếp các đoạn gene khi hai chủng cùng nhiễm một tế bào, tạo biến đổi kháng nguyên lớn (antigenic shift)."
+  },
+  {
+    "id": "vskst-16",
+    "subjectId": "vskst",
+    "number": 16,
+    "type": "mcq",
+    "chapter": "Bài 2: Virus đường hô hấp (Cúm & Sởi)",
+    "question": "Sau khi mắc cúm và đang cải thiện, người bệnh sốt trở lại, khó thở tăng và có đờm mủ. Cần nghĩ đến biến chứng nào?",
+    "options": {
+      "A": "Suy giảm hấp thu tại ruột non.",
+      "B": "Nhiễm virus tiềm ẩn tại hạch thần kinh.",
+      "C": "Thoát huyết tương qua thành mạch.",
+      "D": "Bội nhiễm vi khuẩn đường hô hấp."
+    },
+    "answer": "D",
+    "explanation": "Virus cúm làm tổn thương lớp biểu mô có lông chuyển đường hô hấp, tạo điều kiện cho bội nhiễm vi khuẩn (sốt trở lại, khó thở tăng, đờm mủ)."
+  },
+  {
+    "id": "vskst-17",
+    "subjectId": "vskst",
+    "number": 17,
+    "type": "mcq",
+    "chapter": "Bài 2: Virus đường hô hấp (Cúm & Sởi)",
+    "question": "Protein F của virus sởi có chức năng chủ yếu là:",
+    "options": {
+      "A": "Hỗ trợ quá trình hòa màng.",
+      "B": "Tích hợp ADN vào tế bào chủ.",
+      "C": "Sao chép ARN thành ADN.",
+      "D": "Giải phóng các hạt virus mới."
+    },
+    "answer": "A",
+    "explanation": "Trên lớp vỏ envelope của virus sởi, protein F (fusion glycoprotein) có chức năng hỗ trợ quá trình hòa màng giữa virus và tế bào chủ."
+  },
+  {
+    "id": "vskst-18",
+    "subjectId": "vskst",
+    "number": 18,
+    "type": "mcq",
+    "chapter": "Bài 2: Virus đường hô hấp (Cúm & Sởi)",
+    "question": "Trẻ sốt, ho, chảy mũi, mắt đỏ và có các chấm trắng nhỏ trên nền niêm mạc má đỏ. Dấu hiệu ở miệng được gọi là:",
+    "options": {
+      "A": "Mụn nước.",
+      "B": "Nốt Koplik.",
+      "C": "Ban dát sẩn.",
+      "D": "Chấm xuất huyết."
+    },
+    "answer": "B",
+    "explanation": "Nốt (hạt) Koplik là các chấm trắng/xám nhỏ có quầng đỏ trên niêm mạc má ngang răng hàm trên, xuất hiện sớm và có giá trị chẩn đoán chắc chắn bệnh sởi."
+  },
+  {
+    "id": "vskst-19",
+    "subjectId": "vskst",
+    "number": 19,
+    "type": "mcq",
+    "chapter": "Bài 2: Virus đường hô hấp (Cúm & Sởi)",
+    "question": "Ban sởi điển hình thường lan theo trình tự nào?",
+    "options": {
+      "A": "Từ mặt xuống thân và chi.",
+      "B": "Từ bụng đến ngực và mặt.",
+      "C": "Từ tay đến chân và thân.",
+      "D": "Từ chân lên thân và mặt."
+    },
+    "answer": "A",
+    "explanation": "Ban sởi điển hình là hồng ban dát sẩn, thường khởi phát từ vùng mặt, sau tai rồi lan dần xuống thân và các chi."
+  },
+  {
+    "id": "vskst-20",
+    "subjectId": "vskst",
+    "number": 20,
+    "type": "mcq",
+    "chapter": "Bài 2: Virus đường hô hấp (Cúm & Sởi)",
+    "question": "Biện pháp phòng bệnh đặc hiệu đối với virus sởi là:",
+    "options": {
+      "A": "Sử dụng kháng sinh dự phòng.",
+      "B": "Tiêm vaccine sống giảm độc lực.",
+      "C": "Bổ sung vitamin A định kỳ.",
+      "D": "Dùng thuốc ức chế neuraminidase."
+    },
+    "answer": "B",
+    "explanation": "Biện pháp phòng bệnh đặc hiệu hiệu quả nhất đối với bệnh sởi là tiêm vaccine sống giảm độc lực (như vaccine sởi đơn hoặc phối hợp)."
+  },
+  {
+    "id": "vskst-21",
+    "subjectId": "vskst",
+    "number": 21,
+    "type": "mcq",
+    "chapter": "Bài 3: Đại cương Ký sinh trùng & Giun đường ruột",
+    "question": "Một sinh vật sống nhờ vào sinh vật khác đang sống và gây hại cho vật chủ. Đây là quan hệ nào?",
+    "options": {
+      "A": "Hoại sinh.",
+      "B": "Hội sinh.",
+      "C": "Ký sinh.",
+      "D": "Tương sinh."
+    },
+    "answer": "C",
+    "explanation": "Ký sinh là mối quan hệ trong đó một sinh vật sống nhờ vào sinh vật khác đang sống, chiếm chất dinh dưỡng và gây hại cho vật chủ."
+  },
+  {
+    "id": "vskst-22",
+    "subjectId": "vskst",
+    "number": 22,
+    "type": "mcq",
+    "chapter": "Bài 3: Đại cương Ký sinh trùng & Giun đường ruột",
+    "question": "Vật chủ mang ký sinh trùng ở giai đoạn sinh sản hữu tính được gọi là:",
+    "options": {
+      "A": "Vật chủ ngẫu nhiên.",
+      "B": "Vật chủ trung gian.",
+      "C": "Vật chủ chờ thời.",
+      "D": "Vật chủ chính."
+    },
+    "answer": "D",
+    "explanation": "Vật chủ chính là vật chủ mang ký sinh trùng ở giai đoạn trưởng thành hoặc giai đoạn có khả năng sinh sản hữu tính (hữu giới)."
+  },
+  {
+    "id": "vskst-23",
+    "subjectId": "vskst",
+    "number": 23,
+    "type": "mcq",
+    "chapter": "Bài 3: Đại cương Ký sinh trùng & Giun đường ruột",
+    "question": "Ruồi mang bào nang amip từ phân đến thức ăn, nhưng bào nang không phát triển trong ruồi. Ruồi có vai trò gì?",
+    "options": {
+      "A": "Vector sinh học.",
+      "B": "Vật chủ trung gian.",
+      "C": "Vật chủ chính.",
+      "D": "Vector cơ học."
+    },
+    "answer": "D",
+    "explanation": "Vector cơ học chỉ mang mầm bệnh một cách thụ động (như ruồi mang bào nang amip từ phân sang thức ăn), tác nhân không phát triển bên trong vector."
+  },
+  {
+    "id": "vskst-24",
+    "subjectId": "vskst",
+    "number": 24,
+    "type": "mcq",
+    "chapter": "Bài 3: Đại cương Ký sinh trùng & Giun đường ruột",
+    "question": "Chu kỳ phát triển đơn giản của ký sinh trùng cần bao nhiêu vật chủ?",
+    "options": {
+      "A": "Ba vật chủ.",
+      "B": "Một vật chủ.",
+      "C": "Hai vật chủ.",
+      "D": "Bốn vật chủ."
+    },
+    "answer": "B",
+    "explanation": "Chu kỳ phát triển đơn giản của ký sinh trùng là chu kỳ thực hiện trực tiếp trên một vật chủ (không cần vật chủ trung gian)."
+  },
+  {
+    "id": "vskst-25",
+    "subjectId": "vskst",
+    "number": 25,
+    "type": "mcq",
+    "chapter": "Bài 3: Đại cương Ký sinh trùng & Giun đường ruột",
+    "question": "Ký sinh trùng gây bệnh nặng hơn khi vật chủ suy giảm miễn dịch thuộc nhóm nào?",
+    "options": {
+      "A": "Ký sinh trùng bắt buộc.",
+      "B": "Ký sinh trùng tùy nghi.",
+      "C": "Ký sinh trùng cơ hội.",
+      "D": "Ký sinh trùng lạc chỗ."
+    },
+    "answer": "C",
+    "explanation": "Ký sinh trùng cơ hội là nhóm thường gây bệnh nhẹ hoặc tiềm ẩn ở người khỏe mạnh, nhưng phát triển mạnh và gây bệnh nặng khi vật chủ suy giảm miễn dịch."
+  },
+  {
+    "id": "vskst-26",
+    "subjectId": "vskst",
+    "number": 26,
+    "type": "mcq",
+    "chapter": "Bài 3: Đại cương Ký sinh trùng & Giun đường ruột",
+    "question": "Amip di chuyển chủ yếu bằng cấu trúc nào?",
+    "options": {
+      "A": "Lông chuyển.",
+      "B": "Giác bám.",
+      "C": "Roi vận động.",
+      "D": "Chân giả."
+    },
+    "answer": "D",
+    "explanation": "Trong phân loại đơn bào, các loài amip di chuyển chủ yếu bằng chân giả."
+  },
+  {
+    "id": "vskst-27",
+    "subjectId": "vskst",
+    "number": 27,
+    "type": "mcq",
+    "chapter": "Bài 3: Đại cương Ký sinh trùng & Giun đường ruột",
+    "question": "Giun tập trung thành búi gây tắc ruột. Đây là tác hại thuộc nhóm nào?",
+    "options": {
+      "A": "Tác hại do độc chất.",
+      "B": "Tác hại cơ học.",
+      "C": "Tác hại về dinh dưỡng.",
+      "D": "Tác hại do dị ứng."
+    },
+    "answer": "B",
+    "explanation": "Giun tập trung thành búi gây tắc ruột là tác hại cơ học tại chỗ ký sinh (tương tự tắc ống mật, chèn ép mô)."
+  },
+  {
+    "id": "vskst-28",
+    "subjectId": "vskst",
+    "number": 28,
+    "type": "mcq",
+    "chapter": "Bài 3: Đại cương Ký sinh trùng & Giun đường ruột",
+    "question": "Để tìm trứng của các loại giun đường ruột như giun đũa và giun tóc, bệnh phẩm phù hợp nhất là:",
+    "options": {
+      "A": "Mẫu đờm.",
+      "B": "Mẫu nước tiểu.",
+      "C": "Mẫu máu.",
+      "D": "Mẫu phân."
+    },
+    "answer": "D",
+    "explanation": "Giun đũa và giun tóc ký sinh ở đường tiêu hóa và thải trứng theo phân nên mẫu phân là bệnh phẩm phù hợp nhất để xét nghiệm tìm trứng."
+  },
+  {
+    "id": "vskst-29",
+    "subjectId": "vskst",
+    "number": 29,
+    "type": "mcq",
+    "chapter": "Bài 3: Đại cương Ký sinh trùng & Giun đường ruột",
+    "question": "Ăn rau sống nhiễm mầm bệnh giun đũa có thể đưa dạng nào vào cơ thể?",
+    "options": {
+      "A": "Trứng có ấu trùng.",
+      "B": "Giun đực trưởng thành.",
+      "C": "Giun cái trưởng thành.",
+      "D": "Trứng chưa phát triển."
+    },
+    "answer": "A",
+    "explanation": "Giai đoạn lây nhiễm của giun đũa qua đường tiêu hóa (rau sống, nước lã, tay bẩn) là trứng đã phát triển thành trứng có ấu trùng."
+  },
+  {
+    "id": "vskst-30",
+    "subjectId": "vskst",
+    "number": 30,
+    "type": "mcq",
+    "chapter": "Bài 3: Đại cương Ký sinh trùng & Giun đường ruột",
+    "question": "Trong chu kỳ giun đũa, sau khi qua gan và tim phải, ấu trùng tiếp tục di chuyển đến:",
+    "options": {
+      "A": "Thận.",
+      "B": "Phổi.",
+      "C": "Não.",
+      "D": "Lách."
+    },
+    "answer": "B",
+    "explanation": "Theo chu kỳ giun đũa, sau khi qua gan và theo tĩnh mạch chủ về tim phải, ấu trùng theo động mạch phổi di chuyển lên phổi (phế nang) trước khi quay lại ruột."
+  },
+  {
+    "id": "vskst-31",
+    "subjectId": "vskst",
+    "number": 31,
+    "type": "mcq",
+    "chapter": "Bài 4: Liên cầu nhóm A, Phế cầu, Não mô cầu & Lậu cầu",
+    "question": "Sau viêm họng do liên cầu nhóm A, bệnh nhân có nguy cơ gặp biến chứng nào?",
+    "options": {
+      "A": "Viêm loét dạ dày",
+      "B": "Viêm cầu thận cấp",
+      "C": "Viêm niệu đạo mủ",
+      "D": "Viêm đại tràng xuất huyết"
+    },
+    "answer": "B",
+    "explanation": "Sau viêm họng do liên cầu nhóm A, người bệnh có nguy cơ gặp các biến chứng hậu nhiễm như thấp tim và viêm cầu thận cấp."
+  },
+  {
+    "id": "vskst-32",
+    "subjectId": "vskst",
+    "number": 32,
+    "type": "mcq",
+    "chapter": "Bài 4: Liên cầu nhóm A, Phế cầu, Não mô cầu & Lậu cầu",
+    "question": "Song cầu Gram dương hình ngọn nến, tan máu alpha và nhạy với optochin gợi ý vi khuẩn nào?",
+    "options": {
+      "A": "Liên cầu nhóm A",
+      "B": "Tụ cầu vàng",
+      "C": "Não mô cầu",
+      "D": "Phế cầu"
+    },
+    "answer": "D",
+    "explanation": "Phế cầu (Streptococcus pneumoniae) là song cầu Gram dương hình ngọn nến, gây tan máu alpha (α) trên thạch máu và nhạy cảm với optochin."
+  },
+  {
+    "id": "vskst-33",
+    "subjectId": "vskst",
+    "number": 33,
+    "type": "mcq",
+    "chapter": "Bài 4: Liên cầu nhóm A, Phế cầu, Não mô cầu & Lậu cầu",
+    "question": "Thành phần nào của phế cầu có vai trò quan trọng trong chống thực bào và là cơ sở sản xuất vaccine?",
+    "options": {
+      "A": "Vỏ polysaccharide",
+      "B": "Độc tố đường ruột",
+      "C": "Lông của vi khuẩn",
+      "D": "Nha bào vi khuẩn"
+    },
+    "answer": "A",
+    "explanation": "Vỏ polysaccharide của phế cầu là yếu tố độc lực chủ yếu giúp chống lại thực bào, đồng thời là kháng nguyên nền tảng để sản xuất vaccine phế cầu."
+  },
+  {
+    "id": "vskst-34",
+    "subjectId": "vskst",
+    "number": 34,
+    "type": "mcq",
+    "chapter": "Bài 4: Liên cầu nhóm A, Phế cầu, Não mô cầu & Lậu cầu",
+    "question": "Biện pháp phòng bệnh đặc hiệu đối với phế cầu là:",
+    "options": {
+      "A": "Vệ sinh đường hô hấp",
+      "B": "Nâng cao thể trạng chung",
+      "C": "Tiêm vaccine phế cầu",
+      "D": "Hạn chế tiếp xúc nguồn bệnh"
+    },
+    "answer": "C",
+    "explanation": "Biện pháp phòng bệnh đặc hiệu đối với phế cầu là tiêm vaccine phế cầu (chứa kháng nguyên vỏ polysaccharide)."
+  },
+  {
+    "id": "vskst-35",
+    "subjectId": "vskst",
+    "number": 35,
+    "type": "mcq",
+    "chapter": "Bài 4: Liên cầu nhóm A, Phế cầu, Não mô cầu & Lậu cầu",
+    "question": "Để phân biệt não mô cầu với lậu cầu dựa vào khả năng sử dụng đường, chọn loại đường nào?",
+    "options": {
+      "A": "Glucose",
+      "B": "Saccarose",
+      "C": "Lactose",
+      "D": "Maltose"
+    },
+    "answer": "D",
+    "explanation": "Não mô cầu lên men được cả Glucose và Maltose (Maltose dương tính), trong khi lậu cầu không lên men Maltose nên dùng đường Maltose để phân biệt."
+  },
+  {
+    "id": "vskst-36",
+    "subjectId": "vskst",
+    "number": 36,
+    "type": "mcq",
+    "chapter": "Bài 4: Liên cầu nhóm A, Phế cầu, Não mô cầu & Lậu cầu",
+    "question": "Bệnh nhân sốt cao đột ngột, cứng cổ, ban xuất huyết. Tác nhân phù hợp nhất là:",
+    "options": {
+      "A": "Staphylococcus aureus",
+      "B": "Neisseria meningitidis",
+      "C": "Streptococcus viridans",
+      "D": "Neisseria gonorrhoeae"
+    },
+    "answer": "B",
+    "explanation": "Bệnh cảnh sốt cao đột ngột, cứng cổ (viêm màng não) kèm ban xuất huyết - hoại tử là biểu hiện điển hình do não mô cầu (Neisseria meningitidis)."
+  },
+  {
+    "id": "vskst-37",
+    "subjectId": "vskst",
+    "number": 37,
+    "type": "mcq",
+    "chapter": "Bài 4: Liên cầu nhóm A, Phế cầu, Não mô cầu & Lậu cầu",
+    "question": "Thành phần nào của não mô cầu liên quan trực tiếp đến phản ứng viêm mạnh và sốc nhiễm khuẩn?",
+    "options": {
+      "A": "Nội độc tố màng ngoài",
+      "B": "Ngoại độc tố thần kinh",
+      "C": "Enzyme phân giải fibrin",
+      "D": "Độc tố gây phỏng da"
+    },
+    "answer": "A",
+    "explanation": "Nội độc tố màng ngoài (LPS) của não mô cầu kích hoạt phản ứng viêm bùng phát mạnh, tổn thương nội mô và dẫn đến sốc nhiễm khuẩn rất nhanh."
+  },
+  {
+    "id": "vskst-38",
+    "subjectId": "vskst",
+    "number": 38,
+    "type": "mcq",
+    "chapter": "Bài 4: Liên cầu nhóm A, Phế cầu, Não mô cầu & Lậu cầu",
+    "question": "Não mô cầu lây truyền chủ yếu qua đường nào?",
+    "options": {
+      "A": "Đường qua vết thương",
+      "B": "Đường hô hấp",
+      "C": "Đường tiêu hóa",
+      "D": "Đường tình dục"
+    },
+    "answer": "B",
+    "explanation": "Não mô cầu chỉ ký sinh ở vùng họng mũi người và lây truyền chủ yếu qua đường hô hấp."
+  },
+  {
+    "id": "vskst-39",
+    "subjectId": "vskst",
+    "number": 39,
+    "type": "mcq",
+    "chapter": "Bài 4: Liên cầu nhóm A, Phế cầu, Não mô cầu & Lậu cầu",
+    "question": "Khi soi dịch niệu đạo của bệnh nhân nam tiểu buốt, có mủ, thấy song cầu Gram âm hình hạt cà phê. Tác nhân phù hợp nhất là:",
+    "options": {
+      "A": "Phế cầu",
+      "B": "Lậu cầu",
+      "C": "Tụ cầu vàng",
+      "D": "Liên cầu nhóm A"
+    },
+    "answer": "B",
+    "explanation": "Hình ảnh song cầu Gram âm hình hạt cà phê (thường nằm trong bạch cầu đa nhân) ở dịch mủ niệu đạo nam tiểu buốt gợi ý tác nhân lậu cầu (Neisseria gonorrhoeae)."
+  },
+  {
+    "id": "vskst-40",
+    "subjectId": "vskst",
+    "number": 40,
+    "type": "mcq",
+    "chapter": "Bài 4: Liên cầu nhóm A, Phế cầu, Não mô cầu & Lậu cầu",
+    "question": "Môi trường nào được sử dụng để nuôi cấy chọn lọc lậu cầu?",
+    "options": {
+      "A": "Thayer-Martin",
+      "B": "Thạch SS",
+      "C": "Thạch TCBS",
+      "D": "Thạch XLD"
+    },
+    "answer": "A",
+    "explanation": "Môi trường chọn lọc Thayer-Martin (và thạch chocolate) được sử dụng để phân lập và nuôi cấy lậu cầu."
+  }
+]
