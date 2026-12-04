@@ -1,10 +1,13 @@
 "use client";
 
 import React, { useState } from "react";
-import { Button, Drawer } from "antd";
+import { Button, Drawer, Dropdown, type MenuProps } from "antd";
 import {
+  BookOutlined,
+  CheckOutlined,
   CloseOutlined,
   DashboardOutlined,
+  DownOutlined,
   ExclamationCircleOutlined,
   ExperimentOutlined,
   FileDoneOutlined,
@@ -14,7 +17,21 @@ import {
   SafetyCertificateOutlined,
   UserOutlined,
 } from "@ant-design/icons";
+import { SUBJECTS, SUBJECT_MAP } from "@/data/subjects";
 import type { AppView, AuthUser, SubjectId } from "@/types/quiz";
+
+function getSubjectIcon(subjectId: SubjectId) {
+  switch (subjectId) {
+    case "gpsl":
+      return <MedicineBoxOutlined />;
+    case "gdqp":
+      return <SafetyCertificateOutlined />;
+    case "vskst":
+      return <ExperimentOutlined />;
+    default:
+      return <BookOutlined />;
+  }
+}
 
 interface AppHeaderProps {
   user: AuthUser;
@@ -38,61 +55,52 @@ export default function AppHeader({
   onLogout,
 }: AppHeaderProps) {
   const [drawerOpen, setDrawerOpen] = useState(false);
+  const [subjectsOpen, setSubjectsOpen] = useState(false);
 
-  const selectedKey =
-    activeView === "dashboard"
-      ? "dashboard"
-      : activeView === "wrong-review"
-      ? "wrong-review"
-      : activeView === "exam"
-      ? `exam-${activeSubject}`
-      : `study-${activeSubject}`;
+  const isDashboardActive = activeView === "dashboard";
+  const isStudyActive = activeView === "study";
+  const isExamActive = activeView === "exam";
+  const activeSubjectInfo = SUBJECT_MAP[activeSubject];
 
-  const navItems = [
+  const subjectMenuItems: MenuProps["items"] = [
     {
-      key: "dashboard",
-      icon: <DashboardOutlined />,
-      label: "Tổng quan",
-      onClick: () => {
-        onNavigateDashboard();
-        setDrawerOpen(false);
-      },
-    },
-    {
-      key: "study-gpsl",
-      icon: <MedicineBoxOutlined />,
-      label: "Giải phẫu – Sinh lý",
-      onClick: () => {
-        onSelectSubject("gpsl", "study");
-        setDrawerOpen(false);
-      },
-    },
-    {
-      key: "study-gdqp",
-      icon: <SafetyCertificateOutlined />,
-      label: "GDQP – An ninh",
-      onClick: () => {
-        onSelectSubject("gdqp", "study");
-        setDrawerOpen(false);
-      },
-    },
-    {
-      key: "study-vskst",
-      icon: <ExperimentOutlined />,
-      label: "Vi sinh – KST",
-      onClick: () => {
-        onSelectSubject("vskst", "study");
-        setDrawerOpen(false);
-      },
-    },
-    {
-      key: `exam-${activeSubject}`,
-      icon: <FileDoneOutlined />,
-      label: "Thi thử",
-      onClick: () => {
-        onSelectSubject(activeSubject, "exam");
-        setDrawerOpen(false);
-      },
+      type: "group",
+      label: `Chọn môn ôn tập (${SUBJECTS.length})`,
+      children: SUBJECTS.map((subj) => {
+        const isCurrent = isStudyActive && activeSubject === subj.id;
+        return {
+          key: `study-${subj.id}`,
+          label: (
+            <div className={`yn-dropdown-subject-row ${isCurrent ? "is-current" : ""}`}>
+              <span
+                className="yn-dropdown-subject-icon"
+                style={{
+                  background: subj.badgeBg,
+                  color: subj.accentColor,
+                  borderColor: `${subj.accentColor}26`,
+                }}
+              >
+                {getSubjectIcon(subj.id)}
+              </span>
+              <div className="yn-dropdown-subject-meta">
+                <div className="yn-dropdown-subject-name">{subj.name}</div>
+                <div className="yn-dropdown-subject-sub">
+                  {subj.totalQuestions} câu · {subj.chapters.length} chuyên đề
+                </div>
+              </div>
+              {isCurrent && (
+                <CheckOutlined
+                  style={{ color: "#143D60", fontSize: 12.5, flexShrink: 0 }}
+                />
+              )}
+            </div>
+          ),
+          onClick: () => {
+            onSelectSubject(subj.id, "study");
+            setSubjectsOpen(false);
+          },
+        };
+      }),
     },
   ];
 
@@ -110,20 +118,65 @@ export default function AppHeader({
         </button>
 
         <nav className="yn-desktop-nav" aria-label="Điều hướng chính">
-          {navItems.map((item) => {
-            const isActive = selectedKey === item.key;
-            return (
-              <button
-                key={item.key}
-                type="button"
-                className={`yn-nav-btn ${isActive ? "is-active" : ""}`}
-                onClick={item.onClick}
-              >
-                {item.icon}
-                <span>{item.label}</span>
-              </button>
-            );
-          })}
+          <button
+            type="button"
+            className={`yn-nav-btn ${isDashboardActive ? "is-active" : ""}`}
+            onClick={onNavigateDashboard}
+          >
+            <DashboardOutlined />
+            <span>Tổng quan</span>
+          </button>
+
+          <Dropdown
+            trigger={["click"]}
+            placement="bottomLeft"
+            open={subjectsOpen}
+            onOpenChange={setSubjectsOpen}
+            menu={{
+              items: subjectMenuItems,
+              className: "yn-subject-dropdown-menu",
+            }}
+          >
+            <button
+              type="button"
+              className={`yn-nav-btn ${isStudyActive ? "is-active" : ""} ${
+                subjectsOpen ? "is-open" : ""
+              }`}
+              aria-expanded={subjectsOpen}
+              aria-haspopup="menu"
+            >
+              <BookOutlined />
+              <span>Môn học</span>
+              {isStudyActive && activeSubjectInfo && (
+                <span
+                  className="yn-nav-subject-badge"
+                  style={{
+                    background: activeSubjectInfo.badgeBg,
+                    color: activeSubjectInfo.accentColor,
+                    border: `1px solid ${activeSubjectInfo.accentColor}33`,
+                  }}
+                >
+                  {activeSubjectInfo.code}
+                </span>
+              )}
+              <DownOutlined
+                style={{
+                  fontSize: 10.5,
+                  transition: "transform 0.16s ease",
+                  transform: subjectsOpen ? "rotate(180deg)" : "rotate(0deg)",
+                }}
+              />
+            </button>
+          </Dropdown>
+
+          <button
+            type="button"
+            className={`yn-nav-btn ${isExamActive ? "is-active" : ""}`}
+            onClick={() => onSelectSubject(activeSubject, "exam")}
+          >
+            <FileDoneOutlined />
+            <span>Thi thử</span>
+          </button>
         </nav>
 
         <div style={{ display: "flex", alignItems: "center", gap: 8, flexShrink: 0 }}>
@@ -249,20 +302,62 @@ export default function AppHeader({
           </div>
 
           <div className="yn-drawer-nav">
-            {navItems.map((it) => {
-              const isActive = selectedKey === it.key;
+            <button
+              type="button"
+              className={`yn-drawer-nav-item ${isDashboardActive ? "is-active" : ""}`}
+              onClick={() => {
+                onNavigateDashboard();
+                setDrawerOpen(false);
+              }}
+            >
+              <span className="yn-drawer-nav-icon">
+                <DashboardOutlined />
+              </span>
+              <span>Tổng quan</span>
+            </button>
+
+            <div className="yn-drawer-section-label">Môn học</div>
+
+            {SUBJECTS.map((subj) => {
+              const isCurrent = isStudyActive && activeSubject === subj.id;
               return (
                 <button
-                  key={it.key}
+                  key={subj.id}
                   type="button"
-                  className={`yn-drawer-nav-item ${isActive ? "is-active" : ""}`}
-                  onClick={it.onClick}
+                  className={`yn-drawer-nav-item ${isCurrent ? "is-active" : ""}`}
+                  onClick={() => {
+                    onSelectSubject(subj.id, "study");
+                    setDrawerOpen(false);
+                  }}
                 >
-                  <span className="yn-drawer-nav-icon">{it.icon}</span>
-                  <span>{it.label}</span>
+                  <span
+                    className="yn-drawer-nav-icon"
+                    style={{ color: isCurrent ? "#143D60" : subj.accentColor }}
+                  >
+                    {getSubjectIcon(subj.id)}
+                  </span>
+                  <span style={{ flex: 1, minWidth: 0 }}>{subj.shortName}</span>
+                  <span className="yn-drawer-subject-count tabular-nums">
+                    {subj.totalQuestions} câu
+                  </span>
                 </button>
               );
             })}
+
+            <button
+              type="button"
+              className={`yn-drawer-nav-item ${isExamActive ? "is-active" : ""}`}
+              style={{ marginTop: 4 }}
+              onClick={() => {
+                onSelectSubject(activeSubject, "exam");
+                setDrawerOpen(false);
+              }}
+            >
+              <span className="yn-drawer-nav-icon">
+                <FileDoneOutlined />
+              </span>
+              <span>Thi thử</span>
+            </button>
           </div>
 
           {totalWrong > 0 && (
