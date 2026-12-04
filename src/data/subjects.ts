@@ -1,16 +1,23 @@
 import gdqpData from "./gdqp.json";
 import gpslData from "./gpsl.json";
+import vskstData from "./vskst.json";
 import type { Question, SubjectId, SubjectInfo } from "@/types/quiz";
 
 export const GPSL_QUESTIONS: Question[] = gpslData as Question[];
 export const GDQP_QUESTIONS: Question[] = gdqpData as Question[];
+export const VSKST_QUESTIONS: Question[] = vskstData as Question[];
 
 export const ALL_QUESTIONS_BY_SUBJECT: Record<SubjectId, Question[]> = {
   gpsl: GPSL_QUESTIONS,
   gdqp: GDQP_QUESTIONS,
+  vskst: VSKST_QUESTIONS,
 };
 
-export const ALL_QUESTIONS: Question[] = [...GPSL_QUESTIONS, ...GDQP_QUESTIONS];
+export const ALL_QUESTIONS: Question[] = [
+  ...GPSL_QUESTIONS,
+  ...GDQP_QUESTIONS,
+  ...VSKST_QUESTIONS,
+];
 
 function uniqueChapters(questions: Question[]): string[] {
   const seen = new Set<string>();
@@ -49,9 +56,22 @@ export const SUBJECTS: SubjectInfo[] = [
     totalQuestions: GDQP_QUESTIONS.length,
     chapters: uniqueChapters(GDQP_QUESTIONS),
   },
+  {
+    id: "vskst",
+    code: "VS-KST",
+    name: "Vi sinh – Ký sinh trùng",
+    shortName: "Vi sinh – KST",
+    description:
+      "Gồm 4 chuyên đề trọng tâm về Cầu khuẩn gây bệnh, Virus Cúm – Sởi, Đại cương Ký sinh trùng và Giun đường ruột.",
+    accentColor: "#4338CA",
+    badgeBg: "#EEF2FF",
+    totalQuestions: VSKST_QUESTIONS.length,
+    chapters: uniqueChapters(VSKST_QUESTIONS),
+  },
 ];
 
 export const SUBJECT_MAP: Record<SubjectId, SubjectInfo> = {
   gpsl: SUBJECTS[0],
   gdqp: SUBJECTS[1],
+  vskst: SUBJECTS[2],
 };

@@ -31,7 +31,7 @@ import {
   RightOutlined,
   UnorderedListOutlined,
 } from "@ant-design/icons";
-import { ALL_QUESTIONS_BY_SUBJECT, SUBJECT_MAP } from "@/data/subjects";
+import { ALL_QUESTIONS_BY_SUBJECT, SUBJECTS, SUBJECT_MAP } from "@/data/subjects";
 import type { ExamRecord, OptionKey, Question, SubjectId } from "@/types/quiz";
 
 interface MockExamViewProps {
@@ -286,7 +286,9 @@ export default function MockExamView({
   // PHASE 1: SETUP
   // =========================================================
   if (phase === "setup") {
-    const presetCounts = [20, 40, 50].filter((n) => n < filteredPool.length);
+    const presetCounts = (
+      filteredPool.length <= 50 ? [10, 20, 30] : [20, 40, 50]
+    ).filter((n) => n < filteredPool.length);
 
     return (
       <div className="yn-container" style={{ maxWidth: 680 }}>
@@ -317,10 +319,10 @@ export default function MockExamView({
                 value={subjectId}
                 onChange={(val) => onChangeSubject(val as SubjectId)}
                 style={{ width: "100%" }}
-                options={[
-                  { label: "Giải phẫu – Sinh lý (250 câu)", value: "gpsl" },
-                  { label: "Giáo dục Quốc phòng – An ninh (120 câu)", value: "gdqp" },
-                ]}
+                options={SUBJECTS.map((s) => ({
+                  label: `${s.name} (${s.totalQuestions} câu)`,
+                  value: s.id,
+                }))}
               />
             </div>
 

@@ -8,6 +8,7 @@ import {
   CheckCircleFilled,
   CloseCircleFilled,
   ExclamationCircleOutlined,
+  ExperimentOutlined,
   LeftOutlined,
   MedicineBoxOutlined,
   RedoOutlined,
@@ -75,7 +76,11 @@ export default function WrongReviewView({
     () => computeStats(ALL_QUESTIONS_BY_SUBJECT.gdqp, store.questions).wrong,
     [store.questions]
   );
-  const totalWrongCount = gpslWrongCount + gdqpWrongCount;
+  const vskstWrongCount = useMemo(
+    () => computeStats(ALL_QUESTIONS_BY_SUBJECT.vskst, store.questions).wrong,
+    [store.questions]
+  );
+  const totalWrongCount = gpslWrongCount + gdqpWrongCount + vskstWrongCount;
 
   const questionById = useMemo(
     () => new Map(ALL_QUESTIONS.map((q) => [q.id, q])),
@@ -298,6 +303,17 @@ export default function WrongReviewView({
             <SafetyCertificateOutlined />
             <span>GDQP – An ninh</span>
             <span className="yn-tab-count tabular-nums">({gdqpWrongCount})</span>
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={subjectFilter === "vskst"}
+            className={`yn-filter-tab ${subjectFilter === "vskst" ? "is-active" : ""}`}
+            onClick={() => handleSwitchFilter("vskst")}
+          >
+            <ExperimentOutlined />
+            <span>Vi sinh – KST</span>
+            <span className="yn-tab-count tabular-nums">({vskstWrongCount})</span>
           </button>
         </div>
       </div>

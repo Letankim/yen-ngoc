@@ -6,6 +6,7 @@ import {
   CloseOutlined,
   DashboardOutlined,
   ExclamationCircleOutlined,
+  ExperimentOutlined,
   FileDoneOutlined,
   LogoutOutlined,
   MenuOutlined,
@@ -72,6 +73,15 @@ export default function AppHeader({
       label: "GDQP – An ninh",
       onClick: () => {
         onSelectSubject("gdqp", "study");
+        setDrawerOpen(false);
+      },
+    },
+    {
+      key: "study-vskst",
+      icon: <ExperimentOutlined />,
+      label: "Vi sinh – KST",
+      onClick: () => {
+        onSelectSubject("vskst", "study");
         setDrawerOpen(false);
       },
     },
