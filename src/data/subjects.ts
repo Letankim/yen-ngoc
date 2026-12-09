@@ -1,22 +1,26 @@
 import gdqpData from "./gdqp.json";
 import gpslData from "./gpsl.json";
+import tinhocData from "./tinhoc.json";
 import vskstData from "./vskst.json";
 import type { Question, SubjectId, SubjectInfo } from "@/types/quiz";
 
 export const GPSL_QUESTIONS: Question[] = gpslData as Question[];
 export const GDQP_QUESTIONS: Question[] = gdqpData as Question[];
 export const VSKST_QUESTIONS: Question[] = vskstData as Question[];
+export const TINHOC_QUESTIONS: Question[] = tinhocData as Question[];
 
 export const ALL_QUESTIONS_BY_SUBJECT: Record<SubjectId, Question[]> = {
   gpsl: GPSL_QUESTIONS,
   gdqp: GDQP_QUESTIONS,
   vskst: VSKST_QUESTIONS,
+  tinhoc: TINHOC_QUESTIONS,
 };
 
 export const ALL_QUESTIONS: Question[] = [
   ...GPSL_QUESTIONS,
   ...GDQP_QUESTIONS,
   ...VSKST_QUESTIONS,
+  ...TINHOC_QUESTIONS,
 ];
 
 function uniqueChapters(questions: Question[]): string[] {
@@ -68,10 +72,23 @@ export const SUBJECTS: SubjectInfo[] = [
     totalQuestions: VSKST_QUESTIONS.length,
     chapters: uniqueChapters(VSKST_QUESTIONS),
   },
+  {
+    id: "tinhoc",
+    code: "TIN",
+    name: "Tin học",
+    shortName: "Tin học",
+    description:
+      "Gồm 6 chương Năng lực số từ An toàn số, Quản lý tệp, Soạn thảo văn bản, Bảng tính, Trình chiếu đến Cộng tác trực tuyến.",
+    accentColor: "#0369A1",
+    badgeBg: "#F0F9FF",
+    totalQuestions: TINHOC_QUESTIONS.length,
+    chapters: uniqueChapters(TINHOC_QUESTIONS),
+  },
 ];
 
 export const SUBJECT_MAP: Record<SubjectId, SubjectInfo> = {
   gpsl: SUBJECTS[0],
   gdqp: SUBJECTS[1],
   vskst: SUBJECTS[2],
+  tinhoc: SUBJECTS[3],
 };

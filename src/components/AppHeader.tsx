@@ -11,6 +11,7 @@ import {
   ExclamationCircleOutlined,
   ExperimentOutlined,
   FileDoneOutlined,
+  LaptopOutlined,
   LogoutOutlined,
   MenuOutlined,
   MedicineBoxOutlined,
@@ -28,6 +29,8 @@ function getSubjectIcon(subjectId: SubjectId) {
       return <SafetyCertificateOutlined />;
     case "vskst":
       return <ExperimentOutlined />;
+    case "tinhoc":
+      return <LaptopOutlined />;
     default:
       return <BookOutlined />;
   }
