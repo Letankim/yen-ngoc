@@ -12,6 +12,7 @@ import {
   ExperimentOutlined,
   EyeOutlined,
   FileDoneOutlined,
+  LaptopOutlined,
   MedicineBoxOutlined,
   ReadOutlined,
   SafetyCertificateOutlined,
@@ -59,6 +60,7 @@ export default function DashboardView({
       gpsl: computeStats(ALL_QUESTIONS_BY_SUBJECT.gpsl, store.questions),
       gdqp: computeStats(ALL_QUESTIONS_BY_SUBJECT.gdqp, store.questions),
       vskst: computeStats(ALL_QUESTIONS_BY_SUBJECT.vskst, store.questions),
+      tinhoc: computeStats(ALL_QUESTIONS_BY_SUBJECT.tinhoc, store.questions),
     }),
     [store.questions]
   );
@@ -138,6 +140,14 @@ export default function DashboardView({
             style={{ background: "#4338CA", borderColor: "#4338CA" }}
           >
             Vi sinh – KST
+          </Button>
+          <Button
+            type="primary"
+            icon={<LaptopOutlined />}
+            onClick={() => onOpenStudy("tinhoc", { status: "all" })}
+            style={{ background: "#0369A1", borderColor: "#0369A1" }}
+          >
+            Tin học
           </Button>
         </div>
       </div>
@@ -306,9 +316,11 @@ export default function DashboardView({
               ? MedicineBoxOutlined
               : subj.id === "gdqp"
               ? SafetyCertificateOutlined
-              : ExperimentOutlined;
+              : subj.id === "vskst"
+              ? ExperimentOutlined
+              : LaptopOutlined;
           return (
-            <Col xs={24} md={12} xl={8} key={subj.id}>
+            <Col xs={24} md={12} key={subj.id}>
               <div
                 className="yn-panel"
                 style={{
@@ -497,6 +509,16 @@ export default function DashboardView({
                 >
                   <ExperimentOutlined />
                   <span>Vi sinh – KST</span>
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={chapterTab === "tinhoc"}
+                  className={`yn-filter-tab ${chapterTab === "tinhoc" ? "is-active" : ""}`}
+                  onClick={() => setChapterTab("tinhoc")}
+                >
+                  <LaptopOutlined />
+                  <span>Tin học</span>
                 </button>
               </div>
             </div>

@@ -8,7 +8,7 @@ import type {
 } from "@/types/quiz";
 
 const VALID_OPTIONS = new Set<string>(["A", "B", "C", "D"]);
-const VALID_SUBJECTS = new Set<string>(["gpsl", "gdqp", "vskst"]);
+const VALID_SUBJECTS = new Set<string>(["gpsl", "gdqp", "vskst", "tinhoc"]);
 
 function inferSubjectId(questionId: string, explicit?: string): SubjectId {
   if (explicit && VALID_SUBJECTS.has(explicit)) {
@@ -16,6 +16,7 @@ function inferSubjectId(questionId: string, explicit?: string): SubjectId {
   }
   if (questionId.startsWith("gdqp-")) return "gdqp";
   if (questionId.startsWith("vskst-")) return "vskst";
+  if (questionId.startsWith("tinhoc-")) return "tinhoc";
   return "gpsl";
 }
 

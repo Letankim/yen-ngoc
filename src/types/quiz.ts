@@ -1,4 +1,4 @@
-export type SubjectId = "gpsl" | "gdqp" | "vskst";
+export type SubjectId = "gpsl" | "gdqp" | "vskst" | "tinhoc";
 
 export type OptionKey = "A" | "B" | "C" | "D";
 

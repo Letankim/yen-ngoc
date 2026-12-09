@@ -9,6 +9,7 @@ import {
   CloseCircleFilled,
   ExclamationCircleOutlined,
   ExperimentOutlined,
+  LaptopOutlined,
   LeftOutlined,
   MedicineBoxOutlined,
   RedoOutlined,
@@ -80,7 +81,12 @@ export default function WrongReviewView({
     () => computeStats(ALL_QUESTIONS_BY_SUBJECT.vskst, store.questions).wrong,
     [store.questions]
   );
-  const totalWrongCount = gpslWrongCount + gdqpWrongCount + vskstWrongCount;
+  const tinhocWrongCount = useMemo(
+    () => computeStats(ALL_QUESTIONS_BY_SUBJECT.tinhoc, store.questions).wrong,
+    [store.questions]
+  );
+  const totalWrongCount =
+    gpslWrongCount + gdqpWrongCount + vskstWrongCount + tinhocWrongCount;
 
   const questionById = useMemo(
     () => new Map(ALL_QUESTIONS.map((q) => [q.id, q])),
@@ -314,6 +320,17 @@ export default function WrongReviewView({
             <ExperimentOutlined />
             <span>Vi sinh – KST</span>
             <span className="yn-tab-count tabular-nums">({vskstWrongCount})</span>
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={subjectFilter === "tinhoc"}
+            className={`yn-filter-tab ${subjectFilter === "tinhoc" ? "is-active" : ""}`}
+            onClick={() => handleSwitchFilter("tinhoc")}
+          >
+            <LaptopOutlined />
+            <span>Tin học</span>
+            <span className="yn-tab-count tabular-nums">({tinhocWrongCount})</span>
           </button>
         </div>
       </div>

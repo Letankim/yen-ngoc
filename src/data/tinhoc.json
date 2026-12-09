@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "tinhoc-1",
+    "subjectId": "tinhoc",
+    "number": 1,
+    "type": "mcq",
+    "chapter": "Chương I: Công nghệ thông tin, dữ liệu và an toàn số",
+    "question": "Dãy số “7; 8,5; 6” chưa ghi rõ là điểm môn nào, của ai. Dãy số này thuộc loại nào?",
+    "options": {
+      "A": "Thông tin",
+      "B": "Dữ liệu",
+      "C": "Phần mềm ứng dụng",
+      "D": "Phần cứng"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. Dữ liệu (Xem lại giáo trình mục 1.1.1)."
+  },
+  {
+    "id": "tinhoc-2",
+    "subjectId": "tinhoc",
+    "number": 2,
+    "type": "mcq",
+    "chapter": "Chương I: Công nghệ thông tin, dữ liệu và an toàn số",
+    "question": "Thứ tự đúng của ba bước xử lý thông tin bằng máy tính là:",
+    "options": {
+      "A": "Xuất → Nhập → Xử lý",
+      "B": "Nhập → Xuất → Xử lý",
+      "C": "Nhập → Xử lý → Xuất",
+      "D": "Xử lý → Xuất → Nhập"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. Nhập → Xử lý → Xuất (Xem lại giáo trình mục 1.1.1.3)."
+  },
+  {
+    "id": "tinhoc-3",
+    "subjectId": "tinhoc",
+    "number": 3,
+    "type": "mcq",
+    "chapter": "Chương I: Công nghệ thông tin, dữ liệu và an toàn số",
+    "question": "Phát biểu nào sau đây đúng về bộ nhớ trong (RAM)?",
+    "options": {
+      "A": "Là thiết bị dùng để in kết quả ra giấy",
+      "B": "Là nơi lưu lâu dài hệ điều hành và các tệp của người dùng",
+      "C": "Là “bộ não” thực hiện tính toán và điều khiển máy",
+      "D": "Lưu tạm dữ liệu khi máy đang chạy, mất dữ liệu khi tắt máy"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. Lưu tạm dữ liệu khi máy đang chạy, mất dữ liệu khi tắt máy (Xem lại giáo trình mục 1.2.1.2)."
+  },
+  {
+    "id": "tinhoc-4",
+    "subjectId": "tinhoc",
+    "number": 4,
+    "type": "mcq",
+    "chapter": "Chương I: Công nghệ thông tin, dữ liệu và an toàn số",
+    "question": "Phần mềm nào sau đây là phần mềm hệ thống?",
+    "options": {
+      "A": "Windows 10",
+      "B": "Microsoft Word",
+      "C": "Zalo",
+      "D": "Google Chrome"
+    },
+    "answer": "A",
+    "explanation": "Windows 10 là phần mềm hệ thống (hệ điều hành) giúp quản lý phần cứng và điều phối các phần mềm ứng dụng."
+  },
+  {
+    "id": "tinhoc-5",
+    "subjectId": "tinhoc",
+    "number": 5,
+    "type": "mcq",
+    "chapter": "Chương I: Công nghệ thông tin, dữ liệu và an toàn số",
+    "question": "Theo giáo trình, 1 GB bằng bao nhiêu?",
+    "options": {
+      "A": "1000 KB",
+      "B": "1024 byte",
+      "C": "1024 MB",
+      "D": "1024 TB"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. 1024 MB (Xem lại giáo trình mục 1.2.2.1)."
+  },
+  {
+    "id": "tinhoc-6",
+    "subjectId": "tinhoc",
+    "number": 6,
+    "type": "mcq",
+    "chapter": "Chương I: Công nghệ thông tin, dữ liệu và an toàn số",
+    "question": "Điều nào sau đây KHÔNG phải là lỗi thường gặp của trí tuệ nhân tạo tạo sinh?",
+    "options": {
+      "A": "Bịa thông tin",
+      "B": "Tự động xóa tệp trong máy tính của người dùng",
+      "C": "Dùng thông tin cũ",
+      "D": "Câu trả lời thiên lệch"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. Tự động xóa tệp trong máy tính của người dùng (Xem lại giáo trình mục 1.1.3.3)."
+  },
+  {
+    "id": "tinhoc-7",
+    "subjectId": "tinhoc",
+    "number": 7,
+    "type": "mcq",
+    "chapter": "Chương I: Công nghệ thông tin, dữ liệu và an toàn số",
+    "question": "Mật khẩu nào sau đây mạnh nhất?",
+    "options": {
+      "A": "NguyenVanAn2008",
+      "B": "123456789012",
+      "C": "Toi@HocNangLucSo-2026",
+      "D": "matkhaucuatoi"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. Toi@HocNangLucSo-2026 (Xem lại giáo trình mục 1.3.1.2)."
+  },
+  {
+    "id": "tinhoc-8",
+    "subjectId": "tinhoc",
+    "number": 8,
+    "type": "mcq",
+    "chapter": "Chương I: Công nghệ thông tin, dữ liệu và an toàn số",
+    "question": "Một người gọi điện tự xưng là nhân viên ngân hàng, yêu cầu em đọc mã OTP vừa nhận để “hủy giao dịch lạ”. Em nên làm gì?",
+    "options": {
+      "A": "Không cung cấp OTP, cúp máy và gọi tổng đài chính thức của ngân hàng để kiểm tra",
+      "B": "Đọc mã OTP vì đang gấp",
+      "C": "Gửi mã OTP qua tin nhắn cho nhanh",
+      "D": "Hỏi họ tên người gọi rồi đọc mã OTP"
+    },
+    "answer": "A",
+    "explanation": "Không bao giờ cung cấp mã OTP cho người lạ qua điện thoại; cần cúp máy và gọi trực tiếp tổng đài chính thức của ngân hàng để xác minh."
+  },
+  {
+    "id": "tinhoc-9",
+    "subjectId": "tinhoc",
+    "number": 9,
+    "type": "mcq",
+    "chapter": "Chương I: Công nghệ thông tin, dữ liệu và an toàn số",
+    "question": "Câu nào sau đây là thông tin (đã được xử lý, có ý nghĩa)?",
+    "options": {
+      "A": "“Hôm nay bán được 3 ly nước, doanh thu 50.000 đồng”",
+      "B": "15.000; 20.000; 15.000",
+      "C": "120; 35; 0",
+      "D": "37,5; 38,2; 39,0"
+    },
+    "answer": "A",
+    "explanation": "Thông tin là dữ liệu đã được xử lý, đặt trong ngữ cảnh cụ thể và mang lại ý nghĩa rõ ràng."
+  },
+  {
+    "id": "tinhoc-10",
+    "subjectId": "tinhoc",
+    "number": 10,
+    "type": "mcq",
+    "chapter": "Chương I: Công nghệ thông tin, dữ liệu và an toàn số",
+    "question": "Thiết bị nào sau đây là thiết bị vào (dùng để nhập dữ liệu)?",
+    "options": {
+      "A": "Máy in",
+      "B": "Loa",
+      "C": "Máy quét",
+      "D": "Màn hình"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. Máy quét (Xem lại giáo trình mục 1.2.1.2)."
+  },
+  {
+    "id": "tinhoc-11",
+    "subjectId": "tinhoc",
+    "number": 11,
+    "type": "mcq",
+    "chapter": "Chương I: Công nghệ thông tin, dữ liệu và an toàn số",
+    "question": "Bộ phận nào lưu lâu dài hệ điều hành, phần mềm và tệp của người dùng?",
+    "options": {
+      "A": "RAM",
+      "B": "Ổ cứng HDD hoặc ổ SSD",
+      "C": "CPU",
+      "D": "Bàn phím"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. Ổ cứng HDD hoặc ổ SSD (Xem lại giáo trình mục 1.2.1.2)."
+  },
+  {
+    "id": "tinhoc-12",
+    "subjectId": "tinhoc",
+    "number": 12,
+    "type": "mcq",
+    "chapter": "Chương I: Công nghệ thông tin, dữ liệu và an toàn số",
+    "question": "Phần mềm nào sau đây là phần mềm nguồn mở?",
+    "options": {
+      "A": "Windows 10",
+      "B": "Microsoft Word",
+      "C": "Microsoft Excel",
+      "D": "LibreOffice"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. LibreOffice (Xem lại giáo trình mục 1.2.1.3)."
+  },
+  {
+    "id": "tinhoc-13",
+    "subjectId": "tinhoc",
+    "number": 13,
+    "type": "mcq",
+    "chapter": "Chương I: Công nghệ thông tin, dữ liệu và an toàn số",
+    "question": "Một USB 16 GB, mỗi video có dung lượng khoảng 500 MB. USB chứa được khoảng bao nhiêu video?",
+    "options": {
+      "A": "Khoảng 32 video",
+      "B": "Khoảng 320 video",
+      "C": "Khoảng 3 video",
+      "D": "Khoảng 160 video"
+    },
+    "answer": "A",
+    "explanation": "1 GB = 1024 MB nên 16 GB = 16.384 MB; chia cho 500 MB mỗi video được khoảng 32 video."
+  },
+  {
+    "id": "tinhoc-14",
+    "subjectId": "tinhoc",
+    "number": 14,
+    "type": "mcq",
+    "chapter": "Chương I: Công nghệ thông tin, dữ liệu và an toàn số",
+    "question": "Tệp BaiGiang.pptx thuộc loại tệp nào?",
+    "options": {
+      "A": "Văn bản",
+      "B": "Bảng tính",
+      "C": "Bài trình chiếu",
+      "D": "Hình ảnh"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. Bài trình chiếu (Xem lại giáo trình mục 1.2.3.1)."
+  },
+  {
+    "id": "tinhoc-15",
+    "subjectId": "tinhoc",
+    "number": 15,
+    "type": "mcq",
+    "chapter": "Chương I: Công nghệ thông tin, dữ liệu và an toàn số",
+    "question": "Em cần nhờ ChatGPT soạn thư trả lời một khách hàng. Cách làm đúng là:",
+    "options": {
+      "A": "Dán nguyên email có họ tên, số điện thoại, địa chỉ của khách",
+      "B": "Chụp ảnh giấy tờ của khách gửi cho AI",
+      "C": "Gửi mật khẩu hộp thư để AI tự trả lời",
+      "D": "Bỏ hoặc thay các thông tin nhận dạng bằng thông tin giả trước khi nhập vào AI"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. Bỏ hoặc thay các thông tin nhận dạng bằng thông tin giả trước khi nhập vào AI (Xem lại giáo trình mục 1.3.1.3)."
+  },
+  {
+    "id": "tinhoc-16",
+    "subjectId": "tinhoc",
+    "number": 16,
+    "type": "mcq",
+    "chapter": "Chương I: Công nghệ thông tin, dữ liệu và an toàn số",
+    "question": "Trong cuộc gọi video, “người anh” xin chuyển tiền gấp, hình ảnh hơi mờ, khẩu hình không khớp tiếng nói, cuộc gọi rất ngắn rồi tắt. Em nên làm gì?",
+    "options": {
+      "A": "Chuyển tiền ngay vì là người thân",
+      "B": "Gọi lại bằng số điện thoại quen thuộc để xác nhận",
+      "C": "Gửi mã OTP để người đó tự xác minh",
+      "D": "Đăng lên mạng xã hội để hỏi mọi người"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. Gọi lại bằng số điện thoại quen thuộc để xác nhận (Xem lại giáo trình mục 1.3.2.3)."
+  },
+  {
+    "id": "tinhoc-17",
+    "subjectId": "tinhoc",
+    "number": 17,
+    "type": "mcq",
+    "chapter": "Chương I: Công nghệ thông tin, dữ liệu và an toàn số",
+    "question": "Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 có hiệu lực từ ngày nào?",
+    "options": {
+      "A": "01/7/2026",
+      "B": "14/10/2025",
+      "C": "01/01/2026",
+      "D": "26/6/2025"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. 01/01/2026 (Xem lại giáo trình mục 1.3.1.1)."
+  },
+  {
+    "id": "tinhoc-18",
+    "subjectId": "tinhoc",
+    "number": 18,
+    "type": "mcq",
+    "chapter": "Chương I: Công nghệ thông tin, dữ liệu và an toàn số",
+    "question": "Bạn em đã biết mật khẩu Gmail của em nhưng vẫn không đăng nhập được khi dùng một máy tính lạ. Tính năng nào đã bảo vệ tài khoản của em?",
+    "options": {
+      "A": "Cửa sổ ẩn danh của Chrome",
+      "B": "Bộ gõ Unikey",
+      "C": "Xác minh 2 bước",
+      "D": "Thùng rác (Recycle Bin)"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. Xác minh 2 bước (Xem lại giáo trình mục 1.3.1.2)."
+  },
+  {
+    "id": "tinhoc-19",
+    "subjectId": "tinhoc",
+    "number": 19,
+    "type": "mcq",
+    "chapter": "Chương II: Sử dụng máy tính, hệ điều hành và quản lý tệp",
+    "question": "Tổ hợp phím Windows + L dùng để làm gì?",
+    "options": {
+      "A": "Hiện màn hình nền",
+      "B": "Khóa màn hình, các tệp đang mở vẫn được giữ nguyên",
+      "C": "Mở File Explorer",
+      "D": "Chụp một phần màn hình"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. Khóa màn hình, các tệp đang mở vẫn được giữ nguyên (Xem lại giáo trình mục 2.1.1.2)."
+  },
+  {
+    "id": "tinhoc-20",
+    "subjectId": "tinhoc",
+    "number": 20,
+    "type": "mcq",
+    "chapter": "Chương II: Sử dụng máy tính, hệ điều hành và quản lý tệp",
+    "question": "Tổ hợp phím nào xóa tệp vĩnh viễn, không đưa vào Thùng rác?",
+    "options": {
+      "A": "Delete",
+      "B": "Ctrl + Z",
+      "C": "Ctrl + X",
+      "D": "Shift + Delete"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. Shift + Delete (Xem lại giáo trình mục 2.2.2.3)."
+  },
+  {
+    "id": "tinhoc-21",
+    "subjectId": "tinhoc",
+    "number": 21,
+    "type": "mcq",
+    "chapter": "Chương II: Sử dụng máy tính, hệ điều hành và quản lý tệp",
+    "question": "Trước khi rút USB khỏi máy tính, em cần làm gì?",
+    "options": {
+      "A": "Rút ngay sau khi chép xong",
+      "B": "Tắt màn hình máy tính",
+      "C": "Chọn Safely Remove Hardware and Eject Media, chọn Eject, chờ thông báo an toàn rồi mới rút",
+      "D": "Xóa hết tệp trong USB"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. Chọn Safely Remove Hardware and Eject Media, chọn Eject, chờ thông báo an toàn rồi mới rút (Xem lại giáo trình mục 2.3.2.1)."
+  },
+  {
+    "id": "tinhoc-22",
+    "subjectId": "tinhoc",
+    "number": 22,
+    "type": "mcq",
+    "chapter": "Chương II: Sử dụng máy tính, hệ điều hành và quản lý tệp",
+    "question": "Tên tệp nào sau đây đặt đúng quy ước đã học?",
+    "options": {
+      "A": "Ch2_BaiTap1_NguyenVanAn.docx",
+      "B": "bai tap cua em.docx",
+      "C": "bai*tap?.docx",
+      "D": "Bài tập chương 2.docx"
+    },
+    "answer": "A",
+    "explanation": "Tên tệp đặt đúng quy ước không dấu, không khoảng trắng, không dùng ký tự đặc biệt (*, ?) và thể hiện rõ bài tập, người làm."
+  },
+  {
+    "id": "tinhoc-23",
+    "subjectId": "tinhoc",
+    "number": 23,
+    "type": "mcq",
+    "chapter": "Chương II: Sử dụng máy tính, hệ điều hành và quản lý tệp",
+    "question": "Em gõ tiếng Việt bằng Unikey nhưng chữ hiện ra bị lỗi như “hoÌ£c sinh”. Em cần kiểm tra thiết lập nào?",
+    "options": {
+      "A": "Kiểu gõ có phải Telex không",
+      "B": "Độ phân giải màn hình",
+      "C": "Ngôn ngữ của Windows",
+      "D": "Bảng mã có phải Unicode không"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. Bảng mã có phải Unicode không (Xem lại giáo trình mục 2.1.3.2)."
+  },
+  {
+    "id": "tinhoc-24",
+    "subjectId": "tinhoc",
+    "number": 24,
+    "type": "mcq",
+    "chapter": "Chương II: Sử dụng máy tính, hệ điều hành và quản lý tệp",
+    "question": "Để gom một thư mục bài tập thành tệp .zip, em thực hiện thao tác nào?",
+    "options": {
+      "A": "Nhấn chuột phải → Extract All…",
+      "B": "Nhấn chuột phải → Send to → Compressed (zipped) folder",
+      "C": "Nhấn chuột phải → Rename",
+      "D": "Nhấn chuột phải → Properties"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. Nhấn chuột phải → Send to → Compressed (zipped) folder (Xem lại giáo trình mục 2.2.3.3)."
+  },
+  {
+    "id": "tinhoc-25",
+    "subjectId": "tinhoc",
+    "number": 25,
+    "type": "mcq",
+    "chapter": "Chương II: Sử dụng máy tính, hệ điều hành và quản lý tệp",
+    "question": "Em nối máy tính với máy chiếu và muốn màn hình máy tính và máy chiếu hiển thị giống nhau. Em nhấn Windows + P rồi chọn chế độ nào?",
+    "options": {
+      "A": "Duplicate",
+      "B": "Extend",
+      "C": "PC screen only",
+      "D": "Second screen only"
+    },
+    "answer": "A",
+    "explanation": "Chế độ Duplicate nhân bản hình ảnh để màn hình máy tính và máy chiếu hiển thị giống nhau."
+  },
+  {
+    "id": "tinhoc-26",
+    "subjectId": "tinhoc",
+    "number": 26,
+    "type": "mcq",
+    "chapter": "Chương II: Sử dụng máy tính, hệ điều hành và quản lý tệp",
+    "question": "Đường dẫn D:\\HocTap\\NangLucSo\\Chuong2\\BaiTap1.docx cho biết điều gì?",
+    "options": {
+      "A": "Thư mục Chuong2 nằm trong tệp BaiTap1.docx",
+      "B": "Tệp BaiTap1.docx nằm trong thư mục Chuong2, thuộc NangLucSo, thuộc HocTap trên ổ đĩa D",
+      "C": "Ổ đĩa D nằm trong thư mục HocTap",
+      "D": "Tệp BaiTap1.docx đang nằm trên USB"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. Tệp BaiTap1.docx nằm trong thư mục Chuong2, thuộc NangLucSo, thuộc HocTap trên ổ đĩa D (Xem lại giáo trình mục 2.2.1)."
+  },
+  {
+    "id": "tinhoc-27",
+    "subjectId": "tinhoc",
+    "number": 27,
+    "type": "mcq",
+    "chapter": "Chương II: Sử dụng máy tính, hệ điều hành và quản lý tệp",
+    "question": "Để chọn nhiều tệp không nằm cạnh nhau trong File Explorer, em làm thế nào?",
+    "options": {
+      "A": "Nhấn đúp từng tệp",
+      "B": "Giữ phím Alt và nhấn chuột",
+      "C": "Nhấn tổ hợp Ctrl + Z",
+      "D": "Giữ phím Ctrl và nhấn chuột vào từng tệp"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. Giữ phím Ctrl và nhấn chuột vào từng tệp (Xem lại giáo trình mục 2.2.2.2)."
+  },
+  {
+    "id": "tinhoc-28",
+    "subjectId": "tinhoc",
+    "number": 28,
+    "type": "mcq",
+    "chapter": "Chương II: Sử dụng máy tính, hệ điều hành và quản lý tệp",
+    "question": "Khi đổi tên tệp BaoCao.docx, em cần lưu ý điều gì?",
+    "options": {
+      "A": "Giữ nguyên phần mở rộng .docx, chỉ đổi phần tên",
+      "B": "Xóa luôn phần .docx cho gọn",
+      "C": "Đổi phần .docx thành .exe",
+      "D": "Thêm dấu * và ? vào tên cho nổi bật"
+    },
+    "answer": "A",
+    "explanation": "Phần mở rộng (.docx) xác định định dạng tệp, vì vậy khi đổi tên cần giữ nguyên phần mở rộng và chỉ sửa phần tên trước dấu chấm."
+  },
+  {
+    "id": "tinhoc-29",
+    "subjectId": "tinhoc",
+    "number": 29,
+    "type": "mcq",
+    "chapter": "Chương II: Sử dụng máy tính, hệ điều hành và quản lý tệp",
+    "question": "Để gỡ bỏ một phần mềm không dùng nữa trên Windows 10, em làm thế nào?",
+    "options": {
+      "A": "Nhấn Delete lên tệp cài đặt",
+      "B": "Rút điện máy tính",
+      "C": "Nhấn Windows + I, chọn Apps, chọn phần mềm rồi nhấn Uninstall",
+      "D": "Nhấn Shift + Delete lên biểu tượng ngoài màn hình nền"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. Nhấn Windows + I, chọn Apps, chọn phần mềm rồi nhấn Uninstall (Xem lại giáo trình mục 2.3.1.2)."
+  },
+  {
+    "id": "tinhoc-30",
+    "subjectId": "tinhoc",
+    "number": 30,
+    "type": "mcq",
+    "chapter": "Chương II: Sử dụng máy tính, hệ điều hành và quản lý tệp",
+    "question": "Để chụp một phần màn hình rồi dán vào Word, em làm thế nào?",
+    "options": {
+      "A": "Nhấn Ctrl + P rồi chọn Print",
+      "B": "Nhấn Windows + Shift + S, kéo chọn vùng cần chụp, rồi nhấn Ctrl + V trong Word",
+      "C": "Nhấn Windows + L rồi chụp bằng điện thoại",
+      "D": "Nhấn Alt + Tab"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. Nhấn Windows + Shift + S, kéo chọn vùng cần chụp, rồi nhấn Ctrl + V trong Word (Xem lại giáo trình mục 2.3.3)."
+  },
+  {
+    "id": "tinhoc-31",
+    "subjectId": "tinhoc",
+    "number": 31,
+    "type": "mcq",
+    "chapter": "Chương II: Sử dụng máy tính, hệ điều hành và quản lý tệp",
+    "question": "Nguồn nào sau đây an toàn để tải và cài đặt phần mềm?",
+    "options": {
+      "A": "Trang “phần mềm miễn phí” không rõ nguồn gốc",
+      "B": "Bản “bẻ khóa” (crack) được chia sẻ trên mạng",
+      "C": "Tệp .exe do người lạ gửi qua tin nhắn",
+      "D": "Trang web chính thức của nhà sản xuất hoặc Microsoft Store"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. Trang web chính thức của nhà sản xuất hoặc Microsoft Store (Xem lại giáo trình mục 2.3.1.1)."
+  },
+  {
+    "id": "tinhoc-32",
+    "subjectId": "tinhoc",
+    "number": 32,
+    "type": "mcq",
+    "chapter": "Chương II: Sử dụng máy tính, hệ điều hành và quản lý tệp",
+    "question": "Quy trình tắt máy đúng trên Windows 10 là:",
+    "options": {
+      "A": "Lưu tệp, đóng chương trình, chọn Start → Power → Shut down, chờ máy tắt hẳn",
+      "B": "Rút điện khi xong việc",
+      "C": "Giữ nút nguồn 5 giây mỗi lần tắt máy",
+      "D": "Chỉ cần tắt màn hình"
+    },
+    "answer": "A",
+    "explanation": "Lưu tệp, đóng ứng dụng rồi chọn Start → Power → Shut down giúp tắt máy an toàn, tránh mất dữ liệu và lỗi hệ điều hành."
+  },
+  {
+    "id": "tinhoc-33",
+    "subjectId": "tinhoc",
+    "number": 33,
+    "type": "mcq",
+    "chapter": "Chương II: Sử dụng máy tính, hệ điều hành và quản lý tệp",
+    "question": "Để phòng khi máy tính hỏng hoặc mất USB, em nên sao lưu thư mục học tập như thế nào?",
+    "options": {
+      "A": "Chỉ lưu trên màn hình nền (Desktop)",
+      "B": "Chỉ lưu trong một chiếc USB",
+      "C": "Gửi tệp cho bạn giữ hộ",
+      "D": "Sao lưu ít nhất ở hai nơi, ví dụ USB và Google Drive"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. Sao lưu ít nhất ở hai nơi, ví dụ USB và Google Drive (Xem lại giáo trình mục 2.4.2.2)."
+  },
+  {
+    "id": "tinhoc-34",
+    "subjectId": "tinhoc",
+    "number": 34,
+    "type": "mcq",
+    "chapter": "Chương III: Xử lý văn bản cơ bản",
+    "question": "Văn bản Word được lưu mặc định với phần mở rộng nào?",
+    "options": {
+      "A": ".xlsx",
+      "B": ".pptx",
+      "C": ".docx",
+      "D": ".pdf"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. .docx (Xem lại giáo trình mục 3.1.1.2)."
+  },
+  {
+    "id": "tinhoc-35",
+    "subjectId": "tinhoc",
+    "number": 35,
+    "type": "mcq",
+    "chapter": "Chương III: Xử lý văn bản cơ bản",
+    "question": "Trong hộp thoại Find and Replace, nút nào thay thế tất cả các vị trí tìm thấy cùng một lúc?",
+    "options": {
+      "A": "Replace All",
+      "B": "Find Next",
+      "C": "Replace",
+      "D": "Cancel"
+    },
+    "answer": "A",
+    "explanation": "Nút Replace All trong hộp thoại Find and Replace thay thế đồng loạt toàn bộ các vị trí tìm thấy."
+  },
+  {
+    "id": "tinhoc-36",
+    "subjectId": "tinhoc",
+    "number": 36,
+    "type": "mcq",
+    "chapter": "Chương III: Xử lý văn bản cơ bản",
+    "question": "Muốn chọn nhanh cả một đoạn văn bằng chuột, em thao tác thế nào?",
+    "options": {
+      "A": "Nhấn đúp chuột vào đoạn",
+      "B": "Nhấn chuột ba lần liên tiếp vào đoạn",
+      "C": "Nhấn chuột phải vào đoạn",
+      "D": "Nhấn tổ hợp Ctrl + Z"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. Nhấn chuột ba lần liên tiếp vào đoạn (Xem lại giáo trình mục 3.1.2.2)."
+  },
+  {
+    "id": "tinhoc-37",
+    "subjectId": "tinhoc",
+    "number": 37,
+    "type": "mcq",
+    "chapter": "Chương III: Xử lý văn bản cơ bản",
+    "question": "Tổ hợp phím nào dùng để căn giữa đoạn văn?",
+    "options": {
+      "A": "Ctrl + L",
+      "B": "Ctrl + R",
+      "C": "Ctrl + J",
+      "D": "Ctrl + E"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. Ctrl + E (Xem lại giáo trình mục 3.2.2)."
+  },
+  {
+    "id": "tinhoc-38",
+    "subjectId": "tinhoc",
+    "number": 38,
+    "type": "mcq",
+    "chapter": "Chương III: Xử lý văn bản cơ bản",
+    "question": "Muốn thụt đầu dòng 1 cm cho đoạn văn, trong hộp thoại Paragraph em thiết lập ở đâu?",
+    "options": {
+      "A": "Indentation → Special → First line, By: 1 cm",
+      "B": "Spacing → Before: 1 cm",
+      "C": "Line spacing → Single",
+      "D": "General → Alignment → Centered"
+    },
+    "answer": "A",
+    "explanation": "Trong hộp thoại Paragraph, mục Indentation → Special → First line (1 cm) dùng để thụt lề riêng dòng đầu tiên của đoạn văn."
+  },
+  {
+    "id": "tinhoc-39",
+    "subjectId": "tinhoc",
+    "number": 39,
+    "type": "mcq",
+    "chapter": "Chương III: Xử lý văn bản cơ bản",
+    "question": "Để dòng “Họ và tên: ……” tự động kẻ dấu chấm đến một vị trí định sẵn, cách làm đúng là:",
+    "options": {
+      "A": "Gõ thật nhiều dấu chấm liên tiếp",
+      "B": "Gõ thật nhiều dấu cách",
+      "C": "Đặt điểm dừng Tab có Leader dấu chấm rồi nhấn phím Tab",
+      "D": "Dùng nút Bullets"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. Đặt điểm dừng Tab có Leader dấu chấm rồi nhấn phím Tab (Xem lại giáo trình mục 3.2.3.2)."
+  },
+  {
+    "id": "tinhoc-40",
+    "subjectId": "tinhoc",
+    "number": 40,
+    "type": "mcq",
+    "chapter": "Chương III: Xử lý văn bản cơ bản",
+    "question": "Em chọn 3 ô liền nhau trong một dòng của bảng và muốn gộp thành một ô. Em dùng lệnh nào?",
+    "options": {
+      "A": "Split Cells",
+      "B": "Merge Cells",
+      "C": "Delete Table",
+      "D": "Insert Below"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. Merge Cells (Xem lại giáo trình mục 3.3.1.2)."
+  },
+  {
+    "id": "tinhoc-41",
+    "subjectId": "tinhoc",
+    "number": 41,
+    "type": "mcq",
+    "chapter": "Chương III: Xử lý văn bản cơ bản",
+    "question": "Để chữ bao quanh ảnh theo khung vuông, em chọn kiểu Wrap Text nào?",
+    "options": {
+      "A": "In Line with Text",
+      "B": "Top and Bottom",
+      "C": "Behind Text",
+      "D": "Square"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. Square (Xem lại giáo trình mục 3.3.2.2)."
+  },
+  {
+    "id": "tinhoc-42",
+    "subjectId": "tinhoc",
+    "number": 42,
+    "type": "mcq",
+    "chapter": "Chương III: Xử lý văn bản cơ bản",
+    "question": "Khi dùng ảnh của người khác trong văn bản, cách làm đúng là:",
+    "options": {
+      "A": "Xóa thông tin tác giả cho gọn",
+      "B": "Dùng bất kỳ ảnh nào tìm thấy trên mạng",
+      "C": "Ưu tiên ảnh được phép sử dụng và ghi nguồn ngay dưới ảnh",
+      "D": "Không cần ghi nguồn nếu ảnh đẹp"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. Ưu tiên ảnh được phép sử dụng và ghi nguồn ngay dưới ảnh (Xem lại giáo trình mục 3.3.2.3)."
+  },
+  {
+    "id": "tinhoc-43",
+    "subjectId": "tinhoc",
+    "number": 43,
+    "type": "mcq",
+    "chapter": "Chương III: Xử lý văn bản cơ bản",
+    "question": "Để chèn số trang ở giữa cuối trang, em dùng lệnh nào?",
+    "options": {
+      "A": "Insert → Page Number → Bottom of Page → Plain Number 2",
+      "B": "Layout → Margins",
+      "C": "Home → Bullets",
+      "D": "Insert → Table"
+    },
+    "answer": "A",
+    "explanation": "Insert → Page Number → Bottom of Page → Plain Number 2 chèn số trang tự động ở vị trí chính giữa cuối trang."
+  },
+  {
+    "id": "tinhoc-44",
+    "subjectId": "tinhoc",
+    "number": 44,
+    "type": "mcq",
+    "chapter": "Chương III: Xử lý văn bản cơ bản",
+    "question": "Văn bản yêu cầu lề trái 3 cm, các lề còn lại 2 cm. Em thiết lập ở đâu?",
+    "options": {
+      "A": "Home → Paragraph → Indentation",
+      "B": "Layout → Margins → Custom Margins…",
+      "C": "Insert → Header",
+      "D": "Review → Editor"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. Layout → Margins → Custom Margins… (Xem lại giáo trình mục 3.4.1)."
+  },
+  {
+    "id": "tinhoc-45",
+    "subjectId": "tinhoc",
+    "number": 45,
+    "type": "mcq",
+    "chapter": "Chương III: Xử lý văn bản cơ bản",
+    "question": "Cách nào sau đây xuất văn bản Word ra tệp PDF?",
+    "options": {
+      "A": "Insert → Pictures",
+      "B": "Home → Font",
+      "C": "Review → Editor",
+      "D": "File → Export → Create PDF/XPS Document → Create PDF/XPS"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. File → Export → Create PDF/XPS Document → Create PDF/XPS (Xem lại giáo trình mục 3.4.2.3)."
+  },
+  {
+    "id": "tinhoc-46",
+    "subjectId": "tinhoc",
+    "number": 46,
+    "type": "mcq",
+    "chapter": "Chương III: Xử lý văn bản cơ bản",
+    "question": "Để Word kiểm tra chính tả tiếng Việt, ngoài việc dùng Editor (phím F7), em cần làm gì trước?",
+    "options": {
+      "A": "Đổi phông chữ thành Arial",
+      "B": "Tắt bộ gõ Unikey",
+      "C": "Chọn toàn bộ văn bản, vào Review → Language → Set Proofing Language → Vietnamese",
+      "D": "Xóa các từ bị gạch chân"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. Chọn toàn bộ văn bản, vào Review → Language → Set Proofing Language → Vietnamese (Xem lại giáo trình mục 3.4.2.1)."
+  },
+  {
+    "id": "tinhoc-47",
+    "subjectId": "tinhoc",
+    "number": 47,
+    "type": "mcq",
+    "chapter": "Chương III: Xử lý văn bản cơ bản",
+    "question": "Em nhờ ChatGPT rà lỗi chính tả một đoạn văn. Cách làm đúng nhất là:",
+    "options": {
+      "A": "Dán cả đoạn có số điện thoại, địa chỉ nhà của em",
+      "B": "Bỏ thông tin cá nhân trước khi dán, tự kiểm tra từng lỗi AI nêu rồi tự sửa",
+      "C": "Chấp nhận mọi gợi ý vì AI luôn đúng",
+      "D": "Nhờ AI viết lại toàn bộ đoạn văn rồi nộp"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. Bỏ thông tin cá nhân trước khi dán, tự kiểm tra từng lỗi AI nêu rồi tự sửa (Xem lại giáo trình mục 3.4.2.2)."
+  },
+  {
+    "id": "tinhoc-48",
+    "subjectId": "tinhoc",
+    "number": 48,
+    "type": "mcq",
+    "chapter": "Chương III: Xử lý văn bản cơ bản",
+    "question": "Phần ký tên hai bên (Giáo viên chủ nhiệm – Người làm đơn) nên trình bày bằng cách nào để hai khối chữ luôn thẳng hàng?",
+    "options": {
+      "A": "Dùng bảng 1 dòng 2 cột rồi bỏ đường viền (No Border)",
+      "B": "Gõ nhiều dấu cách để đẩy chữ sang phải",
+      "C": "Gõ nhiều dấu chấm để canh chữ",
+      "D": "Chèn ảnh chụp phần ký tên"
+    },
+    "answer": "A",
+    "explanation": "Tạo bảng 1 dòng 2 cột rồi bỏ đường viền (No Border) giúp hai khối chữ ký luôn thẳng hàng cân đối hai bên."
+  },
+  {
+    "id": "tinhoc-49",
+    "subjectId": "tinhoc",
+    "number": 49,
+    "type": "mcq",
+    "chapter": "Chương III: Xử lý văn bản cơ bản",
+    "question": "Tổ hợp phím nào dùng để in nghiêng chữ đang chọn trong Word?",
+    "options": {
+      "A": "Ctrl + B",
+      "B": "Ctrl + U",
+      "C": "Ctrl + I",
+      "D": "Ctrl + E"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. Ctrl + I (Xem lại giáo trình mục 3.2.1)."
+  },
+  {
+    "id": "tinhoc-50",
+    "subjectId": "tinhoc",
+    "number": 50,
+    "type": "mcq",
+    "chapter": "Chương III: Xử lý văn bản cơ bản",
+    "question": "Câu nào được gõ đúng quy tắc dấu câu?",
+    "options": {
+      "A": "Hôm nay , lớp em học Word .",
+      "B": "Hôm nay, lớp em học Word.",
+      "C": "Hôm nay,lớp em học Word.",
+      "D": "Hôm nay ,lớp em học Word ."
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. Hôm nay, lớp em học Word. (Xem lại giáo trình mục 3.1.2.1)."
+  },
+  {
+    "id": "tinhoc-51",
+    "subjectId": "tinhoc",
+    "number": 51,
+    "type": "mcq",
+    "chapter": "Chương III: Xử lý văn bản cơ bản",
+    "question": "Nút nào trên thẻ Home tạo danh sách đánh số tự động (1, 2, 3…)?",
+    "options": {
+      "A": "Bullets",
+      "B": "Tabs",
+      "C": "Borders",
+      "D": "Numbering"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. Numbering (Xem lại giáo trình mục 3.2.3.1)."
+  },
+  {
+    "id": "tinhoc-52",
+    "subjectId": "tinhoc",
+    "number": 52,
+    "type": "mcq",
+    "chapter": "Chương III: Xử lý văn bản cơ bản",
+    "question": "Khi nhập dữ liệu vào bảng trong Word, phím nào chuyển con trỏ sang ô kế tiếp?",
+    "options": {
+      "A": "Tab",
+      "B": "Esc",
+      "C": "F2",
+      "D": "Ctrl + Z"
+    },
+    "answer": "A",
+    "explanation": "Phím Tab chuyển nhanh con trỏ sang ô kế tiếp khi nhập dữ liệu trong bảng Word."
+  },
+  {
+    "id": "tinhoc-53",
+    "subjectId": "tinhoc",
+    "number": 53,
+    "type": "mcq",
+    "chapter": "Chương III: Xử lý văn bản cơ bản",
+    "question": "Để thêm một dòng mới vào bảng trong Word, em dùng lệnh nào?",
+    "options": {
+      "A": "Home → Font",
+      "B": "Insert → Symbol",
+      "C": "Layout (của bảng) → Insert Above hoặc Insert Below",
+      "D": "Review → Editor"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. Layout (của bảng) → Insert Above hoặc Insert Below (Xem lại giáo trình mục 3.3.1.2)."
+  },
+  {
+    "id": "tinhoc-54",
+    "subjectId": "tinhoc",
+    "number": 54,
+    "type": "mcq",
+    "chapter": "Chương III: Xử lý văn bản cơ bản",
+    "question": "Để ghi tên lớp ở đầu mỗi trang văn bản, em dùng lệnh nào?",
+    "options": {
+      "A": "Insert → Table",
+      "B": "Insert → Header → Edit Header",
+      "C": "Layout → Orientation",
+      "D": "Home → Numbering"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. Insert → Header → Edit Header (Xem lại giáo trình mục 3.3.3)."
+  },
+  {
+    "id": "tinhoc-55",
+    "subjectId": "tinhoc",
+    "number": 55,
+    "type": "mcq",
+    "chapter": "Chương III: Xử lý văn bản cơ bản",
+    "question": "Để xem trước trang in và kiểm tra bố cục trước khi in trong Word, em nhấn tổ hợp phím nào?",
+    "options": {
+      "A": "Ctrl + H",
+      "B": "Ctrl + F",
+      "C": "Ctrl + O",
+      "D": "Ctrl + P"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. Ctrl + P (Xem lại giáo trình mục 3.4.1)."
+  },
+  {
+    "id": "tinhoc-56",
+    "subjectId": "tinhoc",
+    "number": 56,
+    "type": "mcq",
+    "chapter": "Chương III: Xử lý văn bản cơ bản",
+    "question": "Khi nộp bài có dùng ChatGPT để rà lỗi chính tả, em cần làm gì?",
+    "options": {
+      "A": "Ghi chú trung thực phần có AI hỗ trợ ở cuối bài",
+      "B": "Giấu việc đã dùng AI",
+      "C": "Không cần ghi chú vì chỉ sửa chính tả",
+      "D": "Xóa tên tác giả khỏi bài"
+    },
+    "answer": "A",
+    "explanation": "Khi có sự hỗ trợ rà lỗi từ AI, cần ghi chú trung thực ở cuối bài để đảm bảo liêm chính học thuật."
+  },
+  {
+    "id": "tinhoc-57",
+    "subjectId": "tinhoc",
+    "number": 57,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Ô nằm ở giao của cột D và hàng 7 có địa chỉ là gì?",
+    "options": {
+      "A": "7D",
+      "B": "D:7",
+      "C": "R7C4",
+      "D": "D7"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. D7 (Xem lại giáo trình mục 4.1.1)."
+  },
+  {
+    "id": "tinhoc-58",
+    "subjectId": "tinhoc",
+    "number": 58,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Em gõ 8.5 vào ô nhưng Excel căn trái. Nguyên nhân nhiều khả năng nhất là gì?",
+    "options": {
+      "A": "Cột quá hẹp",
+      "B": "Máy dùng dấu phẩy làm dấu thập phân nên Excel hiểu “8.5” là văn bản",
+      "C": "Ô đã bị xóa",
+      "D": "Công thức sai tên hàm"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. Máy dùng dấu phẩy làm dấu thập phân nên Excel hiểu “8.5” là văn bản (Xem lại giáo trình mục 4.1.2.2)."
+  },
+  {
+    "id": "tinhoc-59",
+    "subjectId": "tinhoc",
+    "number": 59,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Mọi công thức trong Excel đều bắt đầu bằng ký hiệu nào?",
+    "options": {
+      "A": "#",
+      "B": "@",
+      "C": "=",
+      "D": "$"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. = (Xem lại giáo trình mục 4.2.1.1)."
+  },
+  {
+    "id": "tinhoc-60",
+    "subjectId": "tinhoc",
+    "number": 60,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Ô hiển thị ####### . Cách khắc phục là:",
+    "options": {
+      "A": "Kéo rộng cột chứa ô đó",
+      "B": "Xóa ô đó",
+      "C": "Đổi tên trang tính",
+      "D": "Nhập lại công thức"
+    },
+    "answer": "A",
+    "explanation": "Ô hiển thị ####### do độ rộng cột nhỏ hơn chiều dài dữ liệu; kéo rộng cột sẽ hiển thị bình thường."
+  },
+  {
+    "id": "tinhoc-61",
+    "subjectId": "tinhoc",
+    "number": 61,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Ô D2 chứa =B2*C2. Khi kéo Fill Handle sao chép xuống D3, công thức ở D3 trở thành:",
+    "options": {
+      "A": "=B2*C2",
+      "B": "=B3*C2",
+      "C": "=B2*C3",
+      "D": "=B3*C3"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. =B3*C3 (Xem lại giáo trình mục 4.2.1.2)."
+  },
+  {
+    "id": "tinhoc-62",
+    "subjectId": "tinhoc",
+    "number": 62,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Ô E1 chứa mức thưởng cố định. Tại F3 em cần viết công thức nhân D3 với E1 và sao chép xuống các hàng dưới mà vẫn luôn lấy E1. Công thức đúng là:",
+    "options": {
+      "A": "=D3*E1",
+      "B": "=D3*$E$1",
+      "C": "=$D$3*E1",
+      "D": "=D3*E$3"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. =D3*$E$1 (Xem lại giáo trình mục 4.2.2)."
+  },
+  {
+    "id": "tinhoc-63",
+    "subjectId": "tinhoc",
+    "number": 63,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Vùng B2:B6 lần lượt chứa: 5; 7; Vắng; 9; 3. Công thức =COUNT(B2:B6) cho kết quả bao nhiêu?",
+    "options": {
+      "A": "5",
+      "B": "24",
+      "C": "4",
+      "D": "3"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. 4 (Xem lại giáo trình mục 4.2.3.1)."
+  },
+  {
+    "id": "tinhoc-64",
+    "subjectId": "tinhoc",
+    "number": 64,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Công thức =ROUND(8,347;1) cho kết quả nào?",
+    "options": {
+      "A": "8,3",
+      "B": "8,35",
+      "C": "8",
+      "D": "8,4"
+    },
+    "answer": "A",
+    "explanation": "Hàm =ROUND(8,347; 1) làm tròn đến 1 chữ số thập phân; chữ số thập phân thứ hai là 4 (< 5) nên làm tròn thành 8,3."
+  },
+  {
+    "id": "tinhoc-65",
+    "subjectId": "tinhoc",
+    "number": 65,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Ô F2 chứa 4,9. Công thức =IF(F2>=5;\"Đạt\";\"Không đạt\") cho kết quả gì?",
+    "options": {
+      "A": "Đạt",
+      "B": "Không đạt",
+      "C": "4,9",
+      "D": "#NAME?"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. Không đạt (Xem lại giáo trình mục 4.2.3.3)."
+  },
+  {
+    "id": "tinhoc-66",
+    "subjectId": "tinhoc",
+    "number": 66,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Cho công thức xếp loại =IF(F2>=8;\"Giỏi\";IF(F2>=6,5;\"Khá\";IF(F2>=5;\"Trung bình\";\"Yếu\"))). Nếu F2 = 6,2 thì kết quả là:",
+    "options": {
+      "A": "Giỏi",
+      "B": "Khá",
+      "C": "Yếu",
+      "D": "Trung bình"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. Trung bình (Xem lại giáo trình mục 4.2.3.3)."
+  },
+  {
+    "id": "tinhoc-67",
+    "subjectId": "tinhoc",
+    "number": 67,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Công thức =B2/C2 báo lỗi #DIV/0! khi nào?",
+    "options": {
+      "A": "Ô B2 chứa chữ",
+      "B": "Gõ sai tên hàm",
+      "C": "Ô C2 bằng 0 hoặc để trống",
+      "D": "Cột quá hẹp"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. Ô C2 bằng 0 hoặc để trống (Xem lại giáo trình mục 4.2.3.3 (Bảng 4.4))."
+  },
+  {
+    "id": "tinhoc-68",
+    "subjectId": "tinhoc",
+    "number": 68,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Để sắp xếp bảng điểm theo Điểm TB giảm dần mà không làm lệch dữ liệu giữa các cột, em cần làm gì?",
+    "options": {
+      "A": "Chọn cả bảng (kể cả dòng tiêu đề), vào Data → Sort, chọn Largest to Smallest",
+      "B": "Chỉ chọn cột Điểm TB rồi sắp xếp",
+      "C": "Gõ lại toàn bộ bảng theo thứ tự mới",
+      "D": "Dùng Merge & Center"
+    },
+    "answer": "A",
+    "explanation": "Cần chọn toàn bộ bảng (kể cả dòng tiêu đề) trước khi dùng Data → Sort để các cột dữ liệu của từng dòng không bị lệch nhau."
+  },
+  {
+    "id": "tinhoc-69",
+    "subjectId": "tinhoc",
+    "number": 69,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Bảng dữ liệu rất dài, em muốn cuộn xuống mà vẫn thấy dòng tiêu đề trên màn hình. Em dùng lệnh nào?",
+    "options": {
+      "A": "Data → Sort",
+      "B": "Page Layout → Print Titles",
+      "C": "Insert → Chart",
+      "D": "View → Freeze Panes → Freeze Top Row"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. View → Freeze Panes → Freeze Top Row (Xem lại giáo trình mục 4.3.2)."
+  },
+  {
+    "id": "tinhoc-70",
+    "subjectId": "tinhoc",
+    "number": 70,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Để thể hiện sự thay đổi chi tiêu theo từng tháng, loại biểu đồ nào phù hợp nhất?",
+    "options": {
+      "A": "Biểu đồ tròn",
+      "B": "Biểu đồ đường",
+      "C": "Không cần biểu đồ",
+      "D": "Chỉ cần ảnh chụp bảng số liệu"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. Biểu đồ đường (Xem lại giáo trình mục 4.4.1)."
+  },
+  {
+    "id": "tinhoc-71",
+    "subjectId": "tinhoc",
+    "number": 71,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Bảng tính khi in ra có 4 trang, em muốn trang nào cũng có dòng tiêu đề. Em dùng lệnh nào?",
+    "options": {
+      "A": "View → Freeze Panes",
+      "B": "Data → Filter",
+      "C": "Page Layout → Print Titles → Rows to repeat at top",
+      "D": "Home → Wrap Text"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. Page Layout → Print Titles → Rows to repeat at top (Xem lại giáo trình mục 4.4.3)."
+  },
+  {
+    "id": "tinhoc-72",
+    "subjectId": "tinhoc",
+    "number": 72,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Một tệp Excel (phần mở rộng .xlsx) được gọi là gì?",
+    "options": {
+      "A": "Trang tính (Worksheet)",
+      "B": "Sổ tính (Workbook)",
+      "C": "Ô (Cell)",
+      "D": "Vùng (Range)"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. Sổ tính (Workbook) (Xem lại giáo trình mục 4.1.1)."
+  },
+  {
+    "id": "tinhoc-73",
+    "subjectId": "tinhoc",
+    "number": 73,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Sau khi gõ dữ liệu vào một ô, nhấn phím nào để chuyển sang ô bên phải?",
+    "options": {
+      "A": "Esc",
+      "B": "Delete",
+      "C": "F2",
+      "D": "Tab"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. Tab (Xem lại giáo trình mục 4.1.2.1)."
+  },
+  {
+    "id": "tinhoc-74",
+    "subjectId": "tinhoc",
+    "number": 74,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Để gộp các ô và căn giữa tiêu đề bảng, em dùng lệnh nào?",
+    "options": {
+      "A": "Merge & Center",
+      "B": "Wrap Text",
+      "C": "Fill Color",
+      "D": "Comma Style"
+    },
+    "answer": "A",
+    "explanation": "Lệnh Merge & Center gộp các ô được chọn thành một ô và tự động căn giữa tiêu đề."
+  },
+  {
+    "id": "tinhoc-75",
+    "subjectId": "tinhoc",
+    "number": 75,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Để tính tổng các ô từ E2 đến E8, em gõ công thức nào?",
+    "options": {
+      "A": "=SUM(E2-E8)",
+      "B": "SUM(E2:E8)",
+      "C": "=SUM(E2:E8)",
+      "D": "=TOTAL(E2:E8)"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. =SUM(E2:E8) (Xem lại giáo trình mục 4.2.3.1)."
+  },
+  {
+    "id": "tinhoc-76",
+    "subjectId": "tinhoc",
+    "number": 76,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Các ô C2, D2, E2 lần lượt chứa 8; 7,5; 9. Công thức =ROUND(AVERAGE(C2:E2);1) cho kết quả nào?",
+    "options": {
+      "A": "8,2",
+      "B": "8,1",
+      "C": "8,17",
+      "D": "24,5"
+    },
+    "answer": "A",
+    "explanation": "Trung bình cộng của 8; 7,5; 9 là 24,5 / 3 ≈ 8,1667; làm tròn đến 1 chữ số thập phân bằng hàm ROUND cho kết quả 8,2."
+  },
+  {
+    "id": "tinhoc-77",
+    "subjectId": "tinhoc",
+    "number": 77,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Ô C2 chứa số lượng tồn. Muốn ô Ghi chú hiện “Cần nhập thêm” nếu tồn dưới 10, ngược lại để trống, công thức đúng là:",
+    "options": {
+      "A": "=IF(C2<10;Cần nhập thêm;\"\")",
+      "B": "=IF(C2<10;\"Cần nhập thêm\";\"\")",
+      "C": "IF(C2<10;\"Cần nhập thêm\";\"\")",
+      "D": "=IF(\"Cần nhập thêm\";C2<10;\"\")"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. =IF(C2<10;\"Cần nhập thêm\";\"\") (Xem lại giáo trình mục 4.2.3.3)."
+  },
+  {
+    "id": "tinhoc-78",
+    "subjectId": "tinhoc",
+    "number": 78,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Để chỉ hiển thị các bạn có Điểm TB từ 8 trở lên, em làm thế nào?",
+    "options": {
+      "A": "Data → Sort A to Z",
+      "B": "Insert → Chart",
+      "C": "View → Freeze Panes",
+      "D": "Data → Filter → Number Filters → Greater Than Or Equal To…, nhập 8"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. Data → Filter → Number Filters → Greater Than Or Equal To…, nhập 8 (Xem lại giáo trình mục 4.3.2)."
+  },
+  {
+    "id": "tinhoc-79",
+    "subjectId": "tinhoc",
+    "number": 79,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Để so sánh số lượng tồn kho của 10 mặt hàng, loại biểu đồ phù hợp nhất là:",
+    "options": {
+      "A": "Biểu đồ đường",
+      "B": "Biểu đồ tròn",
+      "C": "Biểu đồ cột (Column)",
+      "D": "Không loại biểu đồ nào phù hợp"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. Biểu đồ cột (Column) (Xem lại giáo trình mục 4.4.1)."
+  },
+  {
+    "id": "tinhoc-80",
+    "subjectId": "tinhoc",
+    "number": 80,
+    "type": "mcq",
+    "chapter": "Chương IV: Sử dụng bảng tính cơ bản",
+    "question": "Muốn hiển thị giá trị hoặc phần trăm ngay trên cột, trên miếng tròn, em chọn mục nào trong Chart Elements?",
+    "options": {
+      "A": "Legend",
+      "B": "Data Labels",
+      "C": "Chart Title",
+      "D": "Axis Titles"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. Data Labels (Xem lại giáo trình mục 4.4.2)."
+  },
+  {
+    "id": "tinhoc-81",
+    "subjectId": "tinhoc",
+    "number": 81,
+    "type": "mcq",
+    "chapter": "Chương V: Sử dụng trình chiếu cơ bản",
+    "question": "Để nhân bản một trang chiếu trong PowerPoint, em làm thế nào?",
+    "options": {
+      "A": "Chọn trang rồi nhấn Delete",
+      "B": "Vào Home → Layout",
+      "C": "Vào Design → Themes",
+      "D": "Nhấn chuột phải vào trang → Duplicate Slide"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. Nhấn chuột phải vào trang → Duplicate Slide (Xem lại giáo trình mục 5.1.2)."
+  },
+  {
+    "id": "tinhoc-82",
+    "subjectId": "tinhoc",
+    "number": 82,
+    "type": "mcq",
+    "chapter": "Chương V: Sử dụng trình chiếu cơ bản",
+    "question": "Bố cục (Layout) của trang chiếu là gì?",
+    "options": {
+      "A": "Cách sắp xếp các khung chữ, hình trên một trang chiếu",
+      "B": "Bộ màu nền và phông chữ thống nhất cho cả bài",
+      "C": "Hiệu ứng khi chuyển từ trang này sang trang khác",
+      "D": "Phần ghi chú dành cho người trình bày"
+    },
+    "answer": "A",
+    "explanation": "Layout (bố cục) quy định cách sắp xếp các khung chứa văn bản, hình ảnh hoặc biểu đồ trên một trang chiếu."
+  },
+  {
+    "id": "tinhoc-83",
+    "subjectId": "tinhoc",
+    "number": 83,
+    "type": "mcq",
+    "chapter": "Chương V: Sử dụng trình chiếu cơ bản",
+    "question": "Để tạo ý con (thụt vào) trong khung nội dung của trang chiếu, em làm thế nào?",
+    "options": {
+      "A": "Nhấn Enter hai lần",
+      "B": "Nhấn Esc",
+      "C": "Nhấn phím Tab ở đầu dòng",
+      "D": "Nhấn Shift + Tab ở đầu dòng"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. Nhấn phím Tab ở đầu dòng (Xem lại giáo trình mục 5.2.1.1)."
+  },
+  {
+    "id": "tinhoc-84",
+    "subjectId": "tinhoc",
+    "number": 84,
+    "type": "mcq",
+    "chapter": "Chương V: Sử dụng trình chiếu cơ bản",
+    "question": "Cỡ chữ được khuyến nghị trên trang chiếu là:",
+    "options": {
+      "A": "Nội dung cỡ 12, tiêu đề cỡ 14",
+      "B": "Nội dung từ cỡ 24 trở lên, tiêu đề từ cỡ 32 trở lên",
+      "C": "Mọi chữ đều cỡ 10 để chứa được nhiều nội dung",
+      "D": "Chữ càng nhỏ càng tốt"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. Nội dung từ cỡ 24 trở lên, tiêu đề từ cỡ 32 trở lên (Xem lại giáo trình mục 5.2.3)."
+  },
+  {
+    "id": "tinhoc-85",
+    "subjectId": "tinhoc",
+    "number": 85,
+    "type": "mcq",
+    "chapter": "Chương V: Sử dụng trình chiếu cơ bản",
+    "question": "Hiệu ứng chuyển trang (như Fade, Push) nằm ở thẻ nào?",
+    "options": {
+      "A": "Animations",
+      "B": "Design",
+      "C": "Insert",
+      "D": "Transitions"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. Transitions (Xem lại giáo trình mục 5.3.1)."
+  },
+  {
+    "id": "tinhoc-86",
+    "subjectId": "tinhoc",
+    "number": 86,
+    "type": "mcq",
+    "chapter": "Chương V: Sử dụng trình chiếu cơ bản",
+    "question": "Muốn tập nói và để PowerPoint tự bấm giờ từng trang chiếu, em dùng lệnh nào?",
+    "options": {
+      "A": "Slide Show → Rehearse Timings",
+      "B": "File → Export",
+      "C": "Insert → Table",
+      "D": "Review → Editor"
+    },
+    "answer": "A",
+    "explanation": "Lệnh Slide Show → Rehearse Timings cho phép tập thuyết trình và tự động ghi lại thời lượng cho từng trang chiếu."
+  },
+  {
+    "id": "tinhoc-87",
+    "subjectId": "tinhoc",
+    "number": 87,
+    "type": "mcq",
+    "chapter": "Chương V: Sử dụng trình chiếu cơ bản",
+    "question": "Để in nhiều trang chiếu trên một tờ giấy làm bản phát tay, trong hộp thoại in em chọn mục nào?",
+    "options": {
+      "A": "Full Page Slides",
+      "B": "Notes Pages",
+      "C": "Handouts (3 Slides hoặc 6 Slides)",
+      "D": "Outline"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. Handouts (3 Slides hoặc 6 Slides) (Xem lại giáo trình mục 5.3.3)."
+  },
+  {
+    "id": "tinhoc-88",
+    "subjectId": "tinhoc",
+    "number": 88,
+    "type": "mcq",
+    "chapter": "Chương V: Sử dụng trình chiếu cơ bản",
+    "question": "Em dùng ChatGPT gợi ý dàn ý bài trình chiếu. Cách làm trung thực và đúng là:",
+    "options": {
+      "A": "Sao chép nguyên văn câu trả lời của AI rồi nộp như bài của mình",
+      "B": "Chọn lọc ý, tự viết lại bằng lời của mình, kiểm chứng số liệu và ghi chú có tham khảo AI",
+      "C": "Giấu việc đã dùng AI",
+      "D": "Nhờ AI làm toàn bộ rồi ghi tên mình"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. Chọn lọc ý, tự viết lại bằng lời của mình, kiểm chứng số liệu và ghi chú có tham khảo AI (Xem lại giáo trình mục 5.2.1.2)."
+  },
+  {
+    "id": "tinhoc-89",
+    "subjectId": "tinhoc",
+    "number": 89,
+    "type": "mcq",
+    "chapter": "Chương V: Sử dụng trình chiếu cơ bản",
+    "question": "Em muốn từng dòng chữ trên trang chiếu xuất hiện lần lượt mỗi khi nhấn chuột. Em dùng lệnh nào?",
+    "options": {
+      "A": "Animations → chọn hiệu ứng nhóm Entrance (ví dụ Appear), mục Start chọn On Click",
+      "B": "Transitions → Fade → Apply To All",
+      "C": "Design → Themes",
+      "D": "Home → Layout"
+    },
+    "answer": "A",
+    "explanation": "Chọn hiệu ứng thuộc nhóm Entrance (ví dụ Appear) ở thẻ Animations với tùy chọn Start: On Click để từng dòng xuất hiện theo mỗi lần nhấp chuột."
+  },
+  {
+    "id": "tinhoc-90",
+    "subjectId": "tinhoc",
+    "number": 90,
+    "type": "mcq",
+    "chapter": "Chương V: Sử dụng trình chiếu cơ bản",
+    "question": "Em đang chỉnh sửa trang chiếu số 5 và muốn trình chiếu bắt đầu ngay từ trang này. Em nhấn phím nào?",
+    "options": {
+      "A": "F5",
+      "B": "Esc",
+      "C": "Ctrl + P",
+      "D": "Shift + F5"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. Shift + F5 (Xem lại giáo trình mục 5.3.2)."
+  },
+  {
+    "id": "tinhoc-91",
+    "subjectId": "tinhoc",
+    "number": 91,
+    "type": "mcq",
+    "chapter": "Chương VI: Internet, thư điện tử, lưu trữ đám mây và cộng tác số",
+    "question": "Cửa sổ ẩn danh của Chrome (Ctrl + Shift + N) có tác dụng gì?",
+    "options": {
+      "A": "Không lưu lịch sử duyệt web và mật khẩu trên máy đang dùng sau khi đóng cửa sổ",
+      "B": "Làm em “vô hình” hoàn toàn trên mạng",
+      "C": "Tự chặn mọi trang web lừa đảo",
+      "D": "Tăng tốc độ Internet"
+    },
+    "answer": "A",
+    "explanation": "Cửa sổ ẩn danh (Ctrl + Shift + N) không lưu lịch sử duyệt web, cookie và thông tin đăng nhập trên máy sau khi đóng cửa sổ."
+  },
+  {
+    "id": "tinhoc-92",
+    "subjectId": "tinhoc",
+    "number": 92,
+    "type": "mcq",
+    "chapter": "Chương VI: Internet, thư điện tử, lưu trữ đám mây và cộng tác số",
+    "question": "Để tìm chính xác cụm từ Luật Bảo vệ dữ liệu cá nhân, em phải làm gì?",
+    "options": {
+      "A": "Ngăn các từ bằng dấu cộng",
+      "B": "Thêm dấu trừ trước từng từ",
+      "C": "Thêm site: trước cụm từ",
+      "D": "Đặt cụm từ trong dấu ngoặc kép “…”"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. Đặt cụm từ trong dấu ngoặc kép “…” (Xem lại giáo trình mục 6.1.2.1)."
+  },
+  {
+    "id": "tinhoc-93",
+    "subjectId": "tinhoc",
+    "number": 93,
+    "type": "mcq",
+    "chapter": "Chương VI: Internet, thư điện tử, lưu trữ đám mây và cộng tác số",
+    "question": "Muốn tìm tệp PDF của Cẩm nang An toàn trực tuyến, em gõ từ khóa nào?",
+    "options": {
+      "A": "site:pdf cẩm nang an toàn trực tuyến",
+      "B": "cẩm nang an toàn trực tuyến -pdf",
+      "C": "cẩm nang an toàn trực tuyến filetype:pdf",
+      "D": "“pdf” cẩm nang"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. cẩm nang an toàn trực tuyến filetype:pdf (Xem lại giáo trình mục 6.1.2.2)."
+  },
+  {
+    "id": "tinhoc-94",
+    "subjectId": "tinhoc",
+    "number": 94,
+    "type": "mcq",
+    "chapter": "Chương VI: Internet, thư điện tử, lưu trữ đám mây và cộng tác số",
+    "question": "Câu hỏi nào KHÔNG nằm trong 4 câu hỏi dùng để đánh giá độ tin cậy của một thông tin?",
+    "options": {
+      "A": "Ai đăng?",
+      "B": "Bài viết có bao nhiêu lượt chia sẻ?",
+      "C": "Đăng khi nào?",
+      "D": "Có dẫn nguồn không?"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. Bài viết có bao nhiêu lượt chia sẻ? (Xem lại giáo trình mục 6.1.3.1)."
+  },
+  {
+    "id": "tinhoc-95",
+    "subjectId": "tinhoc",
+    "number": 95,
+    "type": "mcq",
+    "chapter": "Chương VI: Internet, thư điện tử, lưu trữ đám mây và cộng tác số",
+    "question": "Điểm khác nhau chính giữa ô Cc và ô Bcc trong Gmail là gì?",
+    "options": {
+      "A": "Địa chỉ ở Cc thì mọi người nhận đều thấy; địa chỉ ở Bcc thì người nhận khác không thấy",
+      "B": "Địa chỉ ở Cc được ẩn, địa chỉ ở Bcc hiện cho mọi người",
+      "C": "Hai ô hoàn toàn giống nhau",
+      "D": "Người ở ô Cc không nhận được thư"
+    },
+    "answer": "A",
+    "explanation": "Địa chỉ trong ô Cc hiển thị công khai cho tất cả người nhận, còn địa chỉ trong ô Bcc được ẩn khỏi những người nhận khác."
+  },
+  {
+    "id": "tinhoc-96",
+    "subjectId": "tinhoc",
+    "number": 96,
+    "type": "mcq",
+    "chapter": "Chương VI: Internet, thư điện tử, lưu trữ đám mây và cộng tác số",
+    "question": "Một thư giả mạo đòi thông tin cá nhân lọt vào hộp thư đến. Em nên làm gì?",
+    "options": {
+      "A": "Nhấn vào đường liên kết để xem thử",
+      "B": "Trả lời và cung cấp thông tin theo yêu cầu",
+      "C": "Chuyển tiếp thư cho nhiều bạn để cảnh báo",
+      "D": "Không nhấn link, không mở tệp đính kèm, dùng “Báo cáo thư rác” hoặc “Báo cáo hành vi lừa đảo”"
+    },
+    "answer": "D",
+    "explanation": "Đáp án đúng: D. Không nhấn link, không mở tệp đính kèm, dùng “Báo cáo thư rác” hoặc “Báo cáo hành vi lừa đảo” (Xem lại giáo trình mục 6.2.3.3)."
+  },
+  {
+    "id": "tinhoc-97",
+    "subjectId": "tinhoc",
+    "number": 97,
+    "type": "mcq",
+    "chapter": "Chương VI: Internet, thư điện tử, lưu trữ đám mây và cộng tác số",
+    "question": "Quyền nào trên Google Drive cho phép người được chia sẻ xem, sửa, xóa nội dung và chia sẻ tiếp?",
+    "options": {
+      "A": "Người xem",
+      "B": "Người nhận xét",
+      "C": "Người chỉnh sửa",
+      "D": "Không quyền nào"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. Người chỉnh sửa (Xem lại giáo trình mục 6.3.2)."
+  },
+  {
+    "id": "tinhoc-98",
+    "subjectId": "tinhoc",
+    "number": 98,
+    "type": "mcq",
+    "chapter": "Chương VI: Internet, thư điện tử, lưu trữ đám mây và cộng tác số",
+    "question": "Muốn xem ai đã sửa gì, lúc nào và khôi phục bản cũ trong Google Tài liệu, em dùng lệnh nào?",
+    "options": {
+      "A": "Tệp → Tải xuống",
+      "B": "Tệp → Lịch sử phiên bản → Xem lịch sử phiên bản",
+      "C": "Chèn → Bảng",
+      "D": "Chia sẻ → Người xem"
+    },
+    "answer": "B",
+    "explanation": "Đáp án đúng: B. Tệp → Lịch sử phiên bản → Xem lịch sử phiên bản (Xem lại giáo trình mục 6.3.3)."
+  },
+  {
+    "id": "tinhoc-99",
+    "subjectId": "tinhoc",
+    "number": 99,
+    "type": "mcq",
+    "chapter": "Chương VI: Internet, thư điện tử, lưu trữ đám mây và cộng tác số",
+    "question": "ChatGPT trả lời về một quy định pháp luật và đưa kèm một đường link. Việc đầu tiên em cần làm là gì?",
+    "options": {
+      "A": "Mở link kiểm tra có thật không, đúng nội dung không và đối chiếu với trang .gov.vn hoặc báo chí chính thống",
+      "B": "Dùng ngay vì đã có link",
+      "C": "Hỏi lại AI đến khi nó trả lời giống nhau",
+      "D": "Chia sẻ ngay lên mạng xã hội"
+    },
+    "answer": "A",
+    "explanation": "Luôn kiểm tra đường link AI đưa ra xem có tồn tại và đúng nội dung không, đồng thời đối chiếu với trang chính thống (.gov.vn hoặc báo chí uy tín)."
+  },
+  {
+    "id": "tinhoc-100",
+    "subjectId": "tinhoc",
+    "number": 100,
+    "type": "mcq",
+    "chapter": "Chương VI: Internet, thư điện tử, lưu trữ đám mây và cộng tác số",
+    "question": "Em muốn chỉ tìm các kết quả về khung năng lực số trên trang web của Bộ Giáo dục và Đào tạo (moet.gov.vn). Em gõ từ khóa nào?",
+    "options": {
+      "A": "khung năng lực số -moet.gov.vn",
+      "B": "\"moet.gov.vn\" OR khung năng lực số",
+      "C": "site:moet.gov.vn khung năng lực số",
+      "D": "khung năng lực số filetype:moet"
+    },
+    "answer": "C",
+    "explanation": "Đáp án đúng: C. site:moet.gov.vn khung năng lực số (Xem lại giáo trình mục 6.1.2.2)."
+  }
+]
