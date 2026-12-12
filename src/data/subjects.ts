@@ -66,7 +66,7 @@ export const SUBJECTS: SubjectInfo[] = [
     name: "Vi sinh – Ký sinh trùng",
     shortName: "Vi sinh – KST",
     description:
-      "Gồm 7 chuyên đề trọng tâm về Cầu khuẩn, Vi khuẩn đường ruột – Tả, các vi khuẩn gây bệnh khác, Virus Cúm – Sởi và Ký sinh trùng.",
+      "Gồm 9 chuyên đề trọng tâm về Vi khuẩn gây bệnh, Virus, Đại cương Ký sinh trùng, Nấm và Giun sán.",
     accentColor: "#4338CA",
     badgeBg: "#EEF2FF",
     totalQuestions: VSKST_QUESTIONS.length,
