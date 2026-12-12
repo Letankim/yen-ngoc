@@ -1118,5 +1118,965 @@
     },
     "answer": "C",
     "explanation": "Đây là khung tư duy chính của bài học: nhận diện vi khuẩn, hiểu cơ chế gây bệnh, liên hệ bệnh cảnh và biết cách chẩn đoán, phòng ngừa, điều trị."
+  },
+  {
+    "id": "vskst-71",
+    "subjectId": "vskst",
+    "number": 71,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Đặc điểm nào sau đây đúng với virus?",
+    "options": {
+      "A": "Có cấu tạo tế bào hoàn chỉnh",
+      "B": "Có khả năng tự chuyển hóa độc lập",
+      "C": "Phải sử dụng tế bào chủ để nhân lên",
+      "D": "Có thể sinh sản trong môi trường dinh dưỡng thông thường"
+    },
+    "answer": "C",
+    "explanation": "Virus chưa có cấu tạo tế bào và không có bộ máy chuyển hóa độc lập nên bắt buộc phải ký sinh nội bào, sử dụng tế bào chủ để nhân lên."
+  },
+  {
+    "id": "vskst-72",
+    "subjectId": "vskst",
+    "number": 72,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Virus cúm thuộc nhóm nào?",
+    "options": {
+      "A": "Arbovirus",
+      "B": "Myxovirus",
+      "C": "Poliovirus",
+      "D": "Rotavirus"
+    },
+    "answer": "B",
+    "explanation": "Virus cúm là tác nhân điển hình thuộc nhóm Myxovirus."
+  },
+  {
+    "id": "vskst-73",
+    "subjectId": "vskst",
+    "number": 73,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Virus cúm có vật chất di truyền là:",
+    "options": {
+      "A": "ADN sợi kép",
+      "B": "ADN sợi đơn",
+      "C": "ARN",
+      "D": "Không có acid nucleic"
+    },
+    "answer": "C",
+    "explanation": "Virus cúm là virus chứa vật chất di truyền ARN."
+  },
+  {
+    "id": "vskst-74",
+    "subjectId": "vskst",
+    "number": 74,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Vỏ envelope của virus cúm có nguồn gốc từ đâu?",
+    "options": {
+      "A": "Tế bào chủ",
+      "B": "Nhân tế bào virus",
+      "C": "Ribosome",
+      "D": "Thành tế bào vi khuẩn"
+    },
+    "answer": "A",
+    "explanation": "Lớp vỏ ngoài (envelope) của virus cúm có bản chất lipid kép bắt nguồn từ màng tế bào chủ khi virus nảy chồi thoát ra ngoài."
+  },
+  {
+    "id": "vskst-75",
+    "subjectId": "vskst",
+    "number": 75,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Hai gai glycoprotein quan trọng trên bề mặt virus cúm là:",
+    "options": {
+      "A": "HBsAg và HBcAg",
+      "B": "HA và NA",
+      "C": "CD4 và gp120",
+      "D": "HBeAg và anti-HBs"
+    },
+    "answer": "B",
+    "explanation": "Hai kháng nguyên bề mặt đặc trưng của virus cúm là gai ngưng kết hồng cầu HA (Hemagglutinin) và enzyme NA (Neuraminidase)."
+  },
+  {
+    "id": "vskst-76",
+    "subjectId": "vskst",
+    "number": 76,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Các virus nào sau đây thuộc nhóm Myxovirus theo bài học?",
+    "options": {
+      "A": "Cúm, quai bị, sởi",
+      "B": "Dengue, viêm não Nhật Bản",
+      "C": "Bại liệt, Rotavirus",
+      "D": "HIV, virus dại"
+    },
+    "answer": "A",
+    "explanation": "Nhóm Myxovirus trong chương trình học bao gồm virus cúm, quai bị và sởi."
+  },
+  {
+    "id": "vskst-77",
+    "subjectId": "vskst",
+    "number": 77,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Virus viêm gan A lây truyền chủ yếu qua đường nào?",
+    "options": {
+      "A": "Đường máu",
+      "B": "Đường tình dục",
+      "C": "Đường tiêu hóa (phân – miệng)",
+      "D": "Đường hô hấp"
+    },
+    "answer": "C",
+    "explanation": "Virus viêm gan A (HAV) lây truyền chủ yếu qua đường tiêu hóa (phân – miệng) do ăn uống thực phẩm hoặc nguồn nước nhiễm virus."
+  },
+  {
+    "id": "vskst-78",
+    "subjectId": "vskst",
+    "number": 78,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Virus viêm gan A có đặc điểm cấu trúc nào?",
+    "options": {
+      "A": "Có envelope, ADN sợi kép",
+      "B": "Không có envelope, ARN một sợi",
+      "C": "Có envelope, ARN hai sợi",
+      "D": "Không có capsid"
+    },
+    "answer": "B",
+    "explanation": "Virus viêm gan A là virus trần (không có vỏ envelope) với lõi ARN một sợi, nên có sức đề kháng khá tốt trong môi trường tiêu hóa."
+  },
+  {
+    "id": "vskst-79",
+    "subjectId": "vskst",
+    "number": 79,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Kháng nguyên bề mặt của virus viêm gan B là:",
+    "options": {
+      "A": "HBsAg",
+      "B": "HBcAg",
+      "C": "HBeAg",
+      "D": "HAAg"
+    },
+    "answer": "A",
+    "explanation": "HBsAg (Hepatitis B surface Antigen) là kháng nguyên bề mặt của virus viêm gan B, thường dùng để tầm soát nhiễm HBV."
+  },
+  {
+    "id": "vskst-80",
+    "subjectId": "vskst",
+    "number": 80,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Kháng thể nào có tác dụng bảo vệ đối với virus viêm gan B?",
+    "options": {
+      "A": "Anti-HBc",
+      "B": "Anti-HBe",
+      "C": "Anti-HBs",
+      "D": "HBsAg"
+    },
+    "answer": "C",
+    "explanation": "Anti-HBs là kháng thể chống kháng nguyên bề mặt HBsAg, có vai trò trung hòa và bảo vệ cơ thể (xuất hiện sau tiêm vắc xin hoặc khỏi bệnh)."
+  },
+  {
+    "id": "vskst-81",
+    "subjectId": "vskst",
+    "number": 81,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Virus viêm gan B có thể lây truyền qua những đường nào?",
+    "options": {
+      "A": "Chỉ qua đường tiêu hóa",
+      "B": "Đường máu, mẹ sang con và đường tình dục",
+      "C": "Chỉ qua đường hô hấp",
+      "D": "Qua muỗi đốt"
+    },
+    "answer": "B",
+    "explanation": "Virus viêm gan B (HBV) lây truyền qua 3 đường chính: đường máu, từ mẹ sang con và đường tình dục."
+  },
+  {
+    "id": "vskst-82",
+    "subjectId": "vskst",
+    "number": 82,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Virus nào sau đây thuộc nhóm Arbovirus?",
+    "options": {
+      "A": "Virus cúm",
+      "B": "Virus bại liệt",
+      "C": "Virus Dengue",
+      "D": "Rotavirus"
+    },
+    "answer": "C",
+    "explanation": "Virus Dengue là Arbovirus (virus lây truyền qua động vật chân khớp như muỗi)."
+  },
+  {
+    "id": "vskst-83",
+    "subjectId": "vskst",
+    "number": 83,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Virus Dengue gây bệnh gì?",
+    "options": {
+      "A": "Bệnh dại",
+      "B": "Sốt xuất huyết Dengue",
+      "C": "Bệnh bại liệt",
+      "D": "Bệnh quai bị"
+    },
+    "answer": "B",
+    "explanation": "Virus Dengue là tác nhân gây bệnh sốt xuất huyết Dengue, truyền chủ yếu qua muỗi Aedes."
+  },
+  {
+    "id": "vskst-84",
+    "subjectId": "vskst",
+    "number": 84,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Virus viêm não Nhật Bản lây truyền chủ yếu qua:",
+    "options": {
+      "A": "Muỗi truyền bệnh",
+      "B": "Ăn thức ăn nhiễm khuẩn",
+      "C": "Tiếp xúc trực tiếp với da",
+      "D": "Đường tình dục"
+    },
+    "answer": "A",
+    "explanation": "Virus viêm não Nhật Bản thuộc nhóm Arbovirus, lây truyền sang người qua trung gian muỗi đốt (chủ yếu muỗi Culex)."
+  },
+  {
+    "id": "vskst-85",
+    "subjectId": "vskst",
+    "number": 85,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Virus bại liệt thuộc nhóm nào?",
+    "options": {
+      "A": "Myxovirus",
+      "B": "Arbovirus",
+      "C": "Poliovirus",
+      "D": "Herpesviridae"
+    },
+    "answer": "C",
+    "explanation": "Virus bại liệt thuộc nhóm Poliovirus (họ Picornaviridae), lây truyền qua đường tiêu hóa và có thể gây liệt mềm cấp."
+  },
+  {
+    "id": "vskst-86",
+    "subjectId": "vskst",
+    "number": 86,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Rotavirus có hình thể giống:",
+    "options": {
+      "A": "Hình que",
+      "B": "Hình bánh xe",
+      "C": "Hình viên đạn",
+      "D": "Hình xoắn"
+    },
+    "answer": "B",
+    "explanation": "Dưới kính hiển vi điện tử, Rotavirus có hình tròn đối xứng giống bánh xe (từ tiếng Latin 'rota' nghĩa là bánh xe)."
+  },
+  {
+    "id": "vskst-87",
+    "subjectId": "vskst",
+    "number": 87,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Rotavirus có vật chất di truyền là:",
+    "options": {
+      "A": "ADN sợi đơn",
+      "B": "ADN sợi kép",
+      "C": "ARN sợi đơn",
+      "D": "ARN sợi đôi"
+    },
+    "answer": "D",
+    "explanation": "Rotavirus có hệ gen là ARN sợi đôi (dsRNA) phân đoạn."
+  },
+  {
+    "id": "vskst-88",
+    "subjectId": "vskst",
+    "number": 88,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Rotavirus gây nhiễm chủ yếu tế bào nào?",
+    "options": {
+      "A": "Tế bào gan",
+      "B": "Tế bào có nhung mao trưởng thành ở niêm mạc ruột non",
+      "C": "Tế bào thần kinh",
+      "D": "Tế bào cơ tim"
+    },
+    "answer": "B",
+    "explanation": "Rotavirus xâm nhập và phá hủy tế bào biểu mô có nhung mao trưởng thành ở niêm mạc ruột non, gây tiêu chảy cấp ở trẻ nhỏ."
+  },
+  {
+    "id": "vskst-89",
+    "subjectId": "vskst",
+    "number": 89,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Virus nào sau đây có khả năng gây bệnh thủy đậu và zona?",
+    "options": {
+      "A": "Herpesviridae",
+      "B": "Poliovirus",
+      "C": "Rotavirus",
+      "D": "Virus Dengue"
+    },
+    "answer": "A",
+    "explanation": "Virus Varicella-Zoster (VZV) thuộc họ Herpesviridae gây thủy đậu khi nhiễm tiên phát và gây bệnh zona khi tái hoạt."
+  },
+  {
+    "id": "vskst-90",
+    "subjectId": "vskst",
+    "number": 90,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Virus dại có hình dạng đặc trưng là:",
+    "options": {
+      "A": "Hình cầu",
+      "B": "Hình bánh xe",
+      "C": "Hình viên đạn",
+      "D": "Hình que"
+    },
+    "answer": "C",
+    "explanation": "Virus dại (thuộc họ Rhabdoviridae) có hình dạng điển hình giống viên đạn."
+  },
+  {
+    "id": "vskst-91",
+    "subjectId": "vskst",
+    "number": 91,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Virus HIV tấn công chủ yếu loại tế bào nào?",
+    "options": {
+      "A": "Hồng cầu",
+      "B": "Tế bào lympho T CD4",
+      "C": "Tiểu cầu",
+      "D": "Tế bào biểu mô ruột"
+    },
+    "answer": "B",
+    "explanation": "HIV gắn đặc hiệu vào thụ thể CD4 để xâm nhập và phá hủy tế bào lympho T CD4, gây suy giảm miễn dịch."
+  },
+  {
+    "id": "vskst-92",
+    "subjectId": "vskst",
+    "number": 92,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Enzyme đặc trưng giúp HIV chuyển ARN thành ADN là:",
+    "options": {
+      "A": "Protease",
+      "B": "Reverse transcriptase",
+      "C": "Amylase",
+      "D": "Lipase"
+    },
+    "answer": "B",
+    "explanation": "Enzyme phiên mã ngược Reverse transcriptase giúp HIV tổng hợp ADN từ khuôn ARN virus trước khi tích hợp vào hệ gen tế bào chủ."
+  },
+  {
+    "id": "vskst-93",
+    "subjectId": "vskst",
+    "number": 93,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Thành phần gp120 của HIV có vai trò chính là:",
+    "options": {
+      "A": "Giúp virus bám vào tế bào đích",
+      "B": "Tạo năng lượng cho virus",
+      "C": "Tổng hợp protein của tế bào",
+      "D": "Phá hủy hồng cầu"
+    },
+    "answer": "A",
+    "explanation": "Glycoprotein bề mặt gp120 gắn vào thụ thể CD4 trên tế bào đích, khởi đầu quá trình xâm nhập của HIV."
+  },
+  {
+    "id": "vskst-94",
+    "subjectId": "vskst",
+    "number": 94,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Kháng nguyên p24 của HIV thuộc thành phần nào?",
+    "options": {
+      "A": "Vỏ ngoài",
+      "B": "Capsid",
+      "C": "Màng tế bào chủ",
+      "D": "Ribosome"
+    },
+    "answer": "B",
+    "explanation": "p24 là protein cấu trúc tạo nên lớp vỏ capsid (lõi) của HIV, thường được xét nghiệm để phát hiện sớm nhiễm HIV."
+  },
+  {
+    "id": "vskst-95",
+    "subjectId": "vskst",
+    "number": 95,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Virus cúm có mấy nhóm chính được đề cập trong bài?",
+    "options": {
+      "A": "A, B, C",
+      "B": "A, B, C, D, E",
+      "C": "B, C, D",
+      "D": "A, C, D, E"
+    },
+    "answer": "A",
+    "explanation": "Virus cúm gây bệnh ở người được phân thành 3 týp chính là cúm A, B và C (trong đó cúm A dễ gây đại dịch nhất)."
+  },
+  {
+    "id": "vskst-96",
+    "subjectId": "vskst",
+    "number": 96,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Virus viêm gan A có bao nhiêu typ kháng nguyên chính theo bài học?",
+    "options": {
+      "A": "1 typ",
+      "B": "2 typ",
+      "C": "3 typ",
+      "D": "4 typ"
+    },
+    "answer": "A",
+    "explanation": "Virus viêm gan A chỉ có 1 typ kháng nguyên duy nhất (HAAg), tạo miễn dịch bền vững sau mắc bệnh hoặc tiêm phòng."
+  },
+  {
+    "id": "vskst-97",
+    "subjectId": "vskst",
+    "number": 97,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Đặc điểm nào đúng với Rotavirus?",
+    "options": {
+      "A": "Có envelope",
+      "B": "Không có envelope",
+      "C": "Có lõi ADN",
+      "D": "Chỉ gây bệnh ở gan"
+    },
+    "answer": "B",
+    "explanation": "Rotavirus không có vỏ envelope (virus trần) nên bền vững với dịch vị, muối mật và nhiều chất tẩy rửa thông thường."
+  },
+  {
+    "id": "vskst-98",
+    "subjectId": "vskst",
+    "number": 98,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Biện pháp nào giúp phòng bệnh lây qua đường phân – miệng?",
+    "options": {
+      "A": "Ăn sống thực phẩm",
+      "B": "Không cần rửa tay",
+      "C": "Ăn chín, uống sạch, vệ sinh tay",
+      "D": "Dùng chung đồ cá nhân"
+    },
+    "answer": "C",
+    "explanation": "Các bệnh lây theo đường phân – miệng (như viêm gan A, Rotavirus, bại liệt) được phòng ngừa hiệu quả bằng ăn chín, uống sôi và rửa tay sạch."
+  },
+  {
+    "id": "vskst-99",
+    "subjectId": "vskst",
+    "number": 99,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Vì sao kháng sinh thông thường không tiêu diệt được virus?",
+    "options": {
+      "A": "Virus có kích thước lớn hơn vi khuẩn",
+      "B": "Virus không có các cấu trúc và quá trình chuyển hóa mà kháng sinh thường nhắm đến",
+      "C": "Virus có thành tế bào rất dày",
+      "D": "Virus tự tạo được kháng sinh"
+    },
+    "answer": "B",
+    "explanation": "Kháng sinh tác động lên vách tế bào, ribosome hoặc enzyme chuyển hóa của vi khuẩn, trong khi virus không có các cấu trúc này."
+  },
+  {
+    "id": "vskst-100",
+    "subjectId": "vskst",
+    "number": 100,
+    "type": "mcq",
+    "chapter": "Bài 8: Tổng hợp Virus gây bệnh",
+    "question": "Khi bị động vật nghi mắc bệnh dại cắn, việc cần làm là:",
+    "options": {
+      "A": "Theo dõi tại nhà, không cần xử lý vết thương",
+      "B": "Đắp lá lên vết thương",
+      "C": "Rửa vết thương ngay và đến cơ sở y tế để được đánh giá dự phòng",
+      "D": "Chỉ uống thuốc giảm đau"
+    },
+    "answer": "C",
+    "explanation": "Cần rửa ngay vết thương dưới vòi nước sạch và xà phòng ít nhất 15 phút rồi đến cơ sở y tế để tiêm vắc xin/huyết thanh kháng dại kịp thời."
+  },
+  {
+    "id": "vskst-101",
+    "subjectId": "vskst",
+    "number": 101,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Ký sinh trùng là sinh vật:",
+    "options": {
+      "A": "Sống tự do và không cần vật chủ",
+      "B": "Sống nhờ trên hoặc trong sinh vật khác và chiếm dinh dưỡng của sinh vật đó",
+      "C": "Chỉ sống trong đất",
+      "D": "Chỉ sống trong nước"
+    },
+    "answer": "B",
+    "explanation": "Ký sinh trùng sống bám vào sinh vật khác (vật chủ), sử dụng nguồn thức ăn hoặc nơi cư trú của vật chủ để tồn tại và phát triển."
+  },
+  {
+    "id": "vskst-102",
+    "subjectId": "vskst",
+    "number": 102,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Ký sinh trùng sống bên trong cơ thể vật chủ được gọi là:",
+    "options": {
+      "A": "Ngoại ký sinh trùng",
+      "B": "Nội ký sinh trùng",
+      "C": "Ký sinh trùng tạm thời",
+      "D": "Ký sinh trùng tự do"
+    },
+    "answer": "B",
+    "explanation": "Nội ký sinh trùng sống bên trong các mô, cơ quan hoặc khoang cơ thể của vật chủ (như giun, sán, đơn bào đường ruột/máu)."
+  },
+  {
+    "id": "vskst-103",
+    "subjectId": "vskst",
+    "number": 103,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Ký sinh trùng sống trên bề mặt cơ thể vật chủ được gọi là:",
+    "options": {
+      "A": "Nội ký sinh trùng",
+      "B": "Ngoại ký sinh trùng",
+      "C": "Ký sinh trùng lạc chủ",
+      "D": "Ký sinh trùng đơn thực"
+    },
+    "answer": "B",
+    "explanation": "Ngoại ký sinh trùng sống ký sinh trên bề mặt ngoài (da, tóc, lông) của vật chủ như chấy, rận, cái ghẻ."
+  },
+  {
+    "id": "vskst-104",
+    "subjectId": "vskst",
+    "number": 104,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Ký sinh trùng tạm thời là loại:",
+    "options": {
+      "A": "Sống ký sinh suốt đời trên vật chủ",
+      "B": "Chỉ tiếp xúc với vật chủ trong một khoảng thời gian nhất định",
+      "C": "Không bao giờ tiếp xúc với vật chủ",
+      "D": "Chỉ sống trong máu"
+    },
+    "answer": "B",
+    "explanation": "Ký sinh trùng tạm thời chỉ bám vào vật chủ trong thời gian ngắn để hút máu hoặc lấy chất dinh dưỡng (như muỗi, vắt), rồi rời đi."
+  },
+  {
+    "id": "vskst-105",
+    "subjectId": "vskst",
+    "number": 105,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Đơn bào di chuyển bằng chân giả thuộc nhóm nào?",
+    "options": {
+      "A": "Amip",
+      "B": "Trùng roi",
+      "C": "Trùng lông",
+      "D": "Trùng bào tử"
+    },
+    "answer": "A",
+    "explanation": "Nhóm Amip (lớp Chân giả) vận động và bắt mồi bằng cách tạo ra các chân giả từ nguyên sinh chất."
+  },
+  {
+    "id": "vskst-106",
+    "subjectId": "vskst",
+    "number": 106,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Đơn bào di chuyển bằng roi thuộc nhóm nào?",
+    "options": {
+      "A": "Amip",
+      "B": "Trùng roi",
+      "C": "Trùng lông",
+      "D": "Giun"
+    },
+    "answer": "B",
+    "explanation": "Trùng roi có một hoặc nhiều roi (tiên mao) giúp bơi lội và di chuyển trong môi trường lỏng."
+  },
+  {
+    "id": "vskst-107",
+    "subjectId": "vskst",
+    "number": 107,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Đơn bào di chuyển bằng lông thuộc nhóm nào?",
+    "options": {
+      "A": "Amip",
+      "B": "Trùng roi",
+      "C": "Trùng lông",
+      "D": "Sán"
+    },
+    "answer": "C",
+    "explanation": "Trùng lông (như Balantidium coli) có các lông tơ (tiêm mao) bao phủ bề mặt giúp di chuyển."
+  },
+  {
+    "id": "vskst-108",
+    "subjectId": "vskst",
+    "number": 108,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Ký sinh trùng sốt rét thuộc nhóm:",
+    "options": {
+      "A": "Amip",
+      "B": "Trùng roi",
+      "C": "Trùng lông",
+      "D": "Trùng bào tử"
+    },
+    "answer": "D",
+    "explanation": "Ký sinh trùng sốt rét (Plasmodium) thuộc nhóm Trùng bào tử, không có cơ quan vận động riêng như roi, lông hay chân giả."
+  },
+  {
+    "id": "vskst-109",
+    "subjectId": "vskst",
+    "number": 109,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Giun sán thuộc nhóm ký sinh trùng nào?",
+    "options": {
+      "A": "Đơn bào",
+      "B": "Đa bào",
+      "C": "Vi khuẩn",
+      "D": "Virus"
+    },
+    "answer": "B",
+    "explanation": "Giun sán là những ký sinh trùng đa bào có kích thước lớn hơn nhiều so với đơn bào, có cơ quan tiêu hóa và sinh sản rõ rệt."
+  },
+  {
+    "id": "vskst-110",
+    "subjectId": "vskst",
+    "number": 110,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Giun sán thường có những giai đoạn phát triển nào?",
+    "options": {
+      "A": "Trứng, ấu trùng, trưởng thành",
+      "B": "Chỉ có trứng",
+      "C": "Chỉ có ấu trùng",
+      "D": "Chỉ có giai đoạn trưởng thành"
+    },
+    "answer": "A",
+    "explanation": "Chu kỳ phát triển của giun sán thường trải qua 3 giai đoạn cơ bản: trứng → ấu trùng → con trưởng thành."
+  },
+  {
+    "id": "vskst-111",
+    "subjectId": "vskst",
+    "number": 111,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Giun thường có đặc điểm sinh sản nào?",
+    "options": {
+      "A": "Đa số lưỡng giới",
+      "B": "Giun đực và giun cái riêng biệt",
+      "C": "Chỉ sinh sản vô tính",
+      "D": "Không có cơ quan sinh sản"
+    },
+    "answer": "B",
+    "explanation": "Đa số các loài giun (lớp Giun tròn) là đơn tính, phân chia cá thể đực và cá thể cái riêng biệt (giun cái thường lớn hơn giun đực)."
+  },
+  {
+    "id": "vskst-112",
+    "subjectId": "vskst",
+    "number": 112,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Đa số các loài sán có đặc điểm sinh sản nào?",
+    "options": {
+      "A": "Giun đực và giun cái riêng biệt",
+      "B": "Sinh sản lưỡng giới",
+      "C": "Chỉ sinh sản vô tính",
+      "D": "Không sinh sản"
+    },
+    "answer": "B",
+    "explanation": "Phần lớn các loài sán lá và sán dây là sinh vật lưỡng giới (có cả cơ quan sinh dục đực và cái trên cùng một cơ thể), trừ sán máng."
+  },
+  {
+    "id": "vskst-113",
+    "subjectId": "vskst",
+    "number": 113,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Ký chủ chính thường là ký chủ mang ký sinh trùng ở giai đoạn:",
+    "options": {
+      "A": "Trứng",
+      "B": "Ấu trùng",
+      "C": "Trưởng thành hoặc sinh sản hữu tính",
+      "D": "Chưa phát triển"
+    },
+    "answer": "C",
+    "explanation": "Ký chủ chính (vật chủ chính) là sinh vật mang ký sinh trùng ở giai đoạn trưởng thành hoặc thực hiện sinh sản hữu tính."
+  },
+  {
+    "id": "vskst-114",
+    "subjectId": "vskst",
+    "number": 114,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Vector cơ học có đặc điểm nào?",
+    "options": {
+      "A": "Ký sinh trùng phát triển trong vector",
+      "B": "Chỉ mang mầm bệnh thụ động",
+      "C": "Là nơi ký sinh trùng sinh sản hữu tính",
+      "D": "Luôn là vật chủ chính"
+    },
+    "answer": "B",
+    "explanation": "Vector cơ học (như ruồi, gián) chỉ vận chuyển thụ động trứng hoặc bào nang ký sinh trùng từ chất bẩn sang thức ăn mà ký sinh trùng không phát triển bên trong nó."
+  },
+  {
+    "id": "vskst-115",
+    "subjectId": "vskst",
+    "number": 115,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Ví dụ về vector sinh học của ký sinh trùng sốt rét là:",
+    "options": {
+      "A": "Ruồi",
+      "B": "Gián",
+      "C": "Muỗi Anopheles",
+      "D": "Muỗi không truyền bệnh"
+    },
+    "answer": "C",
+    "explanation": "Muỗi cái Anopheles là vector sinh học truyền bệnh sốt rét (ký sinh trùng thực hiện chu kỳ sinh sản hữu tính bên trong muỗi)."
+  },
+  {
+    "id": "vskst-116",
+    "subjectId": "vskst",
+    "number": 116,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Nấm có cấu tạo gồm hai bộ phận chính nào?",
+    "options": {
+      "A": "Nhân và màng tế bào",
+      "B": "Bộ phận sinh dưỡng và bộ phận sinh sản",
+      "C": "Đầu và đuôi",
+      "D": "Vỏ và lõi"
+    },
+    "answer": "B",
+    "explanation": "Cơ thể nấm cấu tạo gồm hai phần chính: bộ phận sinh dưỡng (tế bào men hoặc sợi nấm) và bộ phận sinh sản (bào tử)."
+  },
+  {
+    "id": "vskst-117",
+    "subjectId": "vskst",
+    "number": 117,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Bộ phận sinh sản của nấm là:",
+    "options": {
+      "A": "Sợi nấm",
+      "B": "Bào tử",
+      "C": "Màng tế bào",
+      "D": "Nhân tế bào"
+    },
+    "answer": "B",
+    "explanation": "Nấm duy trì nòi giống và phát tán chủ yếu thông qua các bào tử (bào tử hữu tính hoặc vô tính)."
+  },
+  {
+    "id": "vskst-118",
+    "subjectId": "vskst",
+    "number": 118,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Nấm men thường sinh sản bằng hình thức nào?",
+    "options": {
+      "A": "Nảy chồi",
+      "B": "Phân đôi như vi khuẩn",
+      "C": "Đẻ trứng",
+      "D": "Tạo ấu trùng"
+    },
+    "answer": "A",
+    "explanation": "Nấm men đơn bào (như Candida, Cryptococcus) sinh sản vô tính phổ biến nhất bằng cách nảy chồi."
+  },
+  {
+    "id": "vskst-119",
+    "subjectId": "vskst",
+    "number": 119,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Bệnh nào sau đây là bệnh do nấm thường gặp?",
+    "options": {
+      "A": "Lang ben",
+      "B": "Sốt rét",
+      "C": "Bại liệt",
+      "D": "Sốt xuất huyết"
+    },
+    "answer": "A",
+    "explanation": "Lang ben là bệnh nấm da nông thường gặp do nấm Malassezia gây ra."
+  },
+  {
+    "id": "vskst-120",
+    "subjectId": "vskst",
+    "number": 120,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Giun đũa có tên khoa học là:",
+    "options": {
+      "A": "Enterobius vermicularis",
+      "B": "Ascaris lumbricoides",
+      "C": "Trichuris trichiura",
+      "D": "Clonorchis sinensis"
+    },
+    "answer": "B",
+    "explanation": "Giun đũa người có tên khoa học là Ascaris lumbricoides."
+  },
+  {
+    "id": "vskst-121",
+    "subjectId": "vskst",
+    "number": 121,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Giun đũa trưởng thành thường ký sinh ở:",
+    "options": {
+      "A": "Ruột non",
+      "B": "Phổi",
+      "C": "Gan",
+      "D": "Da"
+    },
+    "answer": "A",
+    "explanation": "Giun đũa trưởng thành ký sinh chủ yếu ở ruột non của người và ăn các chất dinh dưỡng đang tiêu hóa."
+  },
+  {
+    "id": "vskst-122",
+    "subjectId": "vskst",
+    "number": 122,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Giun đũa xâm nhập vào cơ thể người chủ yếu qua:",
+    "options": {
+      "A": "Đường hô hấp",
+      "B": "Đường tiêu hóa",
+      "C": "Đường máu",
+      "D": "Qua vết muỗi đốt"
+    },
+    "answer": "B",
+    "explanation": "Người bị nhiễm giun đũa khi nuốt phải trứng giun có ấu trùng qua thức ăn, nước uống hoặc tay bẩn."
+  },
+  {
+    "id": "vskst-123",
+    "subjectId": "vskst",
+    "number": 123,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Giun móc/mỏ thường xâm nhập vào cơ thể người qua:",
+    "options": {
+      "A": "Da",
+      "B": "Đường hô hấp",
+      "C": "Đường tình dục",
+      "D": "Niêm mạc mắt"
+    },
+    "answer": "A",
+    "explanation": "Ấu trùng giun móc/mỏ ở đất ẩm chủ yếu chui trực tiếp qua da (thường ở kẽ ngón chân khi đi chân đất) để xâm nhập vào cơ thể."
+  },
+  {
+    "id": "vskst-124",
+    "subjectId": "vskst",
+    "number": 124,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Hậu quả thường gặp khi nhiễm giun móc/mỏ kéo dài là:",
+    "options": {
+      "A": "Thiếu máu",
+      "B": "Mù mắt",
+      "C": "Điếc tai",
+      "D": "Viêm não"
+    },
+    "answer": "A",
+    "explanation": "Giun móc/mỏ bám vào niêm mạc ruột non hút máu và tiết chất chống đông gây chảy máu rỉ rả, dẫn đến thiếu máu nhược sắc thiếu sắt."
+  },
+  {
+    "id": "vskst-125",
+    "subjectId": "vskst",
+    "number": 125,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Giun tóc có tên khoa học là:",
+    "options": {
+      "A": "Ascaris lumbricoides",
+      "B": "Trichuris trichiura",
+      "C": "Enterobius vermicularis",
+      "D": "Clonorchis sinensis"
+    },
+    "answer": "B",
+    "explanation": "Giun tóc có tên khoa học là Trichuris trichiura."
+  },
+  {
+    "id": "vskst-126",
+    "subjectId": "vskst",
+    "number": 126,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Trứng giun tóc có hình dạng đặc trưng nào?",
+    "options": {
+      "A": "Hình quả cau, có nút nhầy ở hai đầu",
+      "B": "Hình tròn hoàn toàn",
+      "C": "Hình chiếc đũa",
+      "D": "Hình viên đạn"
+    },
+    "answer": "A",
+    "explanation": "Trứng giun tóc có hình bầu dục giống quả cau (hoặc quả chanh) với hai nút nhầy đặc trưng ở hai cực."
+  },
+  {
+    "id": "vskst-127",
+    "subjectId": "vskst",
+    "number": 127,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Giun tóc trưởng thành thường ký sinh ở:",
+    "options": {
+      "A": "Dạ dày",
+      "B": "Đại tràng",
+      "C": "Gan",
+      "D": "Phổi"
+    },
+    "answer": "B",
+    "explanation": "Giun tóc trưởng thành ký sinh chủ yếu ở đại tràng (đặc biệt vùng manh tràng), cắm đầu mảnh vào niêm mạc ruột."
+  },
+  {
+    "id": "vskst-128",
+    "subjectId": "vskst",
+    "number": 128,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Giun kim có tên khoa học là:",
+    "options": {
+      "A": "Enterobius vermicularis",
+      "B": "Ascaris lumbricoides",
+      "C": "Trichuris trichiura",
+      "D": "Clonorchis sinensis"
+    },
+    "answer": "A",
+    "explanation": "Giun kim có tên khoa học là Enterobius vermicularis."
+  },
+  {
+    "id": "vskst-129",
+    "subjectId": "vskst",
+    "number": 129,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Đặc điểm thường gặp của bệnh giun kim là:",
+    "options": {
+      "A": "Ngứa hậu môn, dễ tái nhiễm trong gia đình và tập thể",
+      "B": "Gây viêm gan cấp",
+      "C": "Gây sốt xuất huyết",
+      "D": "Gây liệt cơ"
+    },
+    "answer": "A",
+    "explanation": "Giun kim cái bò ra rìa hậu môn đẻ trứng vào ban đêm gây ngứa nhiều và rất dễ tự nhiễm, lây lan trong gia đình/nhà trẻ."
+  },
+  {
+    "id": "vskst-130",
+    "subjectId": "vskst",
+    "number": 130,
+    "type": "mcq",
+    "chapter": "Bài 9: Tổng hợp Ký sinh trùng & Nấm",
+    "question": "Sán lá gan nhỏ có tên khoa học là:",
+    "options": {
+      "A": "Taenia saginata",
+      "B": "Taenia solium",
+      "C": "Clonorchis sinensis",
+      "D": "Enterobius vermicularis"
+    },
+    "answer": "C",
+    "explanation": "Clonorchis sinensis là tên khoa học của sán lá gan nhỏ (còn Taenia saginata là sán dây bò, Taenia solium là sán dây lợn)."
   }
 ]
