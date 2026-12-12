@@ -638,5 +638,485 @@
     },
     "answer": "A",
     "explanation": "Môi trường chọn lọc Thayer-Martin (và thạch chocolate) được sử dụng để phân lập và nuôi cấy lậu cầu."
+  },
+  {
+    "id": "vskst-41",
+    "subjectId": "vskst",
+    "number": 41,
+    "type": "mcq",
+    "chapter": "Bài 5: Các vi khuẩn gây bệnh – Cầu khuẩn",
+    "question": "Tụ cầu vàng (Staphylococcus aureus) khi quan sát dưới kính hiển vi thường có cách sắp xếp nào?",
+    "options": {
+      "A": "Xếp thành chuỗi",
+      "B": "Xếp thành chùm",
+      "C": "Xếp thành đôi hình ngọn nến",
+      "D": "Xếp thành hình xoắn"
+    },
+    "answer": "B",
+    "explanation": "Tụ cầu thường xếp thành từng đám giống chùm nho. Đây là đặc điểm giúp phân biệt với liên cầu thường xếp thành chuỗi."
+  },
+  {
+    "id": "vskst-42",
+    "subjectId": "vskst",
+    "number": 42,
+    "type": "mcq",
+    "chapter": "Bài 5: Các vi khuẩn gây bệnh – Cầu khuẩn",
+    "question": "Tụ cầu vàng thuộc nhóm vi khuẩn nào?",
+    "options": {
+      "A": "Gram âm",
+      "B": "Gram dương",
+      "C": "Kháng cồn, kháng axit",
+      "D": "Xoắn khuẩn"
+    },
+    "answer": "B",
+    "explanation": "Tụ cầu vàng là cầu khuẩn Gram dương."
+  },
+  {
+    "id": "vskst-43",
+    "subjectId": "vskst",
+    "number": 43,
+    "type": "mcq",
+    "chapter": "Bài 5: Các vi khuẩn gây bệnh – Cầu khuẩn",
+    "question": "Enzyme nào thường được dùng để phân biệt tụ cầu vàng với nhiều loại tụ cầu khác?",
+    "options": {
+      "A": "Urease",
+      "B": "Oxidase",
+      "C": "Coagulase",
+      "D": "Amylase"
+    },
+    "answer": "C",
+    "explanation": "Tụ cầu vàng thường có phản ứng coagulase dương tính, giúp phân biệt với phần lớn tụ cầu coagulase âm tính."
+  },
+  {
+    "id": "vskst-44",
+    "subjectId": "vskst",
+    "number": 44,
+    "type": "mcq",
+    "chapter": "Bài 5: Các vi khuẩn gây bệnh – Cầu khuẩn",
+    "question": "Liên cầu khuẩn thường có đặc điểm sắp xếp như thế nào?",
+    "options": {
+      "A": "Thành chùm",
+      "B": "Thành chuỗi",
+      "C": "Thành đôi hình hạt cà phê",
+      "D": "Thành hình que"
+    },
+    "answer": "B",
+    "explanation": "Liên cầu thường xếp thành chuỗi hoặc đôi, thuộc nhóm cầu khuẩn Gram dương."
+  },
+  {
+    "id": "vskst-45",
+    "subjectId": "vskst",
+    "number": 45,
+    "type": "mcq",
+    "chapter": "Bài 5: Các vi khuẩn gây bệnh – Cầu khuẩn",
+    "question": "Phế cầu khuẩn (Streptococcus pneumoniae) có hình thể đặc trưng nào?",
+    "options": {
+      "A": "Song cầu hình ngọn nến",
+      "B": "Cầu khuẩn xếp thành chùm",
+      "C": "Trực khuẩn hình que",
+      "D": "Xoắn khuẩn"
+    },
+    "answer": "A",
+    "explanation": "Phế cầu có dạng song cầu hình ngọn nến, Gram dương và thường có vỏ."
+  },
+  {
+    "id": "vskst-46",
+    "subjectId": "vskst",
+    "number": 46,
+    "type": "mcq",
+    "chapter": "Bài 5: Các vi khuẩn gây bệnh – Cầu khuẩn",
+    "question": "Yếu tố độc lực quan trọng giúp phế cầu chống lại sự thực bào là gì?",
+    "options": {
+      "A": "Lông",
+      "B": "Vỏ polysaccharide",
+      "C": "Nha bào",
+      "D": "Urease"
+    },
+    "answer": "B",
+    "explanation": "Vỏ polysaccharide giúp phế cầu né tránh hệ miễn dịch, đặc biệt là quá trình thực bào."
+  },
+  {
+    "id": "vskst-47",
+    "subjectId": "vskst",
+    "number": 47,
+    "type": "mcq",
+    "chapter": "Bài 5: Các vi khuẩn gây bệnh – Cầu khuẩn",
+    "question": "Não mô cầu (Neisseria meningitidis) thuộc nhóm nào?",
+    "options": {
+      "A": "Cầu khuẩn Gram dương",
+      "B": "Cầu khuẩn Gram âm",
+      "C": "Trực khuẩn Gram dương",
+      "D": "Xoắn khuẩn"
+    },
+    "answer": "B",
+    "explanation": "Não mô cầu là song cầu Gram âm, có hình dạng giống hai hạt cà phê úp vào nhau."
+  },
+  {
+    "id": "vskst-48",
+    "subjectId": "vskst",
+    "number": 48,
+    "type": "mcq",
+    "chapter": "Bài 5: Các vi khuẩn gây bệnh – Cầu khuẩn",
+    "question": "Não mô cầu thường lây truyền qua đường nào?",
+    "options": {
+      "A": "Đường hô hấp",
+      "B": "Đường máu",
+      "C": "Đường tình dục",
+      "D": "Qua vết côn trùng đốt"
+    },
+    "answer": "A",
+    "explanation": "Não mô cầu lây qua dịch tiết đường hô hấp, đặc biệt khi tiếp xúc gần với người mang vi khuẩn hoặc người bệnh."
+  },
+  {
+    "id": "vskst-49",
+    "subjectId": "vskst",
+    "number": 49,
+    "type": "mcq",
+    "chapter": "Bài 5: Các vi khuẩn gây bệnh – Cầu khuẩn",
+    "question": "Lậu cầu (Neisseria gonorrhoeae) gây bệnh chủ yếu ở cơ quan nào?",
+    "options": {
+      "A": "Hệ tiêu hóa",
+      "B": "Hệ sinh dục – tiết niệu",
+      "C": "Hệ thần kinh",
+      "D": "Hệ tuần hoàn"
+    },
+    "answer": "B",
+    "explanation": "Lậu cầu gây bệnh lậu, thường ảnh hưởng đến niệu đạo, cổ tử cung và các cơ quan sinh dục – tiết niệu."
+  },
+  {
+    "id": "vskst-50",
+    "subjectId": "vskst",
+    "number": 50,
+    "type": "mcq",
+    "chapter": "Bài 6: Các vi khuẩn gây bệnh – Vi khuẩn đường ruột & Phẩy khuẩn tả",
+    "question": "Salmonella thường lây truyền qua đường nào?",
+    "options": {
+      "A": "Đường hô hấp",
+      "B": "Đường tiêu hóa",
+      "C": "Qua muỗi đốt",
+      "D": "Qua tiếp xúc da lành"
+    },
+    "answer": "B",
+    "explanation": "Salmonella thường lây qua thực phẩm hoặc nước bị nhiễm khuẩn."
+  },
+  {
+    "id": "vskst-51",
+    "subjectId": "vskst",
+    "number": 51,
+    "type": "mcq",
+    "chapter": "Bài 6: Các vi khuẩn gây bệnh – Vi khuẩn đường ruột & Phẩy khuẩn tả",
+    "question": "Môi trường nào có thể được sử dụng để phân lập Salmonella từ bệnh phẩm phân?",
+    "options": {
+      "A": "Thạch máu",
+      "B": "SS hoặc XLD",
+      "C": "Thạch chocolate",
+      "D": "Thạch Sabouraud"
+    },
+    "answer": "B",
+    "explanation": "SS và XLD là những môi trường chọn lọc, phân biệt được sử dụng trong phân lập vi khuẩn đường ruột như Salmonella."
+  },
+  {
+    "id": "vskst-52",
+    "subjectId": "vskst",
+    "number": 52,
+    "type": "mcq",
+    "chapter": "Bài 6: Các vi khuẩn gây bệnh – Vi khuẩn đường ruột & Phẩy khuẩn tả",
+    "question": "Nội độc tố của Salmonella có bản chất là gì?",
+    "options": {
+      "A": "Protein",
+      "B": "Lipopolysaccharide (LPS)",
+      "C": "Polysaccharide",
+      "D": "Lipid đơn thuần"
+    },
+    "answer": "B",
+    "explanation": "Nội độc tố của vi khuẩn Gram âm có bản chất là LPS, liên quan đến phản ứng viêm và sốt."
+  },
+  {
+    "id": "vskst-53",
+    "subjectId": "vskst",
+    "number": 53,
+    "type": "mcq",
+    "chapter": "Bài 6: Các vi khuẩn gây bệnh – Vi khuẩn đường ruột & Phẩy khuẩn tả",
+    "question": "Shigella thường gây bệnh gì?",
+    "options": {
+      "A": "Bệnh lỵ trực khuẩn",
+      "B": "Bệnh lao",
+      "C": "Bệnh tả",
+      "D": "Bệnh giang mai"
+    },
+    "answer": "A",
+    "explanation": "Shigella gây lỵ trực khuẩn, thường biểu hiện tiêu chảy, đau bụng và có thể đi ngoài phân nhầy máu."
+  },
+  {
+    "id": "vskst-54",
+    "subjectId": "vskst",
+    "number": 54,
+    "type": "mcq",
+    "chapter": "Bài 6: Các vi khuẩn gây bệnh – Vi khuẩn đường ruột & Phẩy khuẩn tả",
+    "question": "E. coli thuộc nhóm vi khuẩn nào?",
+    "options": {
+      "A": "Cầu khuẩn Gram dương",
+      "B": "Trực khuẩn Gram âm",
+      "C": "Xoắn khuẩn",
+      "D": "Phẩy khuẩn"
+    },
+    "answer": "B",
+    "explanation": "E. coli là trực khuẩn Gram âm, thường cư trú trong đường ruột nhưng một số chủng có khả năng gây bệnh."
+  },
+  {
+    "id": "vskst-55",
+    "subjectId": "vskst",
+    "number": 55,
+    "type": "mcq",
+    "chapter": "Bài 6: Các vi khuẩn gây bệnh – Vi khuẩn đường ruột & Phẩy khuẩn tả",
+    "question": "E. coli có thể gây nhiễm khuẩn ở cơ quan nào ngoài đường tiêu hóa?",
+    "options": {
+      "A": "Đường tiết niệu",
+      "B": "Chỉ da",
+      "C": "Chỉ mắt",
+      "D": "Chỉ tai"
+    },
+    "answer": "A",
+    "explanation": "E. coli là một trong những nguyên nhân thường gặp gây nhiễm khuẩn đường tiết niệu."
+  },
+  {
+    "id": "vskst-56",
+    "subjectId": "vskst",
+    "number": 56,
+    "type": "mcq",
+    "chapter": "Bài 6: Các vi khuẩn gây bệnh – Vi khuẩn đường ruột & Phẩy khuẩn tả",
+    "question": "Phẩy khuẩn tả (Vibrio cholerae) có hình dạng như thế nào?",
+    "options": {
+      "A": "Hình cầu",
+      "B": "Hình que thẳng",
+      "C": "Hình dấu phẩy",
+      "D": "Hình xoắn nhiều vòng"
+    },
+    "answer": "C",
+    "explanation": "Vibrio cholerae là vi khuẩn Gram âm, có hình cong giống dấu phẩy."
+  },
+  {
+    "id": "vskst-57",
+    "subjectId": "vskst",
+    "number": 57,
+    "type": "mcq",
+    "chapter": "Bài 6: Các vi khuẩn gây bệnh – Vi khuẩn đường ruột & Phẩy khuẩn tả",
+    "question": "Đặc điểm di động của Vibrio cholerae là gì?",
+    "options": {
+      "A": "Không di động",
+      "B": "Có một lông ở cực",
+      "C": "Có nhiều lông xung quanh",
+      "D": "Di động bằng chân giả"
+    },
+    "answer": "B",
+    "explanation": "Vi khuẩn có một lông ở cực giúp di động."
+  },
+  {
+    "id": "vskst-58",
+    "subjectId": "vskst",
+    "number": 58,
+    "type": "mcq",
+    "chapter": "Bài 6: Các vi khuẩn gây bệnh – Vi khuẩn đường ruột & Phẩy khuẩn tả",
+    "question": "Độc tố tả tác động chủ yếu đến hệ cơ quan nào?",
+    "options": {
+      "A": "Hệ thần kinh",
+      "B": "Hệ tiêu hóa",
+      "C": "Hệ hô hấp",
+      "D": "Hệ xương"
+    },
+    "answer": "B",
+    "explanation": "Độc tố tả làm rối loạn vận chuyển nước và điện giải ở ruột, gây tiêu chảy dữ dội."
+  },
+  {
+    "id": "vskst-59",
+    "subjectId": "vskst",
+    "number": 59,
+    "type": "mcq",
+    "chapter": "Bài 6: Các vi khuẩn gây bệnh – Vi khuẩn đường ruột & Phẩy khuẩn tả",
+    "question": "Biến chứng nguy hiểm nhất của bệnh tả là gì?",
+    "options": {
+      "A": "Suy giảm thị lực",
+      "B": "Mất nước và rối loạn điện giải nghiêm trọng",
+      "C": "Viêm khớp",
+      "D": "Viêm da"
+    },
+    "answer": "B",
+    "explanation": "Tiêu chảy nhiều khiến cơ thể mất nước nhanh, có thể dẫn đến sốc và nguy hiểm tính mạng. Bù nước, điện giải là ưu tiên quan trọng."
+  },
+  {
+    "id": "vskst-60",
+    "subjectId": "vskst",
+    "number": 60,
+    "type": "mcq",
+    "chapter": "Bài 7: Các vi khuẩn gây bệnh thường gặp khác",
+    "question": "Vi khuẩn lao (Mycobacterium tuberculosis) có đặc điểm bắt màu nào?",
+    "options": {
+      "A": "Gram dương điển hình",
+      "B": "Gram âm điển hình",
+      "C": "Kháng cồn, kháng axit",
+      "D": "Không bắt màu"
+    },
+    "answer": "C",
+    "explanation": "Vi khuẩn lao có thành tế bào giàu lipid, có tính kháng cồn – kháng axit. Khi nhuộm Ziehl–Neelsen, vi khuẩn thường bắt màu đỏ."
+  },
+  {
+    "id": "vskst-61",
+    "subjectId": "vskst",
+    "number": 61,
+    "type": "mcq",
+    "chapter": "Bài 7: Các vi khuẩn gây bệnh thường gặp khác",
+    "question": "Vi khuẩn lao có tốc độ phát triển như thế nào?",
+    "options": {
+      "A": "Rất nhanh",
+      "B": "Phát triển chậm",
+      "C": "Không thể phát triển",
+      "D": "Chỉ phát triển trong vài phút"
+    },
+    "answer": "B",
+    "explanation": "Vi khuẩn lao phát triển rất chậm, thời gian thế hệ khoảng 20–24 giờ. Nuôi cấy trên môi trường đặc có thể mất khoảng một tháng mới thấy khuẩn lạc."
+  },
+  {
+    "id": "vskst-62",
+    "subjectId": "vskst",
+    "number": 62,
+    "type": "mcq",
+    "chapter": "Bài 7: Các vi khuẩn gây bệnh thường gặp khác",
+    "question": "Bệnh giang mai do vi khuẩn nào gây ra?",
+    "options": {
+      "A": "Treponema pallidum",
+      "B": "Salmonella",
+      "C": "Staphylococcus aureus",
+      "D": "Vibrio cholerae"
+    },
+    "answer": "A",
+    "explanation": "Treponema pallidum là xoắn khuẩn gây bệnh giang mai."
+  },
+  {
+    "id": "vskst-63",
+    "subjectId": "vskst",
+    "number": 63,
+    "type": "mcq",
+    "chapter": "Bài 7: Các vi khuẩn gây bệnh thường gặp khác",
+    "question": "Bệnh uốn ván do vi khuẩn nào gây ra?",
+    "options": {
+      "A": "Clostridium tetani",
+      "B": "Escherichia coli",
+      "C": "Neisseria meningitidis",
+      "D": "Helicobacter pylori"
+    },
+    "answer": "A",
+    "explanation": "Clostridium tetani là trực khuẩn Gram dương, sinh nha bào và phát triển trong điều kiện kỵ khí."
+  },
+  {
+    "id": "vskst-64",
+    "subjectId": "vskst",
+    "number": 64,
+    "type": "mcq",
+    "chapter": "Bài 7: Các vi khuẩn gây bệnh thường gặp khác",
+    "question": "Độc tố chính gây ra các cơn co cứng cơ trong bệnh uốn ván là gì?",
+    "options": {
+      "A": "Enterotoxin",
+      "B": "Tetanospasmin",
+      "C": "Urease",
+      "D": "Hemolysin"
+    },
+    "answer": "B",
+    "explanation": "Tetanospasmin là độc tố thần kinh gây co cứng và co giật cơ."
+  },
+  {
+    "id": "vskst-65",
+    "subjectId": "vskst",
+    "number": 65,
+    "type": "mcq",
+    "chapter": "Bài 7: Các vi khuẩn gây bệnh thường gặp khác",
+    "question": "Haemophilus influenzae cần yếu tố nào để phát triển?",
+    "options": {
+      "A": "Yếu tố X và V",
+      "B": "Chỉ yếu tố X",
+      "C": "Chỉ yếu tố V",
+      "D": "Không cần yếu tố tăng trưởng"
+    },
+    "answer": "A",
+    "explanation": "H. influenzae cần yếu tố X (hemin) và V (NAD), thường được nuôi cấy trên thạch chocolate."
+  },
+  {
+    "id": "vskst-66",
+    "subjectId": "vskst",
+    "number": 66,
+    "type": "mcq",
+    "chapter": "Bài 7: Các vi khuẩn gây bệnh thường gặp khác",
+    "question": "Pseudomonas aeruginosa còn được gọi là gì?",
+    "options": {
+      "A": "Trực khuẩn lao",
+      "B": "Trực khuẩn mủ xanh",
+      "C": "Trực khuẩn thương hàn",
+      "D": "Trực khuẩn uốn ván"
+    },
+    "answer": "B",
+    "explanation": "Pseudomonas aeruginosa là trực khuẩn mủ xanh, có khả năng tạo sắc tố xanh đặc trưng."
+  },
+  {
+    "id": "vskst-67",
+    "subjectId": "vskst",
+    "number": 67,
+    "type": "mcq",
+    "chapter": "Bài 7: Các vi khuẩn gây bệnh thường gặp khác",
+    "question": "Tại sao việc điều trị Pseudomonas aeruginosa thường gặp khó khăn?",
+    "options": {
+      "A": "Vi khuẩn không gây bệnh",
+      "B": "Vi khuẩn dễ bị tiêu diệt",
+      "C": "Vi khuẩn có khả năng kháng nhiều loại kháng sinh",
+      "D": "Vi khuẩn không thể phát triển trong cơ thể"
+    },
+    "answer": "C",
+    "explanation": "Pseudomonas có khả năng kháng thuốc đáng kể. Việc lựa chọn kháng sinh cần dựa vào kháng sinh đồ và hướng dẫn điều trị."
+  },
+  {
+    "id": "vskst-68",
+    "subjectId": "vskst",
+    "number": 68,
+    "type": "mcq",
+    "chapter": "Bài 7: Các vi khuẩn gây bệnh thường gặp khác",
+    "question": "Helicobacter pylori thường gây bệnh ở cơ quan nào?",
+    "options": {
+      "A": "Dạ dày",
+      "B": "Phổi",
+      "C": "Thận",
+      "D": "Tim"
+    },
+    "answer": "A",
+    "explanation": "H. pylori sống trong lớp nhầy dạ dày, liên quan đến viêm dạ dày và loét dạ dày – tá tràng."
+  },
+  {
+    "id": "vskst-69",
+    "subjectId": "vskst",
+    "number": 69,
+    "type": "mcq",
+    "chapter": "Bài 7: Các vi khuẩn gây bệnh thường gặp khác",
+    "question": "Enzyme đặc trưng giúp nhận diện Helicobacter pylori là gì?",
+    "options": {
+      "A": "Coagulase",
+      "B": "Urease",
+      "C": "Catalase âm tính",
+      "D": "Amylase"
+    },
+    "answer": "B",
+    "explanation": "H. pylori có urease dương tính. Enzyme này phân giải ure tạo amoniac, góp phần trung hòa môi trường axit xung quanh vi khuẩn."
+  },
+  {
+    "id": "vskst-70",
+    "subjectId": "vskst",
+    "number": 70,
+    "type": "mcq",
+    "chapter": "Bài 7: Các vi khuẩn gây bệnh thường gặp khác",
+    "question": "Nguyên tắc quan trọng nhất khi học một vi khuẩn gây bệnh là gì?",
+    "options": {
+      "A": "Chỉ học tên vi khuẩn",
+      "B": "Chỉ học hình dạng",
+      "C": "Liên hệ hình thể, độc lực, bệnh cảnh, bệnh phẩm và điều trị – phòng bệnh",
+      "D": "Chỉ học tên thuốc điều trị"
+    },
+    "answer": "C",
+    "explanation": "Đây là khung tư duy chính của bài học: nhận diện vi khuẩn, hiểu cơ chế gây bệnh, liên hệ bệnh cảnh và biết cách chẩn đoán, phòng ngừa, điều trị."
   }
 ]
